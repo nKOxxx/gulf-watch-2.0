@@ -1,7 +1,491 @@
 {
-  "generated_at": "2026-12-04T10:20:58.373505+00:00",
-  "total_incidents": 55,
+  "generated_at": "2026-12-04T19:15:54.324835+00:00",
+  "total_incidents": 50,
   "incidents": [
+    {
+      "id": "https://one.sightlinemg.com/defensenews/?p=88602",
+      "title": "US Army to prioritize plug-and-play features in spending on new weapons",
+      "source": "Defense News",
+      "source_url": "https://www.defensenews.com/land/2026/12/04/us-army-to-prioritize-plug-and-play-features-in-spending-on-new-weapons/",
+      "published": "2026-12-04T19:10:10+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://one.sightlinemg.com/defensenews/?p=88590",
+      "title": "Russia expands military sites near Finland as tensions with Europe mount",
+      "source": "Defense News",
+      "source_url": "https://www.defensenews.com/global/europe/2026/12/04/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount/",
+      "published": "2026-12-04T19:04:15+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "ae928bb99ea7c9849765f165926b5d91",
+      "title": "Iranian President Masoud Pezeshkian welcomes Pakistan's proposal for resumption of talks with US  #KUNA",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2128925480363479112",
+      "published": "2026-12-04T18:52:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1796393157",
+      "title": "Trump\u2019s ex-national security adviser Bolton sentenced to six months in prison",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+      "published": "2026-12-04T18:31:20+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/mena/2026/12/04/france-proposes-plan-to-keep-peacekeepers-in-lebanon-days-before-unifils-mandate-expires/",
+      "title": "France proposes plan to keep peacekeepers in Lebanon, days before Unifil's mandate expires",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/04/france-proposes-plan-to-keep-peacekeepers-in-lebanon-days-before-unifils-mandate-expires/",
+      "published": "2026-12-04T18:12:24+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Lebanon",
+        "city": null,
+        "lat": 33.8547,
+        "lng": 35.8623
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1796406960",
+      "title": "Jerusalem Daily: Newborn dies of cold in Gaza",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/jerusalem-daily-newborn-dies-of-cold-in-gaza?traffic_source=rss",
+      "published": "2026-12-04T18:12:02+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.7683,
+        "lng": 35.2137
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/business/money/2026/12/04/money-me-i-dont-think-real-estate-is-a-safe-investment-after-my-family-lost-land-in-iraq-war/",
+      "title": "Money & Me: \u2018I don\u2019t think real estate is a safe investment after my family lost land in Iraq war\u2019",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/business/money/2026/12/04/money-me-i-dont-think-real-estate-is-a-safe-investment-after-my-family-lost-land-in-iraq-war/",
+      "published": "2026-12-04T17:50:00+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iraq",
+        "city": null,
+        "lat": 33.2232,
+        "lng": 43.6793
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "2a7222b52c5c372ed349e0ad8f041761",
+      "title": "The spokesperson for the IRGCcsays the 18th Summit of Economic Cooperation Organization (ECO) in Tehran proves that Iran\u2019s path is not blocked; rather, it is the Strait of Hormuz that remains blocked.",
+      "source": "Mehr News (RSS.app)",
+      "source_url": "https://x.com/MehrnewsCom/status/2128909902655455454",
+      "published": "2026-12-04T17:50:00+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 35.6892,
+        "lng": 51.389
+      },
+      "credibility": 70,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/arts-culture/music-stage/2026/12/04/from-singing-in-secret-to-the-world-stage-the-rise-of-iraqi-singer-elaf/",
+      "title": "Elaf's journey from singing in secret growing up in Iraq to the world stage",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/arts-culture/music-stage/2026/12/04/from-singing-in-secret-to-the-world-stage-the-rise-of-iraqi-singer-elaf/",
+      "published": "2026-12-04T17:49:00+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iraq",
+        "city": null,
+        "lat": 33.2232,
+        "lng": 43.6793
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1796397671",
+      "title": "Israeli army kills six people near southern Syria buffer zone",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/4/israeli-army-kills-at-least-four-people-near-southern-syria-buffer-zone?traffic_source=rss",
+      "published": "2026-12-04T17:37:57+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.0461,
+        "lng": 34.8516
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.theguardian.com/artanddesign/2026/dec/04/disclaimer-about-gaza-film-hayward-gallery-nan-goldin-southbank-centre",
+      "title": "Gallery\u2019s Gaza disclaimer \u2018outrageous and unnecessary\u2019, says Nan Goldin",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/artanddesign/2026/dec/04/disclaimer-about-gaza-film-hayward-gallery-nan-goldin-southbank-centre",
+      "published": "2026-12-04T17:11:00+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Palestine",
+        "city": null,
+        "lat": 31.5017,
+        "lng": 34.4668
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "db000eeffd6eb4ee643bff637cb9eb7c",
+      "title": "Touristic Enterprises Company (TEC) celebrates its Golden Jubilee under the slogan: \"50 Years of Memories\", by organizing a marathon at Al-Khiran Resort amid a sporting and recreational atmosphere  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2128898270634164467",
+      "published": "2026-12-04T17:04:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://one.sightlinemg.com/defensenews/?p=88587",
+      "title": "Austria to extend compulsory military service to 9 months",
+      "source": "Defense News",
+      "source_url": "https://www.defensenews.com/global/europe/2026/12/04/austria-to-extend-compulsory-military-service-to-9-months/",
+      "published": "2026-12-04T17:02:14+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1796400027",
+      "title": "Beirut protests intensify as Hezbollah weapons case referred to court",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/beirut-protests-intensify-as-hezbollah-weapons-case-referred-to-court?traffic_source=rss",
+      "published": "2026-12-04T16:59:17+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Lebanon",
+        "city": null,
+        "lat": 33.8938,
+        "lng": 35.5018
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1796402151",
+      "title": "NSA releases unprecedented alert about cyber security",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/nsa-releases-unprecedented-alert-about-cyber-security?traffic_source=rss",
+      "published": "2026-12-04T16:44:09+00:00",
+      "type": "cyber",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "3435394fcdce9d96f7d1d6aa528934bf",
+      "title": "#OPEC Secretary General Haitham Al-Ghais: OPEC & OPEC+ alliance form a fundamental pillar for global oil market stability and energy supply security  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2128888698515161226",
+      "published": "2026-12-04T16:26:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline",
+      "title": "Israel\u2019s Eisenkot races to form government before Sunday deadline",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline",
+      "published": "2026-12-04T15:04:53+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.0461,
+        "lng": 34.8516
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://breakingdefense.com/?p=102627",
+      "title": "Lockheed eyes European partners for low-cost, ground-launched JASSM cruise missile: Exec",
+      "source": "Breaking Defense",
+      "source_url": "https://breakingdefense.com/2026/12/lockheed-eyes-european-partners-for-low-cost-ground-launched-jassm-cruise-missile-exec/",
+      "published": "2026-12-04T15:04:14+00:00",
+      "type": "missile",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://breakingdefense.com/?p=102527",
+      "title": "Going CAMPing: Air Force shares timeline for \u2018low cost\u2019 containerized missile program",
+      "source": "Breaking Defense",
+      "source_url": "https://breakingdefense.com/2026/12/going-camping-air-force-shares-timeline-for-low-cost-containerized-missile-program/",
+      "published": "2026-12-04T14:11:42+00:00",
+      "type": "missile",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "12e54f72ffaf1d01efaa8d294d29be52",
+      "title": ". The United Arab Emirates has expressed its solidarity with the Arab Republic of Syria and conveyed its sincere condole...",
+      "source": "WAM News (RSS.app)",
+      "source_url": "https://www.instagram.com/p/DghoeaQN5y5",
+      "published": "2026-12-04T11:47:58+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Syria",
+        "city": null,
+        "lat": 34.8021,
+        "lng": 38.9968
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "f3a4e3e2c7c432c62ef806471f2ace80",
+      "title": ". The United Arab Emirates has condemned in the strongest terms the Houthi group\u2019s targeting of the city of Riyadh, in t...",
+      "source": "WAM News (RSS.app)",
+      "source_url": "https://www.instagram.com/p/DghkApAtNiK",
+      "published": "2026-12-04T11:08:57+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Saudi Arabia",
+        "city": null,
+        "lat": 24.7136,
+        "lng": 46.6753
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://one.sightlinemg.com/defensenews/?p=88540",
+      "title": "NATO to launch counter-drone eastern flank deterrence initiative next year",
+      "source": "Defense News",
+      "source_url": "https://www.defensenews.com/global/europe/2026/12/04/nato-to-launch-counter-drone-eastern-flank-deterrence-initiative-next-year/",
+      "published": "2026-12-04T10:34:46+00:00",
+      "type": "drone",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
     {
       "id": "5a676fb598331e41e768af665b3286c7",
       "title": "KPC: #Kuwait oil price is down USD 1.66 to reach USD 79.23 pb @kpcofficialkw  #KUNA",
@@ -69,116 +553,6 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1796375293",
-      "title": "Man rescued from railway tracks seconds before train passes in Vietnam",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-vietnam-train?traffic_source=rss",
-      "published": "2026-12-04T09:09:47+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1796363800",
-      "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss",
-      "published": "2026-12-04T09:09:16+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Palestine",
-        "city": null,
-        "lat": 31.5017,
-        "lng": 34.4668
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/04/hezbollah-day-of-anger-lebanon-explosives-case/",
-      "title": "Hezbollah calls for \u2018day of anger\u2019 as protests over explosives case enter fourth day",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/04/hezbollah-day-of-anger-lebanon-explosives-case/",
-      "published": "2026-12-04T08:56:51+00:00",
-      "type": "explosion",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1796373922",
-      "title": "Fire at Russian nuclear research centre kills five, no wider risk reported",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss",
-      "published": "2026-12-04T08:54:56+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/04/about-500-international-stabilisation-force-troops-could-be-sent-to-gaza-by-february-says-commander/",
-      "title": "About 500 International Stabilisation Force troops could be sent to Gaza by February, says commander",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/04/about-500-international-stabilisation-force-troops-could-be-sent-to-gaza-by-february-says-commander/",
-      "published": "2026-12-04T07:56:50+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Palestine",
-        "city": null,
-        "lat": 31.5017,
-        "lng": 34.4668
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "d00526716ea49e9bc09f4d6f0e324b33",
       "title": "Iran\u2019s Ambassador to the United Nations Gholamhossein Darzi, says security in the Persian Gulf, the Sea of Oman and the Strait of Hormuz cannot be selective or achieved at the expense of Iran's sovereign rights.",
       "source": "Mehr News (RSS.app)",
@@ -201,121 +575,11 @@
       }
     },
     {
-      "id": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/",
-      "title": "Oil prices edge lower as rising US supply offsets Strait of Hormuz disruption",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/",
-      "published": "2026-12-04T07:45:50+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 26.5,
-        "lng": 56.5
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "cd6895cf54076fb7022a41a6485d0741",
       "title": "Kuwaiti Sidr honey .. from desert trees to global awards of quality (Report)  #KUNA #Kuwait",
       "source": "KUNA Kuwait (RSS.app)",
       "source_url": "https://x.com/kuna_en/status/2128755860595741062",
       "published": "2026-12-04T07:38:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/04/iraqs-al-zaidi-and-al-sadr-rally-supporters-for-unified-baghdad-prayer-against-corruption/",
-      "title": "Iraq's Al Zaidi and Al Sadr rally supporters for unified Baghdad prayer against corruption",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/04/iraqs-al-zaidi-and-al-sadr-rally-supporters-for-unified-baghdad-prayer-against-corruption/",
-      "published": "2026-12-04T07:31:44+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iraq",
-        "city": null,
-        "lat": 33.3152,
-        "lng": 44.3661
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "058ef9b65dbfe2589e8ed859ea6b625b",
-      "title": "WHO chief warns of rising meningitis cases in Gaza with over 530 infections, four deaths  #KUNA",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2128706078342799589",
-      "published": "2026-12-04T04:20:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Palestine",
-        "city": null,
-        "lat": 31.5017,
-        "lng": 34.4668
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "d5b5f975b0c2c5925a1310329e709cbe",
-      "title": "Coalition air defenses intercept, destroy Houthi cruise missile in Riyadh region  #KUNA",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2128700874004324666",
-      "published": "2026-12-04T04:00:00+00:00",
-      "type": "missile",
-      "status": "confirmed",
-      "location": {
-        "country": "Saudi Arabia",
-        "city": null,
-        "lat": 24.7136,
-        "lng": 46.6753
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "8ccd95e734e03478fc7c3a946990a12f",
-      "title": "#Thailand Embassy celebrates National Day, reaffirms strong ties with #Kuwait  #KUNA #KUWAIT",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2128628704049807550",
-      "published": "2026-12-03T23:13:00+00:00",
       "type": "incident",
       "status": "confirmed",
       "location": {
@@ -443,50 +707,6 @@
       }
     },
     {
-      "id": "e354501f838a8def8386d7fcd89a6185",
-      "title": "#NVIDIA reaffirms commitment to #US_national_security policy  #KUNA #KUWAIT",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2128590136531190031",
-      "published": "2026-12-03T20:40:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.defensenews.com/news/2026/12/03/us-general-outlines-gaza-peacekeeping-deployment-of-500-troops/",
-      "title": "US general outlines Gaza peacekeeping deployment of 500 troops",
-      "source": "Defense News",
-      "source_url": "https://www.defensenews.com/global/mideast-africa/2026/12/03/us-general-outlines-gaza-peacekeeping-deployment-of-500-troops/",
-      "published": "2026-12-03T20:28:11+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Palestine",
-        "city": null,
-        "lat": 31.5017,
-        "lng": 34.4668
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine",
       "title": "Head of Canada\u2019s human rights museum resigns over Palestine exhibit controversy",
       "source": "The Guardian",
@@ -532,17 +752,17 @@
     },
     {
       "id": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel",
-      "title": "Lebanon\u2019s government faces test of will in clashes with Hezbollah over arms shipment",
+      "title": "A checkpoint stop, explosives and street protests: are Hezbollah and Lebanese state on a collision course?",
       "source": "The Guardian",
       "source_url": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel",
       "published": "2026-12-03T19:22:03+00:00",
-      "type": "naval",
+      "type": "explosion",
       "status": "unconfirmed",
       "location": {
-        "country": "Lebanon",
+        "country": null,
         "city": null,
-        "lat": 33.8547,
-        "lng": 35.8623
+        "lat": 29.0,
+        "lng": 48.0
       },
       "credibility": 90,
       "is_government": false,
@@ -597,50 +817,6 @@
       }
     },
     {
-      "id": "https://one.sightlinemg.com/defensenews/news/2026/12/03/us-army-must-hone-basics-of-maps-compasses-amid-tech-frenzy-2cr-top-says/",
-      "title": "US Army must hone basics of maps, compasses amid tech frenzy, 2CR top says",
-      "source": "Defense News",
-      "source_url": "https://www.defensenews.com/land/2026/12/03/us-army-must-hone-basics-of-maps-compasses-amid-tech-frenzy-2cr-top-says/",
-      "published": "2026-12-03T17:51:13+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Oman",
-        "city": null,
-        "lat": 23.5859,
-        "lng": 58.4059
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.defensenews.com/news/2026/12/03/pentagon-turns-cybersecurity-focus-to-weapons-systems-operational-technology/",
-      "title": "Pentagon turns cybersecurity focus to weapons systems, operational technology",
-      "source": "Defense News",
-      "source_url": "https://www.defensenews.com/digital-show-dailies/landeuro/2026/12/03/pentagon-turns-cybersecurity-focus-to-weapons-systems-operational-technology/",
-      "published": "2026-12-03T17:26:22+00:00",
-      "type": "cyber",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "a24595cfc7625a523e05c103ed86f98c",
       "title": ". The International Affairs Office at the UAE Presidential Court will advance global water security through two strategi...",
       "source": "WAM News (RSS.app)",
@@ -663,50 +839,6 @@
       }
     },
     {
-      "id": "https://www.defensenews.com/news/2026/12/03/how-deepening-ties-between-russian-chinese-submarines-could-impact-the-us-military/",
-      "title": "How deepening ties between Russian-Chinese submarines could impact the US military",
-      "source": "Defense News",
-      "source_url": "https://www.defensenews.com/global/asia-pacific/2026/12/03/how-deepening-ties-between-russian-chinese-submarines-could-impact-the-us-military/",
-      "published": "2026-12-03T17:16:00+00:00",
-      "type": "naval",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://one.sightlinemg.com/defensenews/news/2026/12/03/us-air-force-cloud-breach-underscores-risks-ahead-of-2027-zero-trust-deadline/",
-      "title": "US Air Force cloud breach underscores risks ahead of 2027 zero trust deadline",
-      "source": "Defense News",
-      "source_url": "https://www.defensenews.com/industry/techwatch/2026/12/03/us-air-force-cloud-breach-underscores-risks-ahead-of-2027-zero-trust-deadline/",
-      "published": "2026-12-03T16:36:58+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://breakingdefense.com/?p=102446",
       "title": "NATO pushing ahead with Eastern Flank \u2018kill web,\u2019 US Army general says",
       "source": "Breaking Defense",
@@ -721,28 +853,6 @@
         "lng": 48.0
       },
       "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://one.sightlinemg.com/defensenews/news/2026/12/03/us-army-revamps-recruiting-to-focus-on-precision-screening-for-high-need-jobs/",
-      "title": "US Army revamps recruiting to focus on \u2018precision\u2019 screening for high-need jobs",
-      "source": "Defense News",
-      "source_url": "https://www.defensenews.com/land/2026/12/03/us-army-revamps-recruiting-to-focus-on-precision-screening-for-high-need-jobs/",
-      "published": "2026-12-03T15:01:31+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -839,50 +949,6 @@
       }
     },
     {
-      "id": "09ef573f3eaf2ddcc40facf3f9d59fa8",
-      "title": "Weekly security report #\u0645\u0645\u0644\u0643\u0629_\u0627\u0644\u0628\u062d\u0631\u064a\u0646 #\u0648\u0632\u0627\u0631\u0629_\u0627\u0644\u062f\u0627\u062e\u0644\u064a\u0629 #\u0627\u0644\u0623\u0645\u0646_\u0641\u064a_\u0623\u0633\u0628\u0648\u0639 #Bahrain #Moi",
-      "source": "Bahrain MOI (RSS.app)",
-      "source_url": "https://www.instagram.com/p/Dge68cKtt2Z",
-      "published": "2026-12-03T10:35:45+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Bahrain",
-        "city": null,
-        "lat": 26.0667,
-        "lng": 50.5577
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://breakingdefense.com/?p=102347",
-      "title": "\u2018Dour\u2019 US mood over military leadership and slight downtick in support for allies: Reagan poll",
-      "source": "Breaking Defense",
-      "source_url": "https://breakingdefense.com/2026/12/dour-us-mood-over-military-leadership-and-slight-downtick-in-support-for-allies-reagan-poll/",
-      "published": "2026-12-03T10:30:00+00:00",
-      "type": "naval",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://www.theguardian.com/world/2026/dec/02/unrwa-sacked-gaza-staff-israeli-hitlist-safety-fears",
       "title": "Unrwa fired 70 Gaza staff over fears of Israeli targeting, head of agency says",
       "source": "The Guardian",
@@ -939,94 +1005,6 @@
         "city": null,
         "lat": 34.8021,
         "lng": 38.9968
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://breakingdefense.com/?p=102363",
-      "title": "NSA urges \u2018immediate\u2019 shift to post-quantum encryption for National Security Systems",
-      "source": "Breaking Defense",
-      "source_url": "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/",
-      "published": "2026-12-02T21:30:00+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://breakingdefense.com/?p=102381",
-      "title": "Trading dragons for tanks: Skyral, once aspiring videogame firm, aids British Army virtual training",
-      "source": "Breaking Defense",
-      "source_url": "https://breakingdefense.com/2026/12/trading-dragons-for-tanks-skyral-once-aspiring-videogame-firm-aids-british-army-virtual-training/",
-      "published": "2026-12-02T21:09:23+00:00",
-      "type": "ground",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://breakingdefense.com/?p=102344",
-      "title": "Israeli defense giants announce partnerships with Morocco\u2019s Al Nasr Industries",
-      "source": "Breaking Defense",
-      "source_url": "https://breakingdefense.com/2026/12/israeli-defense-giants-announce-partnerships-with-moroccos-al-nasr-industries/",
-      "published": "2026-12-02T18:14:49+00:00",
-      "type": "naval",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.theguardian.com/media/2026/dec/02/bbc-announces-independent-review-israel-palestine-lebanon-conflict",
-      "title": "BBC to launch review of its coverage of Israel-Palestine conflict",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/media/2026/dec/02/bbc-announces-independent-review-israel-palestine-lebanon-conflict",
-      "published": "2026-12-02T18:06:56+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
       },
       "credibility": 90,
       "is_government": false,
@@ -1118,94 +1096,6 @@
       },
       "credibility": 100,
       "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o#0",
-      "title": "Inside a West Bank church set on fire by Israeli extremists",
-      "source": "BBC Middle East",
-      "source_url": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-01T19:05:05+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 95,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "2738580f23557d49d8825bd4bfb70c8f",
-      "title": "#Beware .. Filming, publishing, or sharing information related to missile and drone interceptions and their impact sites exposes you to legal liability. #\u062e\u0628\u0631\u062f\u0627\u0631 .. \u0645\u06cc\u0632\u0627\u0626\u0644\u0648\u06ba \u0627\u0648\u0631 \u0688\u0631\u0648\u0646\u0632 \u06a9\u0648 \u0631\u0648\u06a9\u0646\u06d2 \u0627\u0648\u0631 \u0627\u0646 \u06a9\u06d2 \u06af\u0631\u0646\u06d2 \u06a9\u06d2 \u0645\u0642\u0627\u0645\u0627\u062a \u0633\u06d2 \u0645\u062a\u0639\u0644\u0642 \u0645\u0639\u0644\u0648\u0645\u0627\u062a \u06a9\u06cc \u0639\u06a9\u0633 \u0628\u0646\u062f\u06cc\u060c \u0627\u0634\u0627\u0639\u062a \u06cc\u0627 \u062a\u0634\u06c1\u06cc\u0631 \u0622\u067e \u06a9\u0648 \u0642\u0627\u0646\u0648\u0646\u06cc \u062c\u0648\u0627\u0628\u062f\u06c1\u06cc \u06a9\u0627 \u0645\u0633\u062a\u0648\u062c\u0628 \u0679\u06be\u06c1\u0631\u0627\u062a\u06cc \u06c1\u06d2\u06d4",
-      "source": "Saudi MOI (RSS.app)",
-      "source_url": "https://x.com/MOISaudiArabia/status/2127828827686723921",
-      "published": "2026-12-01T18:15:00+00:00",
-      "type": "missile",
-      "status": "confirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o#0",
-      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-      "source": "BBC Middle East",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-01T17:47:29+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 95,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmn907005893o#0",
-      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-      "source": "BBC Middle East",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-01T13:46:27+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 95,
-      "is_government": false,
       "casualties": {
         "total": 0,
         "military": 0,
