@@ -1,20 +1,86 @@
 {
-  "generated_at": "2026-12-05T10:54:36.097444+00:00",
-  "total_incidents": 47,
+  "generated_at": "2026-12-05T19:23:46.171707+00:00",
+  "total_incidents": 49,
   "incidents": [
     {
-      "id": "https://www.aljazeera.com/?t=1796454568",
-      "title": "What\u2019s next for Lebanon; could Hezbollah clash with the government?",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government?traffic_source=rss",
-      "published": "2026-12-05T10:42:21+00:00",
+      "id": "https://www.thenationalnews.com/arts-culture/music-stage/2026/12/05/review-imagine-dragons-bring-bombast-and-vulnerability-to-abu-dhabi-f1/",
+      "title": "Review: Imagine Dragons bring bombast and vulnerability to Abu Dhabi F1",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/arts-culture/music-stage/2026/12/05/review-imagine-dragons-bring-bombast-and-vulnerability-to-abu-dhabi-f1/",
+      "published": "2026-12-05T18:24:00+00:00",
+      "type": "explosion",
+      "status": "unconfirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 24.4539,
+        "lng": 54.3773
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "1717fd16f7efbd10bc49c246bca27628",
+      "title": "First Deputy Prime Minister and Minister of Interior Sheikh Fahad Yousef Saud Al-Sabah affirms that modernizing the naval fleet is a key pillar for maritime security, marking the arrival of the first batch of upgraded Coast Guard vessels reconstructed by Abu Dhabi Ship Building at Sabah Al-Ahmad Coast Guard Base.  #KUNA #Kuwait #CoastGuard",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2129278347934843032",
+      "published": "2026-12-05T18:14:00+00:00",
+      "type": "naval",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 24.4539,
+        "lng": 54.3773
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/mena/2026/12/05/live-iran-war-houthi-rebels-strike-red-sea-port-saudi-arabia/",
+      "title": "Middle East latest: Iran's Araghchi hints at possible shift in nuclear doctrine",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/05/live-iran-war-houthi-rebels-strike-red-sea-port-saudi-arabia/",
+      "published": "2026-12-05T17:23:31+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
-        "country": "Lebanon",
+        "country": "Iran",
         "city": null,
-        "lat": 33.8547,
-        "lng": 35.8623
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1796481637",
+      "title": "Hezbollah chief vows political campaign to defend group\u2019s \u2018existence\u2019",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
+      "published": "2026-12-05T17:15:37+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
       },
       "credibility": 90,
       "is_government": false,
@@ -25,11 +91,33 @@
       }
     },
     {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/05/live-iran-war-doha-forum-jordan-israel-us/",
-      "title": "Middle East latest: Jordan\u2019s FM says Israel is region\u2019s \u2018new bully\u2019",
+      "id": "https://www.thenationalnews.com/news/mena/2026/12/05/saudi-led-coalition-launches-response-as-houthis-threaten-strikes-targeting-riyadh/",
+      "title": "Saudi-led coalition launches response as Houthis threaten strikes targeting Riyadh",
       "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/05/live-iran-war-doha-forum-jordan-israel-us/",
-      "published": "2026-12-05T10:32:59+00:00",
+      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/05/saudi-led-coalition-launches-response-as-houthis-threaten-strikes-targeting-riyadh/",
+      "published": "2026-12-05T17:07:21+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Saudi Arabia",
+        "city": null,
+        "lat": 24.7136,
+        "lng": 46.6753
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/mena/2026/12/05/from-hezbollah-protests-to-israeli-strikes-belgiums-king-experiences-lebanons-reality-first-hand/",
+      "title": "From Hezbollah protests to Israeli strikes, Belgium\u2019s king experiences Lebanon\u2019s reality first-hand",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/05/from-hezbollah-protests-to-israeli-strikes-belgiums-king-experiences-lebanons-reality-first-hand/",
+      "published": "2026-12-05T17:05:48+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
@@ -47,40 +135,18 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1796459077",
-      "title": "\u2018Enough with the siege\u2019: Gaza\u2019s residents battle floodwaters and disease",
+      "id": "https://www.aljazeera.com/?t=1796487462",
+      "title": "Polls close in The Gambia as Adama Barrow seeks third term",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease?traffic_source=rss",
-      "published": "2026-12-05T09:27:29+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Palestine",
-        "city": null,
-        "lat": 31.5017,
-        "lng": 34.4668
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1796416507",
-      "title": "In Yemen\u2019s besieged Taiz, war forces children to learn from home",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss",
-      "published": "2026-12-05T08:57:59+00:00",
+      "source_url": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss",
+      "published": "2026-12-05T17:04:52+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
         "country": null,
         "city": null,
-        "lat": 15.5527,
-        "lng": 48.5164
+        "lat": 29.0,
+        "lng": 48.0
       },
       "credibility": 90,
       "is_government": false,
@@ -91,18 +157,62 @@
       }
     },
     {
-      "id": "a8836f2b78079586314b577f47d228ce",
-      "title": "The United Nations dispatches its first humanitarian convoy to the Yemeni city of Taiz  #KUNA #Kuwait",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2129129039415648364",
-      "published": "2026-12-05T08:21:00+00:00",
+      "id": "https://www.aljazeera.com/?t=1796482886",
+      "title": "Armed men kill at least 30 in village attacks in central Nigeria",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
+      "published": "2026-12-05T16:51:11+00:00",
       "type": "incident",
-      "status": "confirmed",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+      "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+      "published": "2026-12-05T16:23:16+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
       "location": {
         "country": "Iran",
         "city": null,
-        "lat": 38.0962,
-        "lng": 46.2738
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "54601edd73d7b49bd774c850ae1b57ed",
+      "title": "#Kuwait's Foreign Minister heads Kuwait's delegation in the ministerial roundtable meeting between the Gulf Cooperation Council (#GCC) and the Nordic-Baltic Eight (NB8), held on the sidelines of the Doha Forum 2026  #KUNA",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2129250209796350314",
+      "published": "2026-12-05T16:23:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Qatar",
+        "city": null,
+        "lat": 25.2854,
+        "lng": 51.531
       },
       "credibility": 95,
       "is_government": true,
@@ -113,20 +223,174 @@
       }
     },
     {
-      "id": "abe63d253b6e44c86e5624bf7708dbde",
-      "title": "#Kuwait Motor Sports Club secures three podium finishes in the second round of the 2026/2027 #Bahrain National Drag Racing Championship  #KUNA",
+      "id": "3c1d7f416242bf9b2f591f3434ac7a09",
+      "title": "#Kuwait's Foreign Minister meets with Iraqi counterpart on the sidelines of the Doha Forum 2026  #KUNA #IRAQ",
       "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2129127235198026023",
-      "published": "2026-12-05T08:14:00+00:00",
-      "type": "naval",
+      "source_url": "https://x.com/kuna_en/status/2129248714963161398",
+      "published": "2026-12-05T16:17:00+00:00",
+      "type": "incident",
       "status": "confirmed",
       "location": {
-        "country": "Kuwait",
+        "country": "Qatar",
         "city": null,
-        "lat": 26.0667,
-        "lng": 50.5577
+        "lat": 25.2854,
+        "lng": 51.531
       },
       "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "53da58db012a352e328a2594413ac40e",
+      "title": "#Kuwait's Foreign Minister participates in the 2026 Doha Forum, under the patronage of the Amir of #Qatar, discussing a range of political, security, and economic issues of regional and international concern  #KUNA",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2129247362245689376",
+      "published": "2026-12-05T16:11:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Qatar",
+        "city": null,
+        "lat": 25.2854,
+        "lng": 51.531
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/mena/2026/12/05/israels-middle-east-policies-come-under-scrutiny-at-doha-forum/",
+      "title": "Israel\u2019s Middle East policies come under scrutiny at Doha Forum",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/05/israels-middle-east-policies-come-under-scrutiny-at-doha-forum/",
+      "published": "2026-12-05T16:00:01+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Qatar",
+        "city": null,
+        "lat": 25.2854,
+        "lng": 51.531
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1796484069",
+      "title": "Iran can\u2019t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
+      "published": "2026-12-05T15:33:49+00:00",
+      "type": "explosion",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Qatar",
+        "city": null,
+        "lat": 25.2854,
+        "lng": 51.531
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1796478484",
+      "title": "Iran\u2019s Araghchi says US war goals have failed, urges negotiated solution",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
+      "published": "2026-12-05T15:20:01+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/mena/2026/12/05/irans-araghchi-hints-at-possible-shift-in-nuclear-doctrine-and-warns-of-very-dangerous-situation/",
+      "title": "Iran's Araghchi hints at possible shift in nuclear doctrine and warns of 'very dangerous' situation",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/05/irans-araghchi-hints-at-possible-shift-in-nuclear-doctrine-and-warns-of-very-dangerous-situation/",
+      "published": "2026-12-05T15:15:25+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/business/energy/2026/12/05/omans-hydrocarbon-economy-to-jump-12-in-2027-as-strait-of-hormuz-stabilises-fitch-says/",
+      "title": "Oman's hydrocarbon economy to jump 12% in 2027 as Strait of Hormuz stabilises, Fitch says",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/business/energy/2026/12/05/omans-hydrocarbon-economy-to-jump-12-in-2027-as-strait-of-hormuz-stabilises-fitch-says/",
+      "published": "2026-12-05T12:53:02+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Oman",
+        "city": null,
+        "lat": 21.4735,
+        "lng": 55.9754
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "78bac94740c4ae069b7274827279da7d",
+      "title": "RT by @CivilDefenceAD: #AbuDhabiPolice and Abu Dhabi Civil Defence Authority teams have successfully contained and extinguished a factory fire that broke out on Saturday 5 December 2026 in the Musaffah area. No injuries were reported, and cooling operations are currently underway. Abu Dhabi Police urges the public to obtain information only from official sources and avoid circulating rumours or unverified information.",
+      "source": "Abu Dhabi Civil Defence (RSS.app)",
+      "source_url": "https://x.com/ADPoliceHQ/status/2129183692010782833",
+      "published": "2026-12-05T11:58:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 24.4539,
+        "lng": 54.3773
+      },
+      "credibility": 100,
       "is_government": true,
       "casualties": {
         "total": 0,
@@ -157,28 +421,6 @@
       }
     },
     {
-      "id": "4f92a9472f34115bc01754159a21549a",
-      "title": "KPC: #Kuwait oil price down USD 3.34 to USD 75.89 pb  #KUNA @kpcofficialkw",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2129111167796686968",
-      "published": "2026-12-05T07:10:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "e9fc25e5ef39d70633379d9334708853",
       "title": "\u062a\u0646\u0628\u064a\u0647 \u0632\u0627\u0644 \u0627\u0644\u062e\u0637\u0631 \u0639\u0646 \u0645\u062d\u0627\u0641\u0638\u0629 \u0641\u0631\u0633\u0627\u0646\u060c \u0644\u0633\u0644\u0627\u0645\u062a\u0643 \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u0641\u064a \u0627\u062a\u0628\u0627\u0639 \u062a\u0639\u0644\u064a\u0645\u0627\u062a #\u0627\u0644\u062f\u0641\u0627\u0639_\u0627\u0644\u0645\u062f\u0646\u064a \u0648\u062a\u062c\u0646\u0628 \u0627\u0644\u062a\u062c\u0645\u0647\u0631 \u0648\u0627\u0644\u062a\u0635\u0648\u064a\u0631 \u0646\u0647\u0627\u0626\u064a\u064b\u0627. \u0641\u064a \u062d\u0627\u0644\u0629 \u0627\u0644\u0637\u0648\u0627\u0631\u0626 \u0627\u062a\u0635\u0644 \u0628\u0627\u0644\u0631\u0642\u0645 (998). Alert: The danger has passed in Farasan Governorate. For your safety, continue following #CivilDefense instructions and avoid gathering and filming. In case of emergency, call (998).",
       "source": "Saudi Civil Defense (RSS.app)",
@@ -193,28 +435,6 @@
         "lng": 48.0
       },
       "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "d8c510b9d7715038cf492a2df5df1de3",
-      "title": "Under the directives of #Kuwait's leadership & within the framework of the \"Kuwait Stands by You\" campaign, Kuwaiti charitable organizations continue their humanitarian efforts (Report)  #KUNA",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2129110280227508625",
-      "published": "2026-12-05T07:07:00+00:00",
-      "type": "naval",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
-      },
-      "credibility": 95,
       "is_government": true,
       "casualties": {
         "total": 0,
@@ -238,50 +458,6 @@
       },
       "credibility": 100,
       "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/uk/2026/12/05/iranian-regime-landlords-own-london-base-of-controversial-charity/",
-      "title": "Iranian regime landlords own London base of controversial charity",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/uk/2026/12/05/iranian-regime-landlords-own-london-base-of-controversial-charity/",
-      "published": "2026-12-05T06:00:01+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/05/lebanese-army-and-hezbollah-hold-talks-as-groups-unrest-spreads-east/",
-      "title": "Lebanon's Deputy PM says Hezbollah's unrest part of 'hardening' of Iran proxies",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/05/lebanese-army-and-hezbollah-hold-talks-as-groups-unrest-spreads-east/",
-      "published": "2026-12-05T05:39:53+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 85,
-      "is_government": false,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -641,28 +817,6 @@
       }
     },
     {
-      "id": "edef94714d0b27645e81981384bd04c3",
-      "title": "\u062a\u0645 \u0625\u0637\u0644\u0627\u0642 \u0625\u0646\u0630\u0627\u0631 \u0645\u0646 \u0627\u0644\u0645\u0646\u0635\u0629 \u0627\u0644\u0648\u0637\u0646\u064a\u0629 \u0644\u0644\u0625\u0646\u0630\u0627\u0631 \u0627\u0644\u0645\u0628\u0643\u0631 \u0641\u064a \u062d\u0627\u0644\u0627\u062a \u0627\u0644\u0637\u0648\u0627\u0631\u0626 \u0641\u064a \u0645\u062d\u0627\u0641\u0638\u0629 \u0634\u0631\u0648\u0631\u0629 \u0644\u0644\u062a\u062d\u0630\u064a\u0631 \u0645\u0646 \u062e\u0637\u0631\u060c \u0627\u062a\u0628\u0639 \u0627\u0644\u0622\u062a\u064a: A warning has been issued by the National Early Warning Platform in Sharurah Governorate to alert of a potential danger. Please follow the instructions below:",
-      "source": "Saudi Civil Defense (RSS.app)",
-      "source_url": "https://x.com/SaudiDCD/status/2128780760106602713",
-      "published": "2026-12-04T09:17:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 25.3463,
-        "lng": 55.4209
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "d00526716ea49e9bc09f4d6f0e324b33",
       "title": "Iran\u2019s Ambassador to the United Nations Gholamhossein Darzi, says security in the Persian Gulf, the Sea of Oman and the Strait of Hormuz cannot be selective or achieved at the expense of Iran's sovereign rights.",
       "source": "Mehr News (RSS.app)",
@@ -678,28 +832,6 @@
       },
       "credibility": 70,
       "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "885d7f74708226b80f664324087cb976",
-      "title": "\u062a\u0646\u0628\u064a\u0647 \u0632\u0627\u0644 \u0627\u0644\u062e\u0637\u0631 \u0639\u0646 \u0645\u062d\u0627\u0641\u0638\u0629 \u0627\u0644\u0633\u0644\u064a\u0644\u060c \u0644\u0633\u0644\u0627\u0645\u062a\u0643 \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u0641\u064a \u0627\u062a\u0628\u0627\u0639 \u062a\u0639\u0644\u064a\u0645\u0627\u062a #\u0627\u0644\u062f\u0641\u0627\u0639_\u0627\u0644\u0645\u062f\u0646\u064a \u0648\u062a\u062c\u0646\u0628 \u0627\u0644\u062a\u062c\u0645\u0647\u0631 \u0648\u0627\u0644\u062a\u0635\u0648\u064a\u0631 \u0646\u0647\u0627\u0626\u064a\u064b\u0627. \u0641\u064a \u062d\u0627\u0644\u0629 \u0627\u0644\u0637\u0648\u0627\u0631\u0626 \u0627\u062a\u0635\u0644 \u0628\u0627\u0644\u0631\u0642\u0645 (911). Alert: The danger has passed in As Sulayyil Governorate. For your safety, continue following #CivilDefense instructions and avoid gathering and filming. In case of emergency, call (911).",
-      "source": "Saudi Civil Defense (RSS.app)",
-      "source_url": "https://x.com/SaudiDCD/status/2128623443214037136",
-      "published": "2026-12-03T22:52:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 100,
-      "is_government": true,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -839,28 +971,6 @@
       }
     },
     {
-      "id": "a24595cfc7625a523e05c103ed86f98c",
-      "title": ". The International Affairs Office at the UAE Presidential Court will advance global water security through two strategi...",
-      "source": "WAM News (RSS.app)",
-      "source_url": "https://www.instagram.com/p/DgfphqsttZR",
-      "published": "2026-12-03T17:18:40+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 23.4241,
-        "lng": 53.8478
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero#0",
       "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
       "source": "BBC Middle East",
@@ -964,72 +1074,6 @@
       },
       "credibility": 90,
       "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.theguardian.com/world/2026/dec/02/syria-general-arrested-france-chemical-attacks-2013-bassam-al-hassan",
-      "title": "Syrian ex-general accused over chemical weapons use held in France",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/02/syria-general-arrested-france-chemical-attacks-2013-bassam-al-hassan",
-      "published": "2026-12-02T22:56:58+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Syria",
-        "city": null,
-        "lat": 34.8021,
-        "lng": 38.9968
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "ce78d12cd4b7c894288fab07184c4c2f",
-      "title": "Iran's armed forces chief of staff warned that if the enemy acts foolishly, all energy platforms in the region will be destroyed.",
-      "source": "Mehr News (RSS.app)",
-      "source_url": "https://x.com/MehrnewsCom/status/2128165515936043414",
-      "published": "2026-12-02T16:32:00+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 70,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "e4d8776e3063c89e9e923adada26e51b",
-      "title": "Senior Israel Ministry of Defense officials take the stage at #DefenseTechWeek, revealing what\u2019s next for Israel\u2019s defense: from the first flight test of Arrow 4 and invisible HPM energy weapons, to space and defense exports\ud83d\udc47",
-      "source": "Israel MOD (RSS.app)",
-      "source_url": "https://x.com/Israel_MOD/status/2128108874263585108",
-      "published": "2026-12-02T12:47:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 95,
-      "is_government": true,
       "casualties": {
         "total": 0,
         "military": 0,
