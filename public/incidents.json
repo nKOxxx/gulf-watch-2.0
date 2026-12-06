@@ -1,7 +1,249 @@
 {
-  "generated_at": "2026-12-05T19:23:46.171707+00:00",
-  "total_incidents": 49,
+  "generated_at": "2026-12-06T01:46:13.311338+00:00",
+  "total_incidents": 46,
   "incidents": [
+    {
+      "id": "8e2d1fb6d038e654388b2ec7d6ec7d40",
+      "title": "#Coalition forces shoot down Houthi drone in #Saudi_Arabia  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2129385899918012442",
+      "published": "2026-12-06T01:22:00+00:00",
+      "type": "drone",
+      "status": "confirmed",
+      "location": {
+        "country": "Saudi Arabia",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1796512890",
+      "title": "New Yorkers march to honour Chinese chef killed in subway attack",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
+      "published": "2026-12-06T01:04:55+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1796516292",
+      "title": "Cars swept away as floods devastate Portugal\u2019s Azores",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss",
+      "published": "2026-12-06T00:21:19+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1796512018",
+      "title": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
+      "published": "2026-12-06T00:00:00+00:00",
+      "type": "ground",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Lebanon",
+        "city": null,
+        "lat": 33.8938,
+        "lng": 35.5018
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1796514321",
+      "title": "Full stop saves Palestine Action protester from \u2018terrorism\u2019 arrest",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/full-stop-saves-palestine-action-protester-from-terrorism-arrest?traffic_source=rss",
+      "published": "2026-12-05T23:47:47+00:00",
+      "type": "raid",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 31.9522,
+        "lng": 35.2332
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1796505380",
+      "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+      "published": "2026-12-05T23:34:18+00:00",
+      "type": "ground",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1796499066",
+      "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
+      "published": "2026-12-05T22:16:18+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "874a8e397a94e6ddc2cf6f541d3804b2",
+      "title": "Kuwait claims the titles in the women's and juniors' categories at the 2026 Gulf Padel Cup, while the men's team finished third.  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2129326196861055095",
+      "published": "2026-12-05T21:25:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://breakingdefense.com/?p=102842",
+      "title": "Laser focused: Caudle urges Pentagon-wide directed energy strategy",
+      "source": "Breaking Defense",
+      "source_url": "https://breakingdefense.com/2026/12/laser-focused-caudle-urges-pentagon-wide-directed-energy-strategy/",
+      "published": "2026-12-05T21:18:11+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://breakingdefense.com/?p=102833",
+      "title": "OMB chief still wants $1.5T for defense, but Dems signal that\u2019s \u2018not realistic\u2019",
+      "source": "Breaking Defense",
+      "source_url": "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic/",
+      "published": "2026-12-05T20:41:44+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://breakingdefense.com/?p=102822",
+      "title": "Air Force, DIU pick seven contenders to replace Reaper in MMA program",
+      "source": "Breaking Defense",
+      "source_url": "https://breakingdefense.com/2026/12/air-force-diu-pick-seven-contenders-to-replace-reaper-in-mma-program/",
+      "published": "2026-12-05T20:20:15+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
     {
       "id": "https://www.thenationalnews.com/arts-culture/music-stage/2026/12/05/review-imagine-dragons-bring-bombast-and-vulnerability-to-abu-dhabi-f1/",
       "title": "Review: Imagine Dragons bring bombast and vulnerability to Abu Dhabi F1",
@@ -69,28 +311,6 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1796481637",
-      "title": "Hezbollah chief vows political campaign to defend group\u2019s \u2018existence\u2019",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
-      "published": "2026-12-05T17:15:37+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://www.thenationalnews.com/news/mena/2026/12/05/saudi-led-coalition-launches-response-as-houthis-threaten-strikes-targeting-riyadh/",
       "title": "Saudi-led coalition launches response as Houthis threaten strikes targeting Riyadh",
       "source": "The National UAE",
@@ -127,50 +347,6 @@
         "lng": 34.8516
       },
       "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1796487462",
-      "title": "Polls close in The Gambia as Adama Barrow seeks third term",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss",
-      "published": "2026-12-05T17:04:52+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1796482886",
-      "title": "Armed men kill at least 30 in village attacks in central Nigeria",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
-      "published": "2026-12-05T16:51:11+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -223,50 +399,6 @@
       }
     },
     {
-      "id": "3c1d7f416242bf9b2f591f3434ac7a09",
-      "title": "#Kuwait's Foreign Minister meets with Iraqi counterpart on the sidelines of the Doha Forum 2026  #KUNA #IRAQ",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2129248714963161398",
-      "published": "2026-12-05T16:17:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Qatar",
-        "city": null,
-        "lat": 25.2854,
-        "lng": 51.531
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "53da58db012a352e328a2594413ac40e",
-      "title": "#Kuwait's Foreign Minister participates in the 2026 Doha Forum, under the patronage of the Amir of #Qatar, discussing a range of political, security, and economic issues of regional and international concern  #KUNA",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2129247362245689376",
-      "published": "2026-12-05T16:11:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Qatar",
-        "city": null,
-        "lat": 25.2854,
-        "lng": 51.531
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://www.thenationalnews.com/news/mena/2026/12/05/israels-middle-east-policies-come-under-scrutiny-at-doha-forum/",
       "title": "Israel\u2019s Middle East policies come under scrutiny at Doha Forum",
       "source": "The National UAE",
@@ -289,50 +421,6 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1796484069",
-      "title": "Iran can\u2019t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
-      "published": "2026-12-05T15:33:49+00:00",
-      "type": "explosion",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Qatar",
-        "city": null,
-        "lat": 25.2854,
-        "lng": 51.531
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1796478484",
-      "title": "Iran\u2019s Araghchi says US war goals have failed, urges negotiated solution",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
-      "published": "2026-12-05T15:20:01+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://www.thenationalnews.com/news/mena/2026/12/05/irans-araghchi-hints-at-possible-shift-in-nuclear-doctrine-and-warns-of-very-dangerous-situation/",
       "title": "Iran's Araghchi hints at possible shift in nuclear doctrine and warns of 'very dangerous' situation",
       "source": "The National UAE",
@@ -345,28 +433,6 @@
         "city": null,
         "lat": 32.4279,
         "lng": 53.688
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/business/energy/2026/12/05/omans-hydrocarbon-economy-to-jump-12-in-2027-as-strait-of-hormuz-stabilises-fitch-says/",
-      "title": "Oman's hydrocarbon economy to jump 12% in 2027 as Strait of Hormuz stabilises, Fitch says",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/business/energy/2026/12/05/omans-hydrocarbon-economy-to-jump-12-in-2027-as-strait-of-hormuz-stabilises-fitch-says/",
-      "published": "2026-12-05T12:53:02+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Oman",
-        "city": null,
-        "lat": 21.4735,
-        "lng": 55.9754
       },
       "credibility": 85,
       "is_government": false,
@@ -685,94 +751,6 @@
       }
     },
     {
-      "id": "https://breakingdefense.com/?p=102627",
-      "title": "Lockheed eyes European partners for low-cost, ground-launched JASSM cruise missile: Exec",
-      "source": "Breaking Defense",
-      "source_url": "https://breakingdefense.com/2026/12/lockheed-eyes-european-partners-for-low-cost-ground-launched-jassm-cruise-missile-exec/",
-      "published": "2026-12-04T15:04:14+00:00",
-      "type": "missile",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://breakingdefense.com/?p=102527",
-      "title": "Going CAMPing: Air Force shares timeline for \u2018low cost\u2019 containerized missile program",
-      "source": "Breaking Defense",
-      "source_url": "https://breakingdefense.com/2026/12/going-camping-air-force-shares-timeline-for-low-cost-containerized-missile-program/",
-      "published": "2026-12-04T14:11:42+00:00",
-      "type": "missile",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "12e54f72ffaf1d01efaa8d294d29be52",
-      "title": ". The United Arab Emirates has expressed its solidarity with the Arab Republic of Syria and conveyed its sincere condole...",
-      "source": "WAM News (RSS.app)",
-      "source_url": "https://www.instagram.com/p/DghoeaQN5y5",
-      "published": "2026-12-04T11:47:58+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Syria",
-        "city": null,
-        "lat": 34.8021,
-        "lng": 38.9968
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "f3a4e3e2c7c432c62ef806471f2ace80",
-      "title": ". The United Arab Emirates has condemned in the strongest terms the Houthi group\u2019s targeting of the city of Riyadh, in t...",
-      "source": "WAM News (RSS.app)",
-      "source_url": "https://www.instagram.com/p/DghkApAtNiK",
-      "published": "2026-12-04T11:08:57+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Saudi Arabia",
-        "city": null,
-        "lat": 24.7136,
-        "lng": 46.6753
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://one.sightlinemg.com/defensenews/?p=88540",
       "title": "NATO to launch counter-drone eastern flank deterrence initiative next year",
       "source": "Defense News",
@@ -831,28 +809,6 @@
         "lng": 53.688
       },
       "credibility": 70,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://breakingdefense.com/?p=102590",
-      "title": "Army CTO urges industry teamwork to increase interoperability for modeling and simulation products",
-      "source": "Breaking Defense",
-      "source_url": "https://breakingdefense.com/2026/12/army-cto-urges-industry-teamwork-to-increase-interoperability-for-modeling-and-simulation-products/",
-      "published": "2026-12-03T21:21:25+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 85,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -1049,28 +1005,6 @@
         "city": null,
         "lat": 31.5017,
         "lng": 34.4668
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.theguardian.com/world/2026/dec/03/four-injured-shrapnel-riyadh-office-tower-saudi-houthi-missile",
-      "title": "Four injured by shrapnel in Riyadh as intercepted Houthi missile hits office tower",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/03/four-injured-shrapnel-riyadh-office-tower-saudi-houthi-missile",
-      "published": "2026-12-03T04:22:31+00:00",
-      "type": "missile",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Saudi Arabia",
-        "city": null,
-        "lat": 24.7136,
-        "lng": 46.6753
       },
       "credibility": 90,
       "is_government": false,
