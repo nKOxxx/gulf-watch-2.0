@@ -1,20 +1,64 @@
 {
-  "generated_at": "2026-12-07T23:53:00.866692+00:00",
-  "total_incidents": 56,
+  "generated_at": "2026-12-08T11:01:30.187592+00:00",
+  "total_incidents": 57,
   "incidents": [
     {
-      "id": "https://www.thenationalnews.com/news/us/2026/12/07/trump-threatens-foreign-aid-cuts-and-ending-ukraine-support-if-government-shuts-down/",
-      "title": "Trump threatens foreign aid cuts and ending Ukraine support if government shuts down",
+      "id": "4a6b18d7953510a7a5498a58f08a05e1",
+      "title": "#GCC Chief condemns Iran's attack on Qatari LNG tanker Um Al-Salal, describing it as a serious violation of international norms & a threat to regional security.  #KUNA",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2130253584352616700",
+      "published": "2026-12-08T10:50:00+00:00",
+      "type": "ground",
+      "status": "confirmed",
+      "location": {
+        "country": "Qatar",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "8079b9d047a30b43ed828c8359c4132f",
+      "title": "#Kuwait's Minister of Defense discusses with his #Iraqi counterpart regional developments & ways to enhance & develop defense cooperation between the two countries.  #KUNA",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2130251517131207063",
+      "published": "2026-12-08T10:41:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 33.2232,
+        "lng": 43.6793
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/uae/2026/12/08/indian-embassy-offers-support-to-uae-family-after-fatal-saudi-arabia-road-crash/",
+      "title": "Indian embassy offers support to UAE family after fatal Saudi Arabia road crash",
       "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/us/2026/12/07/trump-threatens-foreign-aid-cuts-and-ending-ukraine-support-if-government-shuts-down/",
-      "published": "2026-12-07T23:24:22+00:00",
+      "source_url": "https://www.thenationalnews.com/news/uae/2026/12/08/indian-embassy-offers-support-to-uae-family-after-fatal-saudi-arabia-road-crash/",
+      "published": "2026-12-08T10:39:07+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
-        "country": null,
+        "country": "UAE",
         "city": null,
-        "lat": 29.0,
-        "lng": 48.0
+        "lat": 23.4241,
+        "lng": 53.8478
       },
       "credibility": 85,
       "is_government": false,
@@ -25,20 +69,20 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1796670514",
-      "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
-      "published": "2026-12-07T22:59:50+00:00",
-      "type": "incident",
+      "id": "https://www.thenationalnews.com/news/gulf/2026/12/08/qatar-accuses-iran-of-hitting-lng-tanker-in-gulf/",
+      "title": "Qatar accuses Iran of hitting LNG tanker in Gulf",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/gulf/2026/12/08/qatar-accuses-iran-of-hitting-lng-tanker-in-gulf/",
+      "published": "2026-12-08T10:36:35+00:00",
+      "type": "ground",
       "status": "unconfirmed",
       "location": {
-        "country": null,
+        "country": "Qatar",
         "city": null,
-        "lat": 29.0,
-        "lng": 48.0
+        "lat": 32.4279,
+        "lng": 53.688
       },
-      "credibility": 90,
+      "credibility": 85,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -47,56 +91,12 @@
       }
     },
     {
-      "id": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-      "title": "Houthis strike Riyadh\u2019s Al Faisaliah Tower and power plant on Saudi resort island",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-      "published": "2026-12-07T22:06:31+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Saudi Arabia",
-        "city": null,
-        "lat": 24.7136,
-        "lng": 46.6753
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1796680801",
-      "title": "Lebanese army fires tear gas at Hezbollah supporters",
+      "id": "https://www.aljazeera.com/?t=1796725354",
+      "title": "How Israel\u2019s ultra-Orthodox parties hold spotlight in new government",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/lebanese-army-fires-tear-gas-at-hezbollah-supporters?traffic_source=rss",
-      "published": "2026-12-07T22:06:12+00:00",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/how-israels-ultra-orthodox-parties-hold-spotlight-in-new-government?traffic_source=rss",
+      "published": "2026-12-08T10:35:51+00:00",
       "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1796677903",
-      "title": "Israeli cruise ship faces pro-Palestinian protests in Italy",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/israeli-cruise-ship-faces-pro-palestinian-protests-in-italy?traffic_source=rss",
-      "published": "2026-12-07T21:14:02+00:00",
-      "type": "naval",
       "status": "unconfirmed",
       "location": {
         "country": "Israel",
@@ -113,18 +113,172 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1796673379",
-      "title": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss",
-      "published": "2026-12-07T21:11:38+00:00",
+      "id": "aacdf332533f53337c6322a5860501bb",
+      "title": "His Highness the Amir's representative, His Highness the Crown Prince, meets with #Iraq's President on the sidelines of the 2026 UN Water Conference in Abu Dhabi, discussing bilateral relations & ways to enhance cooperation.  #KUNA #Kuwait",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2130249234335113296",
+      "published": "2026-12-08T10:32:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 24.4539,
+        "lng": 54.3773
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "4a3f6b4e39138f5de4d50346f0e532be",
+      "title": "flydubai signs an agreement with Airbus confirming its order for 150 A321neo aircraft valued at $24 billion, formalising the agreement announced during the Dubai Airshow in 2025. Deliveries of the new aircraft are expected to commence in 2031.",
+      "source": "Dubai Media Office (RSS.app)",
+      "source_url": "https://x.com/DXBMediaOffice/status/2130247944498757839",
+      "published": "2026-12-08T10:27:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 25.2048,
+        "lng": 55.2708
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/europe/2026/12/08/france-calls-in-the-army-to-help-stop-small-boats-crisis/",
+      "title": "France calls in the army to help stop small boats crisis",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/europe/2026/12/08/france-calls-in-the-army-to-help-stop-small-boats-crisis/",
+      "published": "2026-12-08T09:46:20+00:00",
+      "type": "naval",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/uae/2026/12/08/uae-launches-genetic-health-reports-through-tamm-app-for-900000-people-to-boost-precision-care/",
+      "title": "UAE launches genetic health reports through Tamm app for 900,000 people to boost precision care",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/uae/2026/12/08/uae-launches-genetic-health-reports-through-tamm-app-for-900000-people-to-boost-precision-care/",
+      "published": "2026-12-08T09:29:28+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
-        "country": "Lebanon",
+        "country": "UAE",
         "city": null,
-        "lat": 33.27,
-        "lng": 35.2033
+        "lat": 23.4241,
+        "lng": 53.8478
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "56723e0e0f5508bc99e99e6287932a70",
+      "title": "#Qatar strongly condemns Iran's targeting of Qatari LNG tanker Um Al-Salal, describing it as an act of aggression and a flagrant violation of international law and the #UN Charter  #KUNA",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2130221313318945183",
+      "published": "2026-12-08T08:41:00+00:00",
+      "type": "ground",
+      "status": "confirmed",
+      "location": {
+        "country": "Qatar",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "e07cbc3a94a9b59adc05b957b169686b",
+      "title": "Gulf Cooperation Council (#GCC) Secretary General welcomes the initiative to establish the #UN Friends of Freedom of Navigation Group  #KUNA",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2130220870844977542",
+      "published": "2026-12-08T08:40:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "607088bab0628225c0ad0bc2ab0a9823",
+      "title": "#UN Water Conference 2026 kicked off in Abu Dhabi on Tuesday, with His Highness the Crown Prince Sheikh Sabah Khaled Al-Hamad Al-Sabah representing His Highness the Amir Sheikh Meshal Al-Ahmad Al-Jaber Al-Sabah. The three-day conference aims to strengthen international cooperation in addressing water security challenges, ensure sustainable water resources & accelerate implementation of the 6th UN SDG 2030, concerning clean water & sanitation for all.  #Kuna",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2130213653433491897",
+      "published": "2026-12-08T08:11:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 24.4539,
+        "lng": 54.3773
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1796716507",
+      "title": "Afghanistan says at least three soldiers killed in Pakistani strike",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike?traffic_source=rss",
+      "published": "2026-12-08T08:00:47+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
       },
       "credibility": 90,
       "is_government": false,
@@ -135,20 +289,42 @@
       }
     },
     {
-      "id": "https://www.thenationalnews.com/news/2026/12/07/unsc-resolution-denmark-hospitals-ai/",
-      "title": "UN Security Council adopts resolution to protect hospitals, including from AI arms",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/2026/12/07/unsc-resolution-denmark-hospitals-ai/",
-      "published": "2026-12-07T20:52:57+00:00",
+      "id": "47983ec9e160b4701145496be6fff44c",
+      "title": "#Kuwait's Central Agency for Information Technology (#CAIT), in cooperation with #Microsoft, is spearheading implementation of Unified Government Correspondence System (Tarasul) under the Microsoft Azure Consumption Commitment (MACC) agreement on cloud computing & AI. (Report)  #Kuna",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2130206427729846410",
+      "published": "2026-12-08T07:42:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1796707704",
+      "title": "Palestine Weekly: Eisenkot announces new coalition, amid settler pogroms",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/8/palestine-weekly-eisenkot-announces-new-coalition-amid-settler-pogroms?traffic_source=rss",
+      "published": "2026-12-08T07:28:35+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
         "country": null,
         "city": null,
-        "lat": 29.0,
-        "lng": 48.0
+        "lat": 31.9522,
+        "lng": 35.2332
       },
-      "credibility": 85,
+      "credibility": 90,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -157,20 +333,86 @@
       }
     },
     {
-      "id": "https://www.thenationalnews.com/news/us/2026/12/07/friendly-fire-pentagon-f-16/",
-      "title": "Pentagon drops \u2018friendly fire\u2019 term after US fighter jet mistakenly shot down",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/us/2026/12/07/friendly-fire-pentagon-f-16/",
-      "published": "2026-12-07T20:51:14+00:00",
+      "id": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo#0",
+      "title": "Two years after Assad, optimism gives way to realism in Syria",
+      "source": "BBC Middle East",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T05:53:15+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
-        "country": null,
+        "country": "Syria",
         "city": null,
-        "lat": 29.0,
-        "lng": 48.0
+        "lat": 34.8021,
+        "lng": 38.9968
       },
-      "credibility": 85,
+      "credibility": 95,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
+      "title": "\u2018My goal is to get to Saudi Arabia\u2019: the east Africans trapped in Yemen",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
+      "published": "2026-12-08T05:00:51+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Saudi Arabia",
+        "city": null,
+        "lat": 15.5527,
+        "lng": 48.5164
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.theguardian.com/news/audio/2026/dec/08/israels-anti-netanyahu-government-takes-shape-podcast",
+      "title": "Israel\u2019s anti-Netanyahu government takes shape \u2013 podcast",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/news/audio/2026/dec/08/israels-anti-netanyahu-government-takes-shape-podcast",
+      "published": "2026-12-08T03:00:47+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.0461,
+        "lng": 34.8516
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+      "title": "Houthis strike Riyadh\u2019s Al Faisaliah Tower and power plant on Saudi resort island",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+      "published": "2026-12-08T02:59:17+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Saudi Arabia",
+        "city": null,
+        "lat": 24.7136,
+        "lng": 46.6753
+      },
+      "credibility": 90,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -223,28 +465,6 @@
       }
     },
     {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/07/tucker-carlson-iran-araghchi-interview/",
-      "title": "Iran's Foreign Minister says Middle East needs 'new security structure'",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/07/tucker-carlson-iran-araghchi-interview/",
-      "published": "2026-12-07T20:27:19+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "1bee553f8b36dd7b62ee9866d50467c6",
       "title": ". The United Arab Emirates has condemned in the strongest terms the Houthi group\u2019s targeting of the city of Riyadh, in t...",
       "source": "WAM News (RSS.app)",
@@ -267,42 +487,20 @@
       }
     },
     {
-      "id": "3ff9c76b027a27fe2e6762bdd708f787",
-      "title": "#Kuwait urges all parties to fully comply with the requirements of the International Court of Justice (ICJ) ruling and fully implement UN Security Council Resolution 2669 to achieve lasting stability in #Myanmar  #KUNA",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2130034828699423038",
-      "published": "2026-12-07T20:20:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/2026/12/07/greece-and-bahrain-join-forces-at-un-to-defend-strait-of-hormuz-and-red-sea/",
-      "title": "Greece and Bahrain join forces at UN to defend Strait of Hormuz and Red Sea",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/2026/12/07/greece-and-bahrain-join-forces-at-un-to-defend-strait-of-hormuz-and-red-sea/",
-      "published": "2026-12-07T19:30:52+00:00",
+      "id": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o#0",
+      "title": "Israel is on the verge of a new government. What next?",
+      "source": "BBC Middle East",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-07T19:41:02+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
-        "country": "Bahrain",
+        "country": "Israel",
         "city": null,
-        "lat": 26.0667,
-        "lng": 50.5577
+        "lat": 31.0461,
+        "lng": 34.8516
       },
-      "credibility": 85,
+      "credibility": 95,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -509,28 +707,6 @@
       }
     },
     {
-      "id": "768f85245ffab8e633de5f3eeaa3f616",
-      "title": "Deputy Director General for the Exports and Industrial Development Sector at the Public Authority for Industry (PAI) Mishari Al-Manawer stresses the importance of supporting national exports and opening new market opportunities for #Kuwaiti products  #KUNA",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2129988377713762372",
-      "published": "2026-12-07T17:16:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://www.theguardian.com/news/audio/2026/dec/07/naza-directors-why-we-are-making-gaza-film-available-to-all-the-latest",
       "title": "NAZA directors on why they are publishing Gaza documentary online \u2013 The Latest",
       "source": "The Guardian",
@@ -611,28 +787,6 @@
         "lng": 48.0
       },
       "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o#0",
-      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-      "source": "BBC Middle East",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T15:21:07+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Yemen",
-        "city": null,
-        "lat": 12.7855,
-        "lng": 45.0187
-      },
-      "credibility": 95,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -817,72 +971,6 @@
       }
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno#0",
-      "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-      "source": "BBC Middle East",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T09:34:52+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 95,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
-      "title": "F-16 fighter jet lost after \u2018incorrect targeting\u2019 by US aircraft, military says",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
-      "published": "2026-12-06T23:12:36+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
-      "title": "Israel\u2019s Eisenkot announces formation of new government to oust Netanyahu \u2013 as it happened",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
-      "published": "2026-12-06T23:04:10+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://one.sightlinemg.com/defensenews/?p=88633",
       "title": "Global arms-industry revenue climbs to record in 2025, SIPRI reports",
       "source": "Defense News",
@@ -897,28 +985,6 @@
         "lng": 48.0
       },
       "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko#0",
-      "title": "Watch: What hurdles remain before a new Israeli government forms?",
-      "source": "BBC Middle East",
-      "source_url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-06T22:51:59+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 95,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -1038,14 +1104,14 @@
     },
     {
       "id": "a80cae80cb9e69897f88134f252fd778",
-      "title": "\u062e\u0644\u0627\u0644 \u0623\u0633\u0628\u0648\u0639.. \u0636\u0628\u0637 (25) \u0645\u062e\u0627\u0644\u0641\u064b\u0627 \u0644\u0646\u0638\u0627\u0645 \u0627\u0644\u0628\u064a\u0626\u0629 \u0641\u064a \u0639\u062f\u062f \u0645\u0646 \u0645\u0646\u0627\u0637\u0642 \u0627\u0644\u0645\u0645\u0644\u0643\u0629. @SFES_KSA @security_gov @BG994 @GDM_MOI #\u0644\u0623\u062c\u0644_\u0628\u064a\u0626\u0629_\u0645\u0633\u062a\u062f\u0627\u0645\u0629",
-      "source": "Saudi MOI (RSS.app)",
+      "title": "RT by @SaudiDCD: \u062e\u0644\u0627\u0644 \u0623\u0633\u0628\u0648\u0639.. \u0636\u0628\u0637 (25) \u0645\u062e\u0627\u0644\u0641\u064b\u0627 \u0644\u0646\u0638\u0627\u0645 \u0627\u0644\u0628\u064a\u0626\u0629 \u0641\u064a \u0639\u062f\u062f \u0645\u0646 \u0645\u0646\u0627\u0637\u0642 \u0627\u0644\u0645\u0645\u0644\u0643\u0629. @SFES_KSA @security_gov @BG994 @GDM_MOI #\u0644\u0623\u062c\u0644_\u0628\u064a\u0626\u0629_\u0645\u0633\u062a\u062f\u0627\u0645\u0629",
+      "source": "Saudi Civil Defense (RSS.app)",
       "source_url": "https://x.com/MOISaudiArabia/status/2129516209439723859",
       "published": "2026-12-06T10:00:00+00:00",
       "type": "incident",
       "status": "confirmed",
       "location": {
-        "country": null,
+        "country": "Saudi Arabia",
         "city": null,
         "lat": 29.0,
         "lng": 48.0
@@ -1060,14 +1126,14 @@
     },
     {
       "id": "a80cae80cb9e69897f88134f252fd778",
-      "title": "RT by @SaudiDCD: \u062e\u0644\u0627\u0644 \u0623\u0633\u0628\u0648\u0639.. \u0636\u0628\u0637 (25) \u0645\u062e\u0627\u0644\u0641\u064b\u0627 \u0644\u0646\u0638\u0627\u0645 \u0627\u0644\u0628\u064a\u0626\u0629 \u0641\u064a \u0639\u062f\u062f \u0645\u0646 \u0645\u0646\u0627\u0637\u0642 \u0627\u0644\u0645\u0645\u0644\u0643\u0629. @SFES_KSA @security_gov @BG994 @GDM_MOI #\u0644\u0623\u062c\u0644_\u0628\u064a\u0626\u0629_\u0645\u0633\u062a\u062f\u0627\u0645\u0629",
-      "source": "Saudi Civil Defense (RSS.app)",
+      "title": "\u062e\u0644\u0627\u0644 \u0623\u0633\u0628\u0648\u0639.. \u0636\u0628\u0637 (25) \u0645\u062e\u0627\u0644\u0641\u064b\u0627 \u0644\u0646\u0638\u0627\u0645 \u0627\u0644\u0628\u064a\u0626\u0629 \u0641\u064a \u0639\u062f\u062f \u0645\u0646 \u0645\u0646\u0627\u0637\u0642 \u0627\u0644\u0645\u0645\u0644\u0643\u0629. @SFES_KSA @security_gov @BG994 @GDM_MOI #\u0644\u0623\u062c\u0644_\u0628\u064a\u0626\u0629_\u0645\u0633\u062a\u062f\u0627\u0645\u0629",
+      "source": "Saudi MOI (RSS.app)",
       "source_url": "https://x.com/MOISaudiArabia/status/2129516209439723859",
       "published": "2026-12-06T10:00:00+00:00",
       "type": "incident",
       "status": "confirmed",
       "location": {
-        "country": "Saudi Arabia",
+        "country": null,
         "city": null,
         "lat": 29.0,
         "lng": 48.0
@@ -1147,7 +1213,7 @@
       }
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cklyezl0e366o#1",
+      "id": "https://www.bbc.co.uk/news/articles/cklyezl0e366o#0",
       "title": "Hezbollah says it is launching political campaign to defend its existence",
       "source": "BBC Middle East",
       "source_url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
@@ -1184,50 +1250,6 @@
       },
       "credibility": 100,
       "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "c60328ec09e00357bbdb05b428a11629",
-      "title": "Statement of H.E Ali Saeed Al Neyadi, Chairman of the National Emergency Crisis and Disaster Management Authority #NCEMA on the occasion of International Volunteer Day.",
-      "source": "UAE NCEMA (RSS.app)",
-      "source_url": "https://x.com/NCEMAUAE/status/2129112901613129754",
-      "published": "2026-12-05T07:17:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://one.sightlinemg.com/defensenews/news/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/",
-      "title": "US F-16 goes down near Iran, pilot rescued by drone boat",
-      "source": "Defense News",
-      "source_url": "https://www.defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/",
-      "published": "2026-12-04T23:58:22+00:00",
-      "type": "drone",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 90,
-      "is_government": false,
       "casualties": {
         "total": 0,
         "military": 0,
