@@ -1,14 +1,322 @@
 {
-  "generated_at": "2026-12-12T17:01:24.252017+00:00",
-  "total_incidents": 54,
+  "generated_at": "2026-12-13T06:54:56.305444+00:00",
+  "total_incidents": 53,
   "incidents": [
     {
-      "id": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother",
-      "title": "Gaza baby saved by C-section after Israeli airstrike kills mother",
+      "id": "https://www.aljazeera.com/?t=1797143134",
+      "title": "US Senator displays bomb casing decorated for Christmas",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_us-senator-displays-bomb-casing-for-christmas-131226?traffic_source=rss",
+      "published": "2026-12-13T06:34:03+00:00",
+      "type": "explosion",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797092863",
+      "title": "What the Houthis really want",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/opinions/2026/12/13/what-the-houthis-really-want?traffic_source=rss",
+      "published": "2026-12-13T06:28:21+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797142753",
+      "title": "Hezbollah supporters protest in Lebanon for 12th straight day",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/hezbollah-supporters-protest-in-lebanon-for-12th-straight-day?traffic_source=rss",
+      "published": "2026-12-13T06:25:30+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Lebanon",
+        "city": null,
+        "lat": 33.8547,
+        "lng": 35.8623
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797093062",
+      "title": "Israel\u2019s new government seals the exclusion of Palestinian citizens",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/opinions/2026/12/13/israels-new-government-seals-the-exclusion-of-palestinian-citizens?traffic_source=rss",
+      "published": "2026-12-13T06:24:40+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.0461,
+        "lng": 34.8516
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/business/2026/12/13/2tn-northern-trust-sees-gulf-among-worlds-leading-capital-markets-within-decade/",
+      "title": "$2tn Northern Trust sees Gulf among world\u2019s leading capital markets within decade",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/business/2026/12/13/2tn-northern-trust-sees-gulf-among-worlds-leading-capital-markets-within-decade/",
+      "published": "2026-12-13T06:17:42+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797141797",
+      "title": "Huckabee: Palestinians cause more violence than Israelis in the West Bank",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/huckabee-says-palestinians-cause-more-violence-than-israelis-in-the-occupie?traffic_source=rss",
+      "published": "2026-12-13T06:06:10+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 35.6892,
+        "lng": 51.389
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/lifestyle/2026/12/13/jordans-queen-rania-shares-new-family-portrait-featuring-all-four-granddaughters/",
+      "title": "Jordan's Queen Rania shares new family portrait featuring all four granddaughters",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/lifestyle/2026/12/13/jordans-queen-rania-shares-new-family-portrait-featuring-all-four-granddaughters/",
+      "published": "2026-12-13T05:18:48+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Jordan",
+        "city": null,
+        "lat": 30.5852,
+        "lng": 36.2384
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/mena/2026/12/13/live-latest-iran-war-economy/",
+      "title": "Middle East latest: Scott Bessent says Iran using national holidays to mask 'economic malpractice'",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/13/live-latest-iran-war-economy/",
+      "published": "2026-12-13T05:09:06+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/mena/2026/12/13/netanyahu-declares-start-of-struggle-against-new-israeli-government-amid-rival-protests/",
+      "title": "Netanyahu declares start of 'struggle' against new Israeli government amid rival protests",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/13/netanyahu-declares-start-of-struggle-against-new-israeli-government-amid-rival-protests/",
+      "published": "2026-12-13T05:08:35+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.0461,
+        "lng": 34.8516
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "63475b9a325ecc300756b014c5561a07",
+      "title": "#Coalition forces shoot down Houthi drone targeting #Riyadh  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2131977705595789316",
+      "published": "2026-12-13T05:01:00+00:00",
+      "type": "drone",
+      "status": "confirmed",
+      "location": {
+        "country": "Saudi Arabia",
+        "city": null,
+        "lat": 24.7136,
+        "lng": 46.6753
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797128447",
+      "title": "South Africa probing teen\u2019s flight to Hong Kong without documents check",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/13/south-africa-probing-teens-flight-to-hong-kong-without-documents-check?traffic_source=rss",
+      "published": "2026-12-13T04:37:08+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/us/2026/12/13/trumps-g20-summit-to-focus-on-pageantry-china-ties-and-iran/",
+      "title": "Trump\u2019s G20 summit to focus on pageantry, China ties and Iran",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/us/2026/12/13/trumps-g20-summit-to-focus-on-pageantry-china-ties-and-iran/",
+      "published": "2026-12-13T04:30:00+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/2026/12/13/assad-legacy-sets-tone-for-future-french-syrian-cooperation/",
+      "title": "Assad legacy sets tone for future French-Syrian co-operation",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/2026/12/13/assad-legacy-sets-tone-for-future-french-syrian-cooperation/",
+      "published": "2026-12-13T04:00:00+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Syria",
+        "city": null,
+        "lat": 34.8021,
+        "lng": 38.9968
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "c685cba3dd159536ab3579592812db34",
+      "title": ". The United Arab Emirates has expressed its solidarity with the Republic of Serbia following a factory explosion in Bar...",
+      "source": "WAM News (RSS.app)",
+      "source_url": "https://www.instagram.com/p/Dg3F5XStGkJ",
+      "published": "2026-12-12T19:49:08+00:00",
+      "type": "explosion",
+      "status": "confirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.theguardian.com/world/video/2026/dec/12/baby-delivered-by-c-section-in-gaza-after-mother-killed-in-israeli-strike-video",
+      "title": "Baby delivered by C-section in Gaza after mother killed in Israeli strike \u2013\u00a0video",
       "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother",
-      "published": "2026-12-12T16:35:24+00:00",
-      "type": "airstrike",
+      "source_url": "https://www.theguardian.com/world/video/2026/dec/12/baby-delivered-by-c-section-in-gaza-after-mother-killed-in-israeli-strike-video",
+      "published": "2026-12-12T18:54:51+00:00",
+      "type": "incident",
       "status": "unconfirmed",
       "location": {
         "country": "Palestine",
@@ -25,18 +333,18 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1797085098",
-      "title": "Four killed in drone attack on coastguard HQ in Yemen\u2019s Aden: Authorities",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss",
-      "published": "2026-12-12T16:27:37+00:00",
-      "type": "drone",
+      "id": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother",
+      "title": "Gaza baby saved by C-section after Israeli airstrike kills mother",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother",
+      "published": "2026-12-12T16:35:24+00:00",
+      "type": "airstrike",
       "status": "unconfirmed",
       "location": {
-        "country": "Yemen",
+        "country": "Palestine",
         "city": null,
-        "lat": 12.7855,
-        "lng": 45.0187
+        "lat": 31.5017,
+        "lng": 34.4668
       },
       "credibility": 90,
       "is_government": false,
@@ -69,28 +377,6 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1797088736",
-      "title": "Serbia factory blast: What we know about the disaster and its implications",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications?traffic_source=rss",
-      "published": "2026-12-12T16:09:54+00:00",
-      "type": "explosion",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "493f37d225e6f7f93dc664f38230cff2",
       "title": "#Kuwait's Foreign Ministry expresses solidarity with Somalia following the crash of a military helicopter, which left all those on board dead  #KUNA #KUWAIT",
       "source": "KUNA Kuwait (RSS.app)",
@@ -106,116 +392,6 @@
       },
       "credibility": 95,
       "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1797087574",
-      "title": "Why are tensions between Hezbollah and Lebanon\u2019s government escalating?",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/why-are-tensions-between-hezbollah-and-lebanons-government-escalating?traffic_source=rss",
-      "published": "2026-12-12T15:05:46+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Lebanon",
-        "city": null,
-        "lat": 33.8547,
-        "lng": 35.8623
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1797087309",
-      "title": "Gaza doctors deliver baby after Israeli strike kills pregnant mother",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss",
-      "published": "2026-12-12T14:58:44+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Palestine",
-        "city": null,
-        "lat": 31.5017,
-        "lng": 34.4668
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/2026/12/12/powerful-blast-at-explosives-factory-injures-hundreds-in-serbia/",
-      "title": "Eleven people killed and hundreds injured in explosives factory blast in Serbia",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/2026/12/12/powerful-blast-at-explosives-factory-injures-hundreds-in-serbia/",
-      "published": "2026-12-12T14:58:31+00:00",
-      "type": "explosion",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1797087381",
-      "title": "Jerusalem Daily: Netanyahu calls himself \u2018Israel\u2019s next Prime Minister\u2019",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/jerusalem-daily-netanyahu-calls-himself-israels-next-prime?traffic_source=rss",
-      "published": "2026-12-12T14:57:17+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.7683,
-        "lng": 35.2137
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1797081311",
-      "title": "Iraq denies it is seeking to buy Russian S-400 air defences",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/12/iraq-denies-it-is-seeking-to-buy-russian-s-400-air-defences?traffic_source=rss",
-      "published": "2026-12-12T14:39:43+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iraq",
-        "city": null,
-        "lat": 33.2232,
-        "lng": 43.6793
-      },
-      "credibility": 90,
-      "is_government": false,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -267,28 +443,6 @@
       }
     },
     {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/12/iraq-denies-plans-to-buy-russian-s-400-air-defence-systems-after-trump-remarks/",
-      "title": "Iraq denies plans to buy Russian S-400 air defence systems after Trump remarks",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/12/iraq-denies-plans-to-buy-russian-s-400-air-defence-systems-after-trump-remarks/",
-      "published": "2026-12-12T12:00:44+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iraq",
-        "city": null,
-        "lat": 33.2232,
-        "lng": 43.6793
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "c0f9943b6b63b7bae7c3e3368ee04cb2",
       "title": "\u062a\u0645 \u0625\u0637\u0644\u0627\u0642 \u0625\u0646\u0630\u0627\u0631 \u0645\u0646 \u0627\u0644\u0645\u0646\u0635\u0629 \u0627\u0644\u0648\u0637\u0646\u064a\u0629 \u0644\u0644\u0625\u0646\u0630\u0627\u0631 \u0627\u0644\u0645\u0628\u0643\u0631 \u0641\u064a \u062d\u0627\u0644\u0627\u062a \u0627\u0644\u0637\u0648\u0627\u0631\u0626 \u0641\u064a \u0645\u062d\u0627\u0641\u0638\u0629 \u0641\u0631\u0633\u0627\u0646 \u0644\u0644\u062a\u062d\u0630\u064a\u0631 \u0645\u0646 \u062e\u0637\u0631\u060c \u0627\u062a\u0628\u0639 \u0627\u0644\u0622\u062a\u064a: A warning has been issued by the National Early Warning Platform in Farasan Governorate to alert of a potential danger. Please follow the instructions below:",
       "source": "Saudi Civil Defense (RSS.app)",
@@ -326,72 +480,6 @@
       },
       "credibility": 90,
       "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/12/israeli-strikes-kill-at-least-10-in-gaza-on-eisenkots-first-full-day-as-pm/",
-      "title": "Israeli strikes kill at least 10 in Gaza on Eisenkot's first full day as PM",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/12/israeli-strikes-kill-at-least-10-in-gaza-on-eisenkots-first-full-day-as-pm/",
-      "published": "2026-12-12T11:37:01+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Palestine",
-        "city": null,
-        "lat": 31.5017,
-        "lng": 34.4668
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "62fcb362a8b798475dfeb7dfe900e7ad",
-      "title": "Israeli occupation air raids kill six Palestinians in #Gaza  #KUNA #Kuwait",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2131712233268740119",
-      "published": "2026-12-12T11:26:00+00:00",
-      "type": "airstrike",
-      "status": "confirmed",
-      "location": {
-        "country": "Palestine",
-        "city": null,
-        "lat": 31.5017,
-        "lng": 34.4668
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "6e702a163cecc1b4d88f7cb54d83ae43",
-      "title": "#Kuwait\u2019s Commander of the Air Force & the French Air Force Chief of Staff and Space Force discuss aspects of joint military cooperation & ways to enhance and develop them between the two countries  #KUNA",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2131711305660739622",
-      "published": "2026-12-12T11:22:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
-      },
-      "credibility": 95,
-      "is_government": true,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -479,94 +567,6 @@
         "lng": 34.4668
       },
       "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "df98b09f597b4a07d00c4d3acbd09caa",
-      "title": "KPC: Kuwaiti oil price drops USD 3.88 to USD 70.58 per barrel  #KUNA",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2131667209260847518",
-      "published": "2026-12-12T08:27:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "b23f71271d6d69e9b68b64c3feaff8ca",
-      "title": "Kuwaiti charitable organizations are continuing humanitarian initiatives in Yemen, the Gaza Strip & Sudan, providing medical care, winter relief & essential assistance to people facing severe health & living conditions. (News Report)  #KUNA",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2131638620075217378",
-      "published": "2026-12-12T06:33:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Palestine",
-        "city": null,
-        "lat": 31.5017,
-        "lng": 34.4668
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/12/live-latest-saudi-arabia-houthis-yemen/",
-      "title": "Middle East latest: Houthi drones fired towards Saudi Arabia intercepted",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/12/live-latest-saudi-arabia-houthis-yemen/",
-      "published": "2026-12-12T06:08:36+00:00",
-      "type": "drone",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Saudi Arabia",
-        "city": null,
-        "lat": 23.8859,
-        "lng": 45.0792
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/12/emirati-officers-graduate-from-sandhurst-royal-military-academy/",
-      "title": "Emirati officers graduate from Sandhurst Royal Military Academy",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/12/emirati-officers-graduate-from-sandhurst-royal-military-academy/",
-      "published": "2026-12-12T04:00:00+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 85,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -895,28 +895,6 @@
         "city": null,
         "lat": 32.4279,
         "lng": 53.688
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.theguardian.com/world/video/2026/dec/11/gadi-eisenkot-ousts-netanyahu-and-becomes-new-israeli-prime-minister-video",
-      "title": "Gadi Eisenkot ousts Netanyahu and becomes new Israeli prime minister \u2013\u00a0video",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/video/2026/dec/11/gadi-eisenkot-ousts-netanyahu-and-becomes-new-israeli-prime-minister-video",
-      "published": "2026-12-11T13:11:15+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
       },
       "credibility": 90,
       "is_government": false,
