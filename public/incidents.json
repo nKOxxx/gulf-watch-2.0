@@ -1,14 +1,102 @@
 {
-  "generated_at": "2026-12-18T19:02:22.962418+00:00",
-  "total_incidents": 59,
+  "generated_at": "2026-12-18T22:53:38.131574+00:00",
+  "total_incidents": 54,
   "incidents": [
     {
-      "id": "https://breakingdefense.com/?p=104310",
-      "title": "To build drones for the front lines, you have to go to the front lines",
-      "source": "Breaking Defense",
-      "source_url": "https://breakingdefense.com/2026/12/to-build-drones-for-the-front-lines-you-have-to-go-to-the-front-lines/",
-      "published": "2026-12-18T18:40:44+00:00",
+      "id": "https://www.aljazeera.com/?t=1797628742",
+      "title": "US government to extend Trump tariff refunds to small importers",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
+      "published": "2026-12-18T22:14:40+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797629359",
+      "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
+      "published": "2026-12-18T21:34:12+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Lebanon",
+        "city": null,
+        "lat": 33.8547,
+        "lng": 35.8623
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797607639",
+      "title": "Drones, arms exports: What\u2019s in Japan\u2019s new national security strategy?",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
+      "published": "2026-12-18T20:47:45+00:00",
       "type": "drone",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://one.sightlinemg.com/defensenews/?p=89113",
+      "title": "Germany, RTX\u2019s Raytheon ink $1.9 billion deal for Patriot fire units",
+      "source": "Defense News",
+      "source_url": "https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units/",
+      "published": "2026-12-18T20:13:53+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://breakingdefense.com/?p=101985",
+      "title": "From the departure of two top Army leaders to a new campaign plan: 2026 in review",
+      "source": "Breaking Defense",
+      "source_url": "https://breakingdefense.com/2026/12/from-the-departure-of-two-top-army-leaders-to-a-new-campaign-plan-2026-in-review/",
+      "published": "2026-12-18T20:00:00+00:00",
+      "type": "incident",
       "status": "unconfirmed",
       "location": {
         "country": null,
@@ -25,20 +113,20 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1797609107",
-      "title": "Israeli military to remain in Gaza \u2018a very long time\u2019: Eisenkot",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
-      "published": "2026-12-18T18:23:18+00:00",
+      "id": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o#0",
+      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+      "source": "BBC Middle East",
+      "source_url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T19:57:35+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
-        "country": "Palestine",
+        "country": "Lebanon",
         "city": null,
-        "lat": 31.5017,
-        "lng": 34.4668
+        "lat": 33.8547,
+        "lng": 35.8623
       },
-      "credibility": 90,
+      "credibility": 95,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -81,50 +169,6 @@
         "city": null,
         "lat": 31.0461,
         "lng": 34.8516
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/gulf/2026/12/18/why-bahrain-is-showcasing-the-historic-oil-settlement-of-awali-to-broaden-its-cultural-heritage/",
-      "title": "Why Bahrain is showcasing the historic oil settlement of Awali to broaden its cultural heritage",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/gulf/2026/12/18/why-bahrain-is-showcasing-the-historic-oil-settlement-of-awali-to-broaden-its-cultural-heritage/",
-      "published": "2026-12-18T17:45:00+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Yemen",
-        "city": null,
-        "lat": 12.7855,
-        "lng": 45.0187
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1797615164",
-      "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
-      "published": "2026-12-18T17:38:45+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.7683,
-        "lng": 35.2137
       },
       "credibility": 90,
       "is_government": false,
@@ -245,28 +289,6 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1797611546",
-      "title": "Israel returns Palestinian teenagers\u2019 bodies after months of withholding",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
-      "published": "2026-12-18T16:35:11+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://breakingdefense.com/?p=104305",
       "title": "GM Defense to make Tomahawk missile parts in new deal with Raytheon",
       "source": "Breaking Defense",
@@ -289,56 +311,12 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1797588519",
-      "title": "UK mosques warned to stay vigilant after bomb threats: What we know",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
-      "published": "2026-12-18T16:34:30+00:00",
-      "type": "explosion",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://one.sightlinemg.com/defensenews/?p=89074",
       "title": "Fincantieri tapped to build spy ships for Italy, landing vessels for the US Navy",
       "source": "Defense News",
       "source_url": "https://www.defensenews.com/global/europe/2026/12/18/fincantieri-tapped-to-build-spy-ships-for-italy-landing-vessels-for-the-us-navy/",
       "published": "2026-12-18T16:31:25+00:00",
       "type": "naval",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1797610367",
-      "title": "Russian strike sets wooden Ukrainian church ablaze",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
-      "published": "2026-12-18T16:17:39+00:00",
-      "type": "incident",
       "status": "unconfirmed",
       "location": {
         "country": null,
@@ -411,6 +389,28 @@
         "city": null,
         "lat": 31.0461,
         "lng": 34.8516
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://breakingdefense.com/?p=104310",
+      "title": "To build drones for the front lines, you have to go to the front lines",
+      "source": "Breaking Defense",
+      "source_url": "https://breakingdefense.com/2026/12/to-build-drones-for-the-front-lines-you-have-to-go-to-the-front-lines/",
+      "published": "2026-12-18T15:39:00+00:00",
+      "type": "drone",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
       },
       "credibility": 85,
       "is_government": false,
@@ -817,50 +817,6 @@
       }
     },
     {
-      "id": "https://breakingdefense.com/?p=104247",
-      "title": "Powering America\u2019s drone dominance starts with domestic battery manufacturing",
-      "source": "Breaking Defense",
-      "source_url": "https://breakingdefense.com/2026/12/powering-americas-drone-dominance-starts-with-domestic-battery-manufacturing/",
-      "published": "2026-12-17T20:16:26+00:00",
-      "type": "drone",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://breakingdefense.com/?p=104230",
-      "title": "Europe selects MBDA-led consortium to advance hypersonic interceptor program",
-      "source": "Breaking Defense",
-      "source_url": "https://breakingdefense.com/2026/12/europe-selects-mbda-led-consortium-to-advance-hypersonic-interceptor-program/",
-      "published": "2026-12-17T20:08:31+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://one.sightlinemg.com/defensenews/?p=89025",
       "title": "EU defense R&D fund to cover railgun, lasers and drone swarms in 2027",
       "source": "Defense News",
@@ -983,50 +939,6 @@
         "city": null,
         "lat": 31.0461,
         "lng": 34.8516
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "531c8a1f7b6cbeed2414fa28b8904923",
-      "title": ". The Federal Authority for Identity, Citizenship, Customs and Port Security (ICP) and the Ministry of Foreign Affairs (...",
-      "source": "WAM News (RSS.app)",
-      "source_url": "https://www.instagram.com/p/DhDPOFvI1_-",
-      "published": "2026-12-17T13:01:38+00:00",
-      "type": "naval",
-      "status": "confirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "cd5ea445203763f175a07baefdc6472c",
-      "title": ". Five students from Abu Dhabi University (ADU), supported by EMSTEEL Group, one of the region\u2019s largest publicly listed...",
-      "source": "WAM News (RSS.app)",
-      "source_url": "https://www.instagram.com/p/DhDPG1zIDp2",
-      "published": "2026-12-17T13:00:36+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 24.4539,
-        "lng": 54.3773
       },
       "credibility": 95,
       "is_government": true,
@@ -1249,28 +1161,6 @@
         "lng": 34.8516
       },
       "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/ckj05l606jggo#0",
-      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-      "source": "BBC Middle East",
-      "source_url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-16T16:02:12+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 95,
       "is_government": false,
       "casualties": {
         "total": 0,
