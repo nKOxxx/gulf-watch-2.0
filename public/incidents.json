@@ -1,13 +1,35 @@
 {
-  "generated_at": "2026-12-18T22:53:38.131574+00:00",
-  "total_incidents": 54,
+  "generated_at": "2026-12-19T02:20:00.220887+00:00",
+  "total_incidents": 57,
   "incidents": [
     {
-      "id": "https://www.aljazeera.com/?t=1797628742",
-      "title": "US government to extend Trump tariff refunds to small importers",
+      "id": "https://one.sightlinemg.com/defensenews/?p=89127",
+      "title": "L3Harris breaks ground on $1B rocket motor campus as defense bill stalls",
+      "source": "Defense News",
+      "source_url": "https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls/",
+      "published": "2026-12-19T02:14:00+00:00",
+      "type": "missile",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797634858",
+      "title": "Death toll from mudslide in Peruvian Andes rises to 21",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
-      "published": "2026-12-18T22:14:40+00:00",
+      "source_url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
+      "published": "2026-12-19T01:08:07+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
@@ -25,18 +47,18 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1797629359",
-      "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
+      "id": "https://www.aljazeera.com/?t=1797641422",
+      "title": "Trump threatens to pull US troops in meeting with South Korean leader",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
-      "published": "2026-12-18T21:34:12+00:00",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+      "published": "2026-12-19T00:52:41+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
-        "country": "Lebanon",
+        "country": null,
         "city": null,
-        "lat": 33.8547,
-        "lng": 35.8623
+        "lat": 29.0,
+        "lng": 48.0
       },
       "credibility": 90,
       "is_government": false,
@@ -47,20 +69,86 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1797607639",
-      "title": "Drones, arms exports: What\u2019s in Japan\u2019s new national security strategy?",
+      "id": "https://www.aljazeera.com/?t=1797629754",
+      "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
-      "published": "2026-12-18T20:47:45+00:00",
+      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+      "published": "2026-12-19T00:00:00+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 35.6892,
+        "lng": 51.389
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797513841",
+      "title": "Canada\u2019s commitment to international law stops at Palestine",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss",
+      "published": "2026-12-18T23:55:31+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 31.9522,
+        "lng": 35.2332
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797631210",
+      "title": "Drones hit three ships off Romania, leaving one captain missing",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
+      "published": "2026-12-18T23:24:58+00:00",
       "type": "drone",
       "status": "unconfirmed",
       "location": {
+        "country": "Oman",
+        "city": null,
+        "lat": 21.4735,
+        "lng": 55.9754
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/future/technology/2026/12/18/us-soldier-convicted-of-wire-fraud-after-polymarket-bet-on-maduro-raid/",
+      "title": "US soldier convicted of wire fraud after Polymarket bet on Maduro raid",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/future/technology/2026/12/18/us-soldier-convicted-of-wire-fraud-after-polymarket-bet-on-maduro-raid/",
+      "published": "2026-12-18T23:00:09+00:00",
+      "type": "raid",
+      "status": "unconfirmed",
+      "location": {
         "country": null,
         "city": null,
         "lat": 29.0,
         "lng": 48.0
       },
-      "credibility": 90,
+      "credibility": 85,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -809,28 +897,6 @@
         "lng": 48.0
       },
       "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://one.sightlinemg.com/defensenews/?p=89025",
-      "title": "EU defense R&D fund to cover railgun, lasers and drone swarms in 2027",
-      "source": "Defense News",
-      "source_url": "https://www.defensenews.com/global/europe/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027/",
-      "published": "2026-12-17T18:45:00+00:00",
-      "type": "drone",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
       "is_government": false,
       "casualties": {
         "total": 0,
