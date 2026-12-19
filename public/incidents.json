@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-19T14:21:27.182343+00:00",
-  "total_incidents": 64,
+  "generated_at": "2026-12-19T18:37:47.849608+00:00",
+  "total_incidents": 60,
   "incidents": [
     {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/19/syria-nepal-golan/",
-      "title": "Syria offers to help Nepal seek justice for peacekeepers killed in Golan Heights",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/19/syria-nepal-golan/",
-      "published": "2026-12-19T14:13:36+00:00",
+      "id": "11a421fe96c395229dbdfcb2a8c7beca",
+      "title": "Italy's efforts to maintain diplomatic engagement with Iran have been accompanied by contradictory positions, putting Rome's credibility to the test ahead of a possible visit by an Italian diplomatic delegation to Tehran.",
+      "source": "Mehr News (RSS.app)",
+      "source_url": "https://x.com/MehrnewsCom/status/2134347453520347177",
+      "published": "2026-12-19T17:57:00+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
-        "country": "Syria",
+        "country": "Iran",
         "city": null,
-        "lat": 34.8021,
-        "lng": 38.9968
+        "lat": 35.6892,
+        "lng": 51.389
       },
-      "credibility": 85,
+      "credibility": 70,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -25,12 +25,12 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1797689162",
-      "title": "Russian strike kills a child in Ukraine\u2019s Zaporizhzhia",
+      "id": "https://www.aljazeera.com/?t=1797700712",
+      "title": "Gas station explosion injures several and destroys cars in Nigeria",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
-      "published": "2026-12-19T14:07:34+00:00",
-      "type": "incident",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
+      "published": "2026-12-19T17:22:24+00:00",
+      "type": "explosion",
       "status": "unconfirmed",
       "location": {
         "country": null,
@@ -47,11 +47,55 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1797687434",
-      "title": "Nepal, Syria press Israel for accountability over peacekeepers\u2019 deaths",
+      "id": "https://www.aljazeera.com/?t=1797700578",
+      "title": "Gaza family mourns mother and daughter killed in Israeli strike",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
-      "published": "2026-12-19T13:41:45+00:00",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
+      "published": "2026-12-19T17:20:20+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Palestine",
+        "city": null,
+        "lat": 31.5017,
+        "lng": 34.4668
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797700512",
+      "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+      "published": "2026-12-19T17:19:35+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Yemen",
+        "city": null,
+        "lat": 15.3694,
+        "lng": 44.191
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797698477",
+      "title": "\u2018Palestinian prisoners\u2019 protest Israel\u2019s death penalty law outside embassy",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
+      "published": "2026-12-19T16:46:55+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
@@ -69,20 +113,152 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1797671308",
-      "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
-      "published": "2026-12-19T13:33:31+00:00",
+      "id": "48532ff5c797ca220810b8d843a559a9",
+      "title": "#GCC Chief condemns Houth attack on Saudi power plant.  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2134325129047892125",
+      "published": "2026-12-19T16:28:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Saudi Arabia",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
+      "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
+      "published": "2026-12-19T15:55:16+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
-        "country": "Palestine",
+        "country": "Israel",
         "city": null,
-        "lat": 31.5017,
-        "lng": 34.4668
+        "lat": 31.0461,
+        "lng": 34.8516
       },
       "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797687553",
+      "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+      "published": "2026-12-19T15:45:05+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.0461,
+        "lng": 34.8516
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797692190",
+      "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+      "published": "2026-12-19T15:11:58+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.7683,
+        "lng": 35.2137
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797687877",
+      "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
+      "published": "2026-12-19T15:11:18+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/mena/2026/12/19/iraq-militias-kataib-hezbollah/",
+      "title": "Kataib Hezbollah downplays claims it has been brought under Iraqi state control",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/19/iraq-militias-kataib-hezbollah/",
+      "published": "2026-12-19T14:27:24+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iraq",
+        "city": null,
+        "lat": 33.2232,
+        "lng": 43.6793
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/mena/2026/12/19/syria-nepal-golan/",
+      "title": "Syria offers to help Nepal seek justice for peacekeepers killed in Golan Heights",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/19/syria-nepal-golan/",
+      "published": "2026-12-19T14:13:36+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Syria",
+        "city": null,
+        "lat": 34.8021,
+        "lng": 38.9968
+      },
+      "credibility": 85,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -113,72 +289,6 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1797676275",
-      "title": "Iran targets ship-to-ship transfers \u2013 can it drive down Hormuz shipping?",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
-      "published": "2026-12-19T13:29:43+00:00",
-      "type": "naval",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1797681929",
-      "title": "Russia kills one, injures three in attacks on Ukraine\u2019s Zaporizhzhia",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss",
-      "published": "2026-12-19T13:21:25+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1797676808",
-      "title": "Senior Iranian scholar says Iraq\u2019s PM has \u2018no legitimacy\u2019, is \u2018obeying\u2019 US",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss",
-      "published": "2026-12-19T12:35:33+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "088a67449e10adb7896072ab5955953a",
       "title": "The United Arab Emirates has condemned in the strongest terms the Houthi group\u2019s targeting of power plant in Jazan regio...",
       "source": "WAM News (RSS.app)",
@@ -191,50 +301,6 @@
         "city": null,
         "lat": 29.0,
         "lng": 48.0
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1797674176",
-      "title": "Nepal, Syria want \u2018accountability\u2019 after Israeli strike killed peacekeepers",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
-      "published": "2026-12-19T12:27:30+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "a3d519883b85d1cdd1af37dda0167ac7",
-      "title": "#Kuwait's Minister of Oil extends his heartfelt congratulations to His Highness the Amir on the third anniversary of his accession to power, on behalf of himself & all oil sector personnel  #KUNA",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2134261497115066541",
-      "published": "2026-12-19T12:16:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
       },
       "credibility": 95,
       "is_government": true,
@@ -259,50 +325,6 @@
         "lng": 34.4668
       },
       "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "6ebc063c5341191a1c9de32b2462c265",
-      "title": "#Kuwait's Minister of Electricity, Water and Renewable Energy extends his heartfelt congratulations & best wishes to His Highness the Amir on the third anniversary of his accession to power  #KUNA",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2134260867873067122",
-      "published": "2026-12-19T12:13:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1797681968",
-      "title": "Displaced Iraqis return home as Kataib Hezbollah withdraws",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss",
-      "published": "2026-12-19T12:10:09+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iraq",
-        "city": null,
-        "lat": 33.2232,
-        "lng": 43.6793
-      },
-      "credibility": 90,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -502,28 +524,6 @@
       },
       "credibility": 100,
       "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/uae/2026/12/19/president-sheikh-mohamed-orders-dh37-million-in-urgent-winter-aid-for-gaza/",
-      "title": "President Sheikh Mohamed orders Dh37 million in urgent winter aid for Gaza",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/uae/2026/12/19/president-sheikh-mohamed-orders-dh37-million-in-urgent-winter-aid-for-gaza/",
-      "published": "2026-12-19T05:29:15+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Palestine",
-        "city": null,
-        "lat": 31.5017,
-        "lng": 34.4668
-      },
-      "credibility": 85,
-      "is_government": false,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -1257,28 +1257,6 @@
       }
     },
     {
-      "id": "f2575cf16bcc8aca7a60a52afa061738",
-      "title": "Weekly security report #\u0645\u0645\u0644\u0643\u0629_\u0627\u0644\u0628\u062d\u0631\u064a\u0646 #\u0648\u0632\u0627\u0631\u0629_\u0627\u0644\u062f\u0627\u062e\u0644\u064a\u0629 #\u0627\u0644\u0623\u0645\u0646_\u0641\u064a_\u0623\u0633\u0628\u0648\u0639 #Bahrain #Moi",
-      "source": "Bahrain MOI (RSS.app)",
-      "source_url": "https://www.instagram.com/p/DhC-gP9TuBa",
-      "published": "2026-12-17T10:32:52+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Bahrain",
-        "city": null,
-        "lat": 26.0667,
-        "lng": 50.5577
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives",
       "title": "Blair and Bush \u2018caught short\u2019 by their forces\u2019 strikes on Iraq in 2001, files reveal",
       "source": "The Guardian",
@@ -1294,50 +1272,6 @@
       },
       "credibility": 90,
       "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "c6389082024efebd6e806ccbf66d3830",
-      "title": "\u0627\u0644\u062a\u0642\u0649 \u0633\u0639\u0627\u062f\u0629 \u0627\u0644\u0639\u0645\u064a\u062f \u0633\u0639\u064a\u062f \u0639\u0628\u062f\u0627\u0644\u0644\u0647 \u0627\u0644\u0633\u0648\u064a\u062f\u064a\u060c \u0648\u0643\u064a\u0644 \u0627\u0644\u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u0645\u0633\u0627\u0639\u062f \u0644\u0634\u0624\u0648\u0646 \u0627\u0644\u0623\u0645\u0646 \u0628\u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u062f\u0627\u062e\u0644\u064a\u0629\u060c \u0628\u0648\u0641\u062f \u0627\u0644\u0647\u064a\u0626\u0629 \u0627\u0644\u0627\u062a\u062d\u0627\u062f\u064a\u0629 \u0644\u0644\u0636\u0631\u0627\u0626\u0628\u060c \u0628\u0631\u0626\u0627\u0633\u0629 \u0633\u0639\u0627\u062f\u0629 \u0639\u0628\u062f\u0627\u0644\u0639\u0632\u064a\u0632 \u0645\u062d\u0645\u062f \u0627\u0644\u0645\u0644\u0627\u060c \u0627\u0644\u0645\u062f\u064a\u0631 \u0627\u0644\u0639\u0627\u0645 \u0644\u0644\u0647\u064a\u0626\u0629\u060c \u0648\u0630\u0644\u0643 \u0641\u064a \u0645\u0642\u0631 \u0627\u0644\u0648\u0632\u0627\u0631\u0629 \u0628\u0623\u0628\u0648\u0638\u0628\u064a. \u0648\u062c\u0631\u0649 \u062e\u0644\u0627\u0644 \u0627\u0644\u0644\u0642\u0627\u0621 \u0628\u062d\u062b \u0633\u0628\u0644 \u062a\u0639\u0632\u064a\u0632 \u0627\u0644\u062a\u0639\u0627\u0648\u0646 \u0648\u0627\u0644\u062a\u0646\u0633\u064a\u0642 \u0627\u0644\u0645\u0634\u062a\u0631\u0643\u060c \u0648\u062a\u0628\u0627\u062f\u0644 \u0627\u0644\u062e\u0628\u0631\u0627\u062a \u0648\u0627\u0644\u062a\u062c\u0627\u0631\u0628\u060c \u0648\u0627\u0644\u0627\u0637\u0644\u0627\u0639 \u0639\u0644\u0649 \u0623\u0641\u0636\u0644 \u0627\u0644\u0645\u0645\u0627\u0631\u0633\u0627\u062a \u0641\u064a \u0645\u062e\u062a\u0644\u0641 \u0645\u062c\u0627\u0644\u0627\u062a \u0627\u0644\u0639\u0645\u0644\u060c \u0628\u0645\u0627 \u064a\u0639\u0632\u0632 \u062a\u0643\u0627\u0645\u0644 \u0627\u0644\u0623\u062f\u0648\u0627\u0631 \u0648\u064a\u062f\u0639\u0645 \u0627\u0644\u062c\u0647\u0648\u062f \u0644\u0644\u0627\u0631\u062a\u0642\u0627\u0621 \u0628\u0645\u0633\u062a\u0648\u064a\u0627\u062a \u0627\u0644\u0623\u062f\u0627\u0621\u060c \u0648\u062a\u0637\u0648\u064a\u0631 \u0645\u0646\u0638\u0648\u0645\u0629 \u0627\u0644\u0639\u0645\u0644 \u0627\u0644\u0645\u0624\u0633\u0633\u064a \u0628\u064a\u0646 \u0627\u0644\u062c\u0627\u0646\u0628\u064a\u0646. Brigadier Saeed Abdullah Al Suwaidi, Assistant Undersecretary for Security Affairs at the Ministry of Interior, received a delegation from the Federal Tax Authority, headed by Director General Abdulaziz Mohammed Al Mulla, at the Ministry\u2019s headquarters in",
-      "source": "UAE MOI (RSS.app)",
-      "source_url": "https://x.com/moiuae/status/2133442072455623161",
-      "published": "2026-12-17T06:00:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "c6389082024efebd6e806ccbf66d3830",
-      "title": "\u0627\u0644\u062a\u0642\u0649 \u0633\u0639\u0627\u062f\u0629 \u0627\u0644\u0639\u0645\u064a\u062f \u0633\u0639\u064a\u062f \u0639\u0628\u062f\u0627\u0644\u0644\u0647 \u0627\u0644\u0633\u0648\u064a\u062f\u064a\u060c \u0648\u0643\u064a\u0644 \u0627\u0644\u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u0645\u0633\u0627\u0639\u062f \u0644\u0634\u0624\u0648\u0646 \u0627\u0644\u0623\u0645\u0646 \u0628\u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u062f\u0627\u062e\u0644\u064a\u0629\u060c \u0628\u0648\u0641\u062f \u0627\u0644\u0647\u064a\u0626\u0629 \u0627\u0644\u0627\u062a\u062d\u0627\u062f\u064a\u0629 \u0644\u0644\u0636\u0631\u0627\u0626\u0628\u060c \u0628\u0631\u0626\u0627\u0633\u0629 \u0633\u0639\u0627\u062f\u0629 \u0639\u0628\u062f\u0627\u0644\u0639\u0632\u064a\u0632 \u0645\u062d\u0645\u062f \u0627\u0644\u0645\u0644\u0627\u060c \u0627\u0644\u0645\u062f\u064a\u0631 \u0627\u0644\u0639\u0627\u0645 \u0644\u0644\u0647\u064a\u0626\u0629\u060c \u0648\u0630\u0644\u0643 \u0641\u064a \u0645\u0642\u0631 \u0627\u0644\u0648\u0632\u0627\u0631\u0629 \u0628\u0623\u0628\u0648\u0638\u0628\u064a. \u0648\u062c\u0631\u0649 \u062e\u0644\u0627\u0644 \u0627\u0644\u0644\u0642\u0627\u0621 \u0628\u062d\u062b \u0633\u0628\u0644 \u062a\u0639\u0632\u064a\u0632 \u0627\u0644\u062a\u0639\u0627\u0648\u0646 \u0648\u0627\u0644\u062a\u0646\u0633\u064a\u0642 \u0627\u0644\u0645\u0634\u062a\u0631\u0643\u060c \u0648\u062a\u0628\u0627\u062f\u0644 \u0627\u0644\u062e\u0628\u0631\u0627\u062a \u0648\u0627\u0644\u062a\u062c\u0627\u0631\u0628\u060c \u0648\u0627\u0644\u0627\u0637\u0644\u0627\u0639 \u0639\u0644\u0649 \u0623\u0641\u0636\u0644 \u0627\u0644\u0645\u0645\u0627\u0631\u0633\u0627\u062a \u0641\u064a \u0645\u062e\u062a\u0644\u0641 \u0645\u062c\u0627\u0644\u0627\u062a \u0627\u0644\u0639\u0645\u0644\u060c \u0628\u0645\u0627 \u064a\u0639\u0632\u0632 \u062a\u0643\u0627\u0645\u0644 \u0627\u0644\u0623\u062f\u0648\u0627\u0631 \u0648\u064a\u062f\u0639\u0645 \u0627\u0644\u062c\u0647\u0648\u062f \u0644\u0644\u0627\u0631\u062a\u0642\u0627\u0621 \u0628\u0645\u0633\u062a\u0648\u064a\u0627\u062a \u0627\u0644\u0623\u062f\u0627\u0621\u060c \u0648\u062a\u0637\u0648\u064a\u0631 \u0645\u0646\u0638\u0648\u0645\u0629 \u0627\u0644\u0639\u0645\u0644 \u0627\u0644\u0645\u0624\u0633\u0633\u064a \u0628\u064a\u0646 \u0627\u0644\u062c\u0627\u0646\u0628\u064a\u0646. Brigadier Saeed Abdullah Al Suwaidi, Assistant Undersecretary for Security Affairs at the Ministry of Interior, received a delegation from the Federal Tax Authority, headed by Director General Abdulaziz Mohammed Al Mulla, at the Ministry\u2019s headquarters in",
-      "source": "IDF (RSS.app)",
-      "source_url": "https://x.com/moiuae/status/2133442072455623161",
-      "published": "2026-12-17T06:00:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 95,
-      "is_government": true,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -1372,28 +1306,6 @@
       "source": "The Guardian",
       "source_url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
       "published": "2026-12-16T20:19:39+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
-      "title": "Israel approves new settlement expansion in occupied West Bank",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
-      "published": "2026-12-16T19:45:50+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
