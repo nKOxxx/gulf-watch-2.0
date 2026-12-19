@@ -1,36 +1,14 @@
 {
-  "generated_at": "2026-12-19T18:37:47.849608+00:00",
-  "total_incidents": 60,
+  "generated_at": "2026-12-19T22:19:22.115219+00:00",
+  "total_incidents": 61,
   "incidents": [
     {
-      "id": "11a421fe96c395229dbdfcb2a8c7beca",
-      "title": "Italy's efforts to maintain diplomatic engagement with Iran have been accompanied by contradictory positions, putting Rome's credibility to the test ahead of a possible visit by an Italian diplomatic delegation to Tehran.",
-      "source": "Mehr News (RSS.app)",
-      "source_url": "https://x.com/MehrnewsCom/status/2134347453520347177",
-      "published": "2026-12-19T17:57:00+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 35.6892,
-        "lng": 51.389
-      },
-      "credibility": 70,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1797700712",
-      "title": "Gas station explosion injures several and destroys cars in Nigeria",
+      "id": "https://www.aljazeera.com/?t=1797712937",
+      "title": "Three survivors rescued after US boat strike in Pacific",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
-      "published": "2026-12-19T17:22:24+00:00",
-      "type": "explosion",
+      "source_url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+      "published": "2026-12-19T21:10:29+00:00",
+      "type": "naval",
       "status": "unconfirmed",
       "location": {
         "country": null,
@@ -47,18 +25,18 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1797700578",
-      "title": "Gaza family mourns mother and daughter killed in Israeli strike",
+      "id": "https://www.aljazeera.com/?t=1797707617",
+      "title": "Cuba\u2019s leader warns of \u2018hell on earth\u2019 if attacked as tensions with US rise",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
-      "published": "2026-12-19T17:20:20+00:00",
+      "source_url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
+      "published": "2026-12-19T20:56:48+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
-        "country": "Palestine",
+        "country": null,
         "city": null,
-        "lat": 31.5017,
-        "lng": 34.4668
+        "lat": 29.0,
+        "lng": 48.0
       },
       "credibility": 90,
       "is_government": false,
@@ -69,33 +47,11 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1797700512",
-      "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+      "id": "https://www.aljazeera.com/?t=1797712826",
+      "title": "Israel imposes sweeping movement restrictions across West Bank",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
-      "published": "2026-12-19T17:19:35+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Yemen",
-        "city": null,
-        "lat": 15.3694,
-        "lng": 44.191
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1797698477",
-      "title": "\u2018Palestinian prisoners\u2019 protest Israel\u2019s death penalty law outside embassy",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
-      "published": "2026-12-19T16:46:55+00:00",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
+      "published": "2026-12-19T20:52:16+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
@@ -105,6 +61,182 @@
         "lng": 34.8516
       },
       "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "db03f02b3b88f2bfd01d3eeeb332d56c",
+      "title": "Minister of State for Youth and Sports Affairs Tareq Al-Jalahma extols the launch of the Saudi Super Cup currently hosted by #Kuwait  #KUNA",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2134388905797423187",
+      "published": "2026-12-19T20:42:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Saudi Arabia",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "53e8971c633e7284a09bac9f6577ef6d",
+      "title": "Ambassadors of several Arabian Gulf states to #Kuwait extended their warmest congratulations and best wishes to His Highness the Amir Sheikh Meshal Al-Ahmad Al-Jaber Al-Sabah on the third anniversary of his accession to power, praising his wisdom, vision, and efforts to strengthen Kuwait's security, stability, development, and joint Gulf action  #KUNA",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2134388334961029164",
+      "published": "2026-12-19T20:40:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797697412",
+      "title": "Spain\u2019s rail operator hit by cyberattack, compromising personal data",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
+      "published": "2026-12-19T20:24:59+00:00",
+      "type": "cyber",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "26574553bb2754f8272ad7299b566628",
+      "title": ". President His Highness Sheikh Mohamed bin Zayed Al Nahyan and His Excellency Gadi Eisenkot, Prime Minister of Israel, ...",
+      "source": "WAM News (RSS.app)",
+      "source_url": "https://www.instagram.com/p/DhJKytpNkbg",
+      "published": "2026-12-19T20:18:14+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.0461,
+        "lng": 34.8516
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797701668",
+      "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+      "published": "2026-12-19T20:02:06+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Saudi Arabia",
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o#0",
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "source": "BBC Middle East",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T19:12:38+00:00",
+      "type": "naval",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.0461,
+        "lng": 34.8516
+      },
+      "credibility": 95,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "5c75a147155fbe32b878099fd4a46970",
+      "title": "First Deputy Prime Minister and Minister of Interior Sheikh Fahad Yusuf Saud Al-Sabah attends the conclusion of the Police Sports Federation International Show Jumping Championship  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2134364695893032968",
+      "published": "2026-12-19T19:06:00+00:00",
+      "type": "naval",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "11a421fe96c395229dbdfcb2a8c7beca",
+      "title": "Italy's efforts to maintain diplomatic engagement with Iran have been accompanied by contradictory positions, putting Rome's credibility to the test ahead of a possible visit by an Italian diplomatic delegation to Tehran.",
+      "source": "Mehr News (RSS.app)",
+      "source_url": "https://x.com/MehrnewsCom/status/2134347453520347177",
+      "published": "2026-12-19T17:57:00+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 35.6892,
+        "lng": 51.389
+      },
+      "credibility": 70,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -157,72 +289,6 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1797687553",
-      "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
-      "published": "2026-12-19T15:45:05+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1797692190",
-      "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
-      "published": "2026-12-19T15:11:58+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.7683,
-        "lng": 35.2137
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1797687877",
-      "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
-      "published": "2026-12-19T15:11:18+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://www.thenationalnews.com/news/mena/2026/12/19/iraq-militias-kataib-hezbollah/",
       "title": "Kataib Hezbollah downplays claims it has been brought under Iraqi state control",
       "source": "The National UAE",
@@ -260,28 +326,6 @@
       },
       "credibility": 85,
       "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "e2e65a851f616f6a6682f1c4f2a2bfaa",
-      "title": "#Qatar condemns ongoing Houthi terrorist attacks on #SaudiArabia, reiterating its solidarity with Saudi Arabia and all measures it takes to preserve its stability and security  #KUNA",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2134280292680499301",
-      "published": "2026-12-19T13:30:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Saudi Arabia",
-        "city": null,
-        "lat": 23.8859,
-        "lng": 45.0792
-      },
-      "credibility": 95,
-      "is_government": true,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -1293,28 +1337,6 @@
         "lng": 34.8516
       },
       "credibility": 95,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
-      "title": "Israel \u2018inadvertently\u2019 kills four UN peacekeepers in strike in southern Syria",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
-      "published": "2026-12-16T20:19:39+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 90,
       "is_government": false,
       "casualties": {
         "total": 0,
