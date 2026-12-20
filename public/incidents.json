@@ -1,13 +1,57 @@
 {
-  "generated_at": "2026-12-20T01:09:12.334666+00:00",
-  "total_incidents": 61,
+  "generated_at": "2026-12-20T06:37:11.077231+00:00",
+  "total_incidents": 64,
   "incidents": [
     {
-      "id": "https://www.aljazeera.com/?t=1797724708",
-      "title": "Anti-govt protests erupt in Israel",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
-      "published": "2026-12-20T00:04:24+00:00",
+      "id": "85681708d95237590c3b67832a4f7a8e",
+      "title": "Dubai Electricity and Water Authority (DEWA) announces that clean energy now accounts for 25.8% of DEWA\u2019s total energy mix, surpassing its 2030 target. DEWA aims to increase this share to 39.8% by 2030, with the ultimate goal of reaching 100% by 2050.",
+      "source": "Dubai Media Office (RSS.app)",
+      "source_url": "https://x.com/DXBMediaOffice/status/2134534498545287445",
+      "published": "2026-12-20T06:20:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 25.2048,
+        "lng": 55.2708
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/mena/2026/12/20/jordan-hangs-nine-including-three-convicted-of-church-attack/",
+      "title": "Jordan hangs nine including three convicted of church attack",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/20/jordan-hangs-nine-including-three-convicted-of-church-attack/",
+      "published": "2026-12-20T05:56:43+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Jordan",
+        "city": null,
+        "lat": 30.5852,
+        "lng": 36.2384
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/mena/2026/12/20/dozens-of-police-officers-injured-in-netanyahu-backed-protests/",
+      "title": "Dozens of Israeli police officers injured in Netanyahu-backed protests",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/20/dozens-of-police-officers-injured-in-netanyahu-backed-protests/",
+      "published": "2026-12-20T05:20:40+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
@@ -16,7 +60,7 @@
         "lat": 31.0461,
         "lng": 34.8516
       },
-      "credibility": 90,
+      "credibility": 85,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -25,18 +69,62 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1797722162",
-      "title": "Iran war live: Tehran warns US of \u2018greater\u2019 risks if fighting resumes",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
-      "published": "2026-12-20T00:00:26+00:00",
+      "id": "8e138117364d8a45f996e325d9002bd9",
+      "title": "#US welcomes #Japan's adoption of #updated_security_documents  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2134513333260677252",
+      "published": "2026-12-20T04:56:00+00:00",
       "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "b8bcab1e60b9d6ba788a2acd0402680e",
+      "title": "#Coalition refutes baseless Houthi claims of school evacuation request  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2134512041020870709",
+      "published": "2026-12-20T04:51:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797740991",
+      "title": "US strike on alleged drug boat in Caribbean kills four",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
+      "published": "2026-12-20T04:32:33+00:00",
+      "type": "naval",
       "status": "unconfirmed",
       "location": {
-        "country": "Iran",
+        "country": null,
         "city": null,
-        "lat": 35.6892,
-        "lng": 51.389
+        "lat": 29.0,
+        "lng": 48.0
       },
       "credibility": 90,
       "is_government": false,
@@ -47,11 +135,33 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1797714452",
-      "title": "Seven killed as Hasina\u2019s supporters clash with Bangladeshi security forces",
+      "id": "https://www.aljazeera.com/?t=1797738733",
+      "title": "Australia\u2019s Department of Home Affairs hit by cyberattack",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
-      "published": "2026-12-19T23:46:30+00:00",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+      "published": "2026-12-20T03:55:02+00:00",
+      "type": "cyber",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797737859",
+      "title": "Thief robs Brazilian reporter live on air",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/thief-robs-brazilian-reporter-live-on-air?traffic_source=rss",
+      "published": "2026-12-20T03:41:10+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
@@ -69,18 +179,62 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1797705840",
-      "title": "Iran claims the US is arming dissidents. Is it true?",
+      "id": "https://www.aljazeera.com/?t=1797729492",
+      "title": "Brazilian justice reduces sentences for dozens of Bolsonaro\u2019s supporters",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
-      "published": "2026-12-19T23:44:32+00:00",
+      "source_url": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss",
+      "published": "2026-12-20T03:14:20+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
-        "country": "Iran",
+        "country": null,
         "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797606343",
+      "title": "Can a US military aircraft sale to Libya unite its rival forces?",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
+      "published": "2026-12-20T02:47:23+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797721889",
+      "title": "Thousands join Israel\u2019s biggest protest yet against new government",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+      "published": "2026-12-20T02:13:56+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.0461,
+        "lng": 34.8516
       },
       "credibility": 90,
       "is_government": false,
@@ -414,72 +568,6 @@
       },
       "credibility": 100,
       "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/uae/2026/12/19/uae-weather-warning-over-40kph-winds-with-rain-expected-in-abu-dhabi-next-week/",
-      "title": "UAE weather warning: 40kph winds with rain expected in Abu Dhabi next week",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/uae/2026/12/19/uae-weather-warning-over-40kph-winds-with-rain-expected-in-abu-dhabi-next-week/",
-      "published": "2026-12-19T09:12:08+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 24.4539,
-        "lng": 54.3773
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/business/energy/2026/12/19/oil-prices-post-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/",
-      "title": "Oil prices post 5 per cent weekly gain as Iran escalates Hormuz attacks",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/business/energy/2026/12/19/oil-prices-post-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/",
-      "published": "2026-12-19T09:11:26+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/us/2026/12/19/trump-administration-notifies-congress-of-more-than-6-billion-in-arms-sales-to-israel/",
-      "title": "Trump administration notifies Congress of more than $6 billion in arms sales to Israel",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/us/2026/12/19/trump-administration-notifies-congress-of-more-than-6-billion-in-arms-sales-to-israel/",
-      "published": "2026-12-19T08:17:46+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 35.6892,
-        "lng": 51.389
-      },
-      "credibility": 85,
-      "is_government": false,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -1315,28 +1403,6 @@
         "lng": 43.6793
       },
       "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6j9mkke711no#0",
-      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-      "source": "BBC Middle East",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T04:43:02+00:00",
-      "type": "ground",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 95,
       "is_government": false,
       "casualties": {
         "total": 0,
