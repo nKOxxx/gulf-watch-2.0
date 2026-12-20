@@ -1,57 +1,13 @@
 {
-  "generated_at": "2026-12-20T06:37:11.077231+00:00",
-  "total_incidents": 64,
+  "generated_at": "2026-12-20T13:32:44.540749+00:00",
+  "total_incidents": 66,
   "incidents": [
     {
-      "id": "85681708d95237590c3b67832a4f7a8e",
-      "title": "Dubai Electricity and Water Authority (DEWA) announces that clean energy now accounts for 25.8% of DEWA\u2019s total energy mix, surpassing its 2030 target. DEWA aims to increase this share to 39.8% by 2030, with the ultimate goal of reaching 100% by 2050.",
-      "source": "Dubai Media Office (RSS.app)",
-      "source_url": "https://x.com/DXBMediaOffice/status/2134534498545287445",
-      "published": "2026-12-20T06:20:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 25.2048,
-        "lng": 55.2708
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/20/jordan-hangs-nine-including-three-convicted-of-church-attack/",
-      "title": "Jordan hangs nine including three convicted of church attack",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/20/jordan-hangs-nine-including-three-convicted-of-church-attack/",
-      "published": "2026-12-20T05:56:43+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Jordan",
-        "city": null,
-        "lat": 30.5852,
-        "lng": 36.2384
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/20/dozens-of-police-officers-injured-in-netanyahu-backed-protests/",
-      "title": "Dozens of Israeli police officers injured in Netanyahu-backed protests",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/20/dozens-of-police-officers-injured-in-netanyahu-backed-protests/",
-      "published": "2026-12-20T05:20:40+00:00",
+      "id": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+      "title": "Israel security minister accuses Netanyahu of fuelling \u2018violence and chaos\u2019 after protesters injure police \u2013 latest updates",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+      "published": "2026-12-20T13:14:55+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
@@ -60,7 +16,7 @@
         "lat": 31.0461,
         "lng": 34.8516
       },
-      "credibility": 85,
+      "credibility": 90,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -69,56 +25,12 @@
       }
     },
     {
-      "id": "8e138117364d8a45f996e325d9002bd9",
-      "title": "#US welcomes #Japan's adoption of #updated_security_documents  #KUNA #KUWAIT",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2134513333260677252",
-      "published": "2026-12-20T04:56:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "b8bcab1e60b9d6ba788a2acd0402680e",
-      "title": "#Coalition refutes baseless Houthi claims of school evacuation request  #KUNA #KUWAIT",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2134512041020870709",
-      "published": "2026-12-20T04:51:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1797740991",
-      "title": "US strike on alleged drug boat in Caribbean kills four",
+      "id": "https://www.aljazeera.com/?t=1797765817",
+      "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
-      "published": "2026-12-20T04:32:33+00:00",
-      "type": "naval",
+      "source_url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+      "published": "2026-12-20T13:05:44+00:00",
+      "type": "incident",
       "status": "unconfirmed",
       "location": {
         "country": null,
@@ -135,11 +47,11 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1797738733",
-      "title": "Australia\u2019s Department of Home Affairs hit by cyberattack",
+      "id": "https://www.aljazeera.com/?t=1797764503",
+      "title": "India cricket board says funds recovered after bank cyberattack",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
-      "published": "2026-12-20T03:55:02+00:00",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack?traffic_source=rss",
+      "published": "2026-12-20T13:01:20+00:00",
       "type": "cyber",
       "status": "unconfirmed",
       "location": {
@@ -157,12 +69,78 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1797737859",
-      "title": "Thief robs Brazilian reporter live on air",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/thief-robs-brazilian-reporter-live-on-air?traffic_source=rss",
-      "published": "2026-12-20T03:41:10+00:00",
+      "id": "https://www.theguardian.com/world/video/2026/dec/20/protesters-take-to-streets-of-tel-aviv-against-new-israeli-government-video",
+      "title": "Protesters take to streets of Tel Aviv against new Israeli government \u2013 video",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/video/2026/dec/20/protesters-take-to-streets-of-tel-aviv-against-new-israeli-government-video",
+      "published": "2026-12-20T12:51:50+00:00",
       "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 32.0853,
+        "lng": 34.7818
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797761533",
+      "title": "Eisenkot\u2019s Gaza strategy mixes Trump diplomacy with renewed war threats",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss",
+      "published": "2026-12-20T12:46:41+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Palestine",
+        "city": null,
+        "lat": 31.5017,
+        "lng": 34.4668
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "0dd39e9f61765b58c88c3c9434682183",
+      "title": "#Kuwait's Minister of Defense receives #US Central Command Commander Admiral Brad Cooper on the occasion of his official visit to the country.  #KUNA",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2134628714252005563",
+      "published": "2026-12-20T12:35:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797766039",
+      "title": "Drone attack in Sudan kills 13 civilians, rights group says",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
+      "published": "2026-12-20T12:33:11+00:00",
+      "type": "drone",
       "status": "unconfirmed",
       "location": {
         "country": null,
@@ -179,18 +157,40 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1797729492",
-      "title": "Brazilian justice reduces sentences for dozens of Bolsonaro\u2019s supporters",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss",
-      "published": "2026-12-20T03:14:20+00:00",
-      "type": "incident",
+      "id": "https://www.thenationalnews.com/news/mena/2026/12/20/sudan-army-drones-target-refugee-camp-and-market-in-deadly-darfur-attack/",
+      "title": "Sudan army drones target refugee camp and market in deadly Darfur attack",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/20/sudan-army-drones-target-refugee-camp-and-market-in-deadly-darfur-attack/",
+      "published": "2026-12-20T12:28:45+00:00",
+      "type": "drone",
       "status": "unconfirmed",
       "location": {
         "country": null,
         "city": null,
         "lat": 29.0,
         "lng": 48.0
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797759130",
+      "title": "How severe is Iran\u2019s energy crisis as winter sets in?",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss",
+      "published": "2026-12-20T12:08:06+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
       },
       "credibility": 90,
       "is_government": false,
@@ -201,18 +201,18 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1797606343",
-      "title": "Can a US military aircraft sale to Libya unite its rival forces?",
+      "id": "https://www.aljazeera.com/?t=1797761184",
+      "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
-      "published": "2026-12-20T02:47:23+00:00",
+      "source_url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
+      "published": "2026-12-20T11:22:57+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
-        "country": null,
+        "country": "Lebanon",
         "city": null,
-        "lat": 29.0,
-        "lng": 48.0
+        "lat": 33.8547,
+        "lng": 35.8623
       },
       "credibility": 90,
       "is_government": false,
@@ -223,11 +223,275 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1797721889",
-      "title": "Thousands join Israel\u2019s biggest protest yet against new government",
+      "id": "https://www.aljazeera.com/?t=1797760632",
+      "title": "Weakened but not finished? Lebanon grapples with Hezbollah\u2019s future",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
-      "published": "2026-12-20T02:13:56+00:00",
+      "source_url": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss",
+      "published": "2026-12-20T11:22:43+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Lebanon",
+        "city": null,
+        "lat": 33.8547,
+        "lng": 35.8623
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "166ca0a48764e20f3527f23746bc2437",
+      "title": "His Highness the Crown Prince receives His Highness the Prime Minister, First Deputy Prime Minister & Minister of Interior, Minister of Defense & Minister of Foreign Affairs.  #KUNA #Kuwait",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2134601917921710488",
+      "published": "2026-12-20T10:48:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "434305b9e5e2465516ff9a8dabdc37c9",
+      "title": "Ahmed bin Mohammed: Congratulations to the UAE Falcons Federation team on winning the IFFSR Cup for the third consecutive year. We are proud of how far the championship has come, both in the standard of competition and the breadth of international participation. Its fourth edition in Dubai brought together 31 teams from 29 countries, with the number of teams rising by over 93% since the inaugural edition. We continue our efforts to strengthen the global standing of falconry sports and racing, preserve the rich heritage of falconry and encourage wider participation in this traditional sport.",
+      "source": "Dubai Media Office (RSS.app)",
+      "source_url": "https://x.com/DXBMediaOffice/status/2134601298200916025",
+      "published": "2026-12-20T10:46:00+00:00",
+      "type": "naval",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 25.2048,
+        "lng": 55.2708
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/arts-culture/music-stage/2026/12/20/romeo-and-juliet-review-emirati-production-brings-a-gulf-twist-to-shakespeares-classic/",
+      "title": "Romeo and Juliet review: Emirati production brings a Gulf twist to Shakespeare's classic",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/arts-culture/music-stage/2026/12/20/romeo-and-juliet-review-emirati-production-brings-a-gulf-twist-to-shakespeares-classic/",
+      "published": "2026-12-20T10:39:45+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "f08e86daf4095d7aecbd6f39c4eea145",
+      "title": "His Highness the Amir receives His Highness the Crown Prince, His Highness the Prime Minister, First Deputy Prime Minister & Minister of Interior, Minister of Defense & Minister of Foreign Affairs.  #KUNA #Kuwait",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2134592752901845065",
+      "published": "2026-12-20T10:12:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "73a0d1278b49f848af2657d90e802e4b",
+      "title": "#Kuwait Public Transportation Company sponsors an event for a graduation project by students of Kuwait University's College of Architecture, aimed at developing one of KPTC's bus stations.  #KUNA",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2134592145109422274",
+      "published": "2026-12-20T10:10:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "f10e0e978e9392d7b2e58cd88c7b2f49",
+      "title": "\u062e\u0644\u0627\u0644 \u0623\u0633\u0628\u0648\u0639.. \u0636\u0628\u0637 (32) \u0645\u062e\u0627\u0644\u0641\u064b\u0627 \u0644\u0646\u0638\u0627\u0645 \u0627\u0644\u0628\u064a\u0626\u0629 \u0641\u064a \u0639\u062f\u062f \u0645\u0646 \u0645\u0646\u0627\u0637\u0642 \u0627\u0644\u0645\u0645\u0644\u0643\u0629. @SFES_KSA @security_gov @BG994 @GDM_MOI #\u0644\u0623\u062c\u0644_\u0628\u064a\u0626\u0629_\u0645\u0633\u062a\u062f\u0627\u0645\u0629",
+      "source": "Saudi MOI (RSS.app)",
+      "source_url": "https://x.com/MOISaudiArabia/status/2134589639444910129",
+      "published": "2026-12-20T10:00:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 100,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "f10e0e978e9392d7b2e58cd88c7b2f49",
+      "title": "RT by @SaudiDCD: \u062e\u0644\u0627\u0644 \u0623\u0633\u0628\u0648\u0639.. \u0636\u0628\u0637 (32) \u0645\u062e\u0627\u0644\u0641\u064b\u0627 \u0644\u0646\u0638\u0627\u0645 \u0627\u0644\u0628\u064a\u0626\u0629 \u0641\u064a \u0639\u062f\u062f \u0645\u0646 \u0645\u0646\u0627\u0637\u0642 \u0627\u0644\u0645\u0645\u0644\u0643\u0629. @SFES_KSA @security_gov @BG994 @GDM_MOI #\u0644\u0623\u062c\u0644_\u0628\u064a\u0626\u0629_\u0645\u0633\u062a\u062f\u0627\u0645\u0629",
+      "source": "Saudi Civil Defense (RSS.app)",
+      "source_url": "https://x.com/MOISaudiArabia/status/2134589639444910129",
+      "published": "2026-12-20T10:00:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Saudi Arabia",
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 100,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/mena/2026/12/20/turn-this-page-iraq-to-start-process-of-returning-jurf-al-sakhars-displaced/",
+      "title": "'Turn this page': Iraq to start process of returning Jurf Al Sakhar's displaced",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/20/turn-this-page-iraq-to-start-process-of-returning-jurf-al-sakhars-displaced/",
+      "published": "2026-12-20T09:42:31+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iraq",
+        "city": null,
+        "lat": 33.2232,
+        "lng": 43.6793
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/uae/2026/12/20/dubai-reaches-2030-clean-energy-target-four-years-early/",
+      "title": "Dubai reaches 2030 clean energy target four years early",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/uae/2026/12/20/dubai-reaches-2030-clean-energy-target-four-years-early/",
+      "published": "2026-12-20T09:32:32+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 25.2048,
+        "lng": 55.2708
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/uae/2026/12/20/president-sheikh-mohamed-praises-high-level-readiness-of-uae-armed-forces/",
+      "title": "President Sheikh Mohamed praises high-level readiness of UAE Armed Forces",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/uae/2026/12/20/president-sheikh-mohamed-praises-high-level-readiness-of-uae-armed-forces/",
+      "published": "2026-12-20T09:23:03+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 23.4241,
+        "lng": 53.8478
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/uae/2026/12/20/uae-weather-warning-rain-in-northern-emirates-high-winds-to-cause-sharp-drop-in-temperature/",
+      "title": "UAE weather warning: Rain in northern emirates, high winds to cause sharp drop in temperature",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/uae/2026/12/20/uae-weather-warning-rain-in-northern-emirates-high-winds-to-cause-sharp-drop-in-temperature/",
+      "published": "2026-12-20T09:12:00+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 23.4241,
+        "lng": 53.8478
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.theguardian.com/world/2026/dec/20/christmas-israeli-occupied-south-lebanon-rmeish",
+      "title": "\u2018We want to give hope to our children\u2019: a first Christmas in Israeli-occupied south Lebanon",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/20/christmas-israeli-occupied-south-lebanon-rmeish",
+      "published": "2026-12-20T09:00:01+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
@@ -238,6 +502,94 @@
       },
       "credibility": 90,
       "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+      "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+      "published": "2026-12-20T08:58:49+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.0461,
+        "lng": 34.8516
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "d67519fe10126f1b4e31542a180b03fc",
+      "title": "\u0627\u0633\u062a\u0636\u0627\u0641\u062a \u0645\u0646\u0635\u0629 \u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u062f\u0627\u062e\u0644\u064a\u0629\u060c \u0636\u0645\u0646 \u0641\u0639\u0627\u0644\u064a\u0627\u062a \u0645\u0644\u062a\u0642\u0649 \u0623\u0628\u0648\u0638\u0628\u064a \u0627\u0644\u0623\u0633\u0631\u064a (2026)\u060c \u062c\u0644\u0633\u0629 \u062d\u0648\u0627\u0631\u064a\u0629 \u0628\u0639\u0646\u0648\u0627\u0646 \"\u0623\u0642\u062f\u0627\u0631\u0643\u0645 \u062a\u0624\u062e\u0630 \u0645\u0646 \u0623\u0641\u0648\u0627\u0647\u0643\u0645\"\u060c \u0646\u0638\u0645\u062a\u0647\u0627 \u0625\u062f\u0627\u0631\u0629 \u0627\u0644\u062f\u0639\u0645 \u0627\u0644\u0627\u062c\u062a\u0645\u0627\u0639\u064a \u0627\u0644\u0627\u062a\u062d\u0627\u062f\u064a\u0629 \u0628\u0627\u0644\u0648\u0632\u0627\u0631\u0629\u060c \u0628\u0645\u0634\u0627\u0631\u0643\u0629 \u0645\u062e\u062a\u0635\u064a\u0646 \u0641\u064a \u0627\u0644\u0645\u062c\u0627\u0644\u0627\u062a \u0627\u0644\u0623\u0633\u0631\u064a\u0629 \u0648\u0627\u0644\u062a\u0631\u0628\u0648\u064a\u0629. \u0648\u062a\u0646\u0627\u0648\u0644\u062a \u0627\u0644\u062c\u0644\u0633\u0629 \u0623\u062b\u0631 \u0627\u0644\u0643\u0644\u0645\u0627\u062a \u0648\u0627\u0644\u0623\u0641\u0643\u0627\u0631 \u0627\u0644\u064a\u0648\u0645\u064a\u0629 \u0641\u064a \u062a\u0634\u0643\u064a\u0644 \u0627\u0644\u0634\u062e\u0635\u064a\u0627\u062a \u0648\u062a\u0648\u062c\u064a\u0647 \u0627\u0644\u0633\u0644\u0648\u0643\u064a\u0627\u062a \u0648\u062a\u0639\u0632\u064a\u0632 \u0627\u0644\u062b\u0642\u0629 \u0628\u0627\u0644\u0646\u0641\u0633\u060c \u0645\u0633\u0644\u0637\u0629\u064b \u0627\u0644\u0636\u0648\u0621 \u0639\u0644\u0649 \u062f\u0648\u0631 \u0627\u0644\u0623\u0633\u0631\u0629 \u0641\u064a \u063a\u0631\u0633 \u0627\u0644\u062b\u0642\u0629 \u0641\u064a \u0646\u0641\u0648\u0633 \u0627\u0644\u0623\u0628\u0646\u0627\u0621\u060c \u0648\u062a\u0646\u0645\u064a\u0629 \u0642\u062f\u0631\u0627\u062a\u0647\u0645\u060c \u0648\u062a\u062d\u0641\u064a\u0632\u0647\u0645 \u0639\u0644\u0649 \u0627\u0644\u0646\u062c\u0627\u062d \u0648\u0627\u0644\u062a\u0645\u064a\u0632\u060c \u0625\u0644\u0649 \u062c\u0627\u0646\u0628 \u062f\u0648\u0631\u0647\u0627 \u0641\u064a \u0625\u0639\u062f\u0627\u062f \u0623\u062c\u064a\u0627\u0644 \u0648\u0627\u0639\u064a\u0629 \u0648\u0645\u0624\u0647\u0644\u0629 \u0644\u0644\u062a\u062d\u0644\u064a \u0628\u0627\u0644\u0645\u0633\u0624\u0648\u0644\u064a\u0629 \u0648\u0627\u0644\u0645\u0633\u0627\u0647\u0645\u0629 \u0641\u064a \u0628\u0646\u0627\u0621 \u0627\u0644\u0645\u062c\u062a\u0645\u0639. The Ministry of Interior\u2019s platform at the 2026 Abu Dhabi Family Forum hosted a panel discussion titled \u201cYour Destinies Are Shaped by Your Words.\u201d Organized by the Ministry\u2019s Federal Social Support D",
+      "source": "UAE MOI (RSS.app)",
+      "source_url": "https://x.com/moiuae/status/2134573660061286720",
+      "published": "2026-12-20T08:56:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 24.4539,
+        "lng": 54.3773
+      },
+      "credibility": 100,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "d67519fe10126f1b4e31542a180b03fc",
+      "title": "\u0627\u0633\u062a\u0636\u0627\u0641\u062a \u0645\u0646\u0635\u0629 \u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u062f\u0627\u062e\u0644\u064a\u0629\u060c \u0636\u0645\u0646 \u0641\u0639\u0627\u0644\u064a\u0627\u062a \u0645\u0644\u062a\u0642\u0649 \u0623\u0628\u0648\u0638\u0628\u064a \u0627\u0644\u0623\u0633\u0631\u064a (2026)\u060c \u062c\u0644\u0633\u0629 \u062d\u0648\u0627\u0631\u064a\u0629 \u0628\u0639\u0646\u0648\u0627\u0646 \"\u0623\u0642\u062f\u0627\u0631\u0643\u0645 \u062a\u0624\u062e\u0630 \u0645\u0646 \u0623\u0641\u0648\u0627\u0647\u0643\u0645\"\u060c \u0646\u0638\u0645\u062a\u0647\u0627 \u0625\u062f\u0627\u0631\u0629 \u0627\u0644\u062f\u0639\u0645 \u0627\u0644\u0627\u062c\u062a\u0645\u0627\u0639\u064a \u0627\u0644\u0627\u062a\u062d\u0627\u062f\u064a\u0629 \u0628\u0627\u0644\u0648\u0632\u0627\u0631\u0629\u060c \u0628\u0645\u0634\u0627\u0631\u0643\u0629 \u0645\u062e\u062a\u0635\u064a\u0646 \u0641\u064a \u0627\u0644\u0645\u062c\u0627\u0644\u0627\u062a \u0627\u0644\u0623\u0633\u0631\u064a\u0629 \u0648\u0627\u0644\u062a\u0631\u0628\u0648\u064a\u0629. \u0648\u062a\u0646\u0627\u0648\u0644\u062a \u0627\u0644\u062c\u0644\u0633\u0629 \u0623\u062b\u0631 \u0627\u0644\u0643\u0644\u0645\u0627\u062a \u0648\u0627\u0644\u0623\u0641\u0643\u0627\u0631 \u0627\u0644\u064a\u0648\u0645\u064a\u0629 \u0641\u064a \u062a\u0634\u0643\u064a\u0644 \u0627\u0644\u0634\u062e\u0635\u064a\u0627\u062a \u0648\u062a\u0648\u062c\u064a\u0647 \u0627\u0644\u0633\u0644\u0648\u0643\u064a\u0627\u062a \u0648\u062a\u0639\u0632\u064a\u0632 \u0627\u0644\u062b\u0642\u0629 \u0628\u0627\u0644\u0646\u0641\u0633\u060c \u0645\u0633\u0644\u0637\u0629\u064b \u0627\u0644\u0636\u0648\u0621 \u0639\u0644\u0649 \u062f\u0648\u0631 \u0627\u0644\u0623\u0633\u0631\u0629 \u0641\u064a \u063a\u0631\u0633 \u0627\u0644\u062b\u0642\u0629 \u0641\u064a \u0646\u0641\u0648\u0633 \u0627\u0644\u0623\u0628\u0646\u0627\u0621\u060c \u0648\u062a\u0646\u0645\u064a\u0629 \u0642\u062f\u0631\u0627\u062a\u0647\u0645\u060c \u0648\u062a\u062d\u0641\u064a\u0632\u0647\u0645 \u0639\u0644\u0649 \u0627\u0644\u0646\u062c\u0627\u062d \u0648\u0627\u0644\u062a\u0645\u064a\u0632\u060c \u0625\u0644\u0649 \u062c\u0627\u0646\u0628 \u062f\u0648\u0631\u0647\u0627 \u0641\u064a \u0625\u0639\u062f\u0627\u062f \u0623\u062c\u064a\u0627\u0644 \u0648\u0627\u0639\u064a\u0629 \u0648\u0645\u0624\u0647\u0644\u0629 \u0644\u0644\u062a\u062d\u0644\u064a \u0628\u0627\u0644\u0645\u0633\u0624\u0648\u0644\u064a\u0629 \u0648\u0627\u0644\u0645\u0633\u0627\u0647\u0645\u0629 \u0641\u064a \u0628\u0646\u0627\u0621 \u0627\u0644\u0645\u062c\u062a\u0645\u0639. The Ministry of Interior\u2019s platform at the 2026 Abu Dhabi Family Forum hosted a panel discussion titled \u201cYour Destinies Are Shaped by Your Words.\u201d Organized by the Ministry\u2019s Federal Social Support D",
+      "source": "IDF (RSS.app)",
+      "source_url": "https://x.com/moiuae/status/2134573660061286720",
+      "published": "2026-12-20T08:56:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 24.4539,
+        "lng": 54.3773
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "ac7676a21c66e59820858fed090f15e9",
+      "title": ". Saeed Mohammed Al Tayer, MD & CEO of Dubai Electricity and Water Authority (DEWA), has announced that clean energy now...",
+      "source": "WAM News (RSS.app)",
+      "source_url": "https://www.instagram.com/p/DhKa-FfItWO",
+      "published": "2026-12-20T07:59:03+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 25.2048,
+        "lng": 55.2708
+      },
+      "credibility": 95,
+      "is_government": true,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -260,50 +612,6 @@
       },
       "credibility": 90,
       "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "db03f02b3b88f2bfd01d3eeeb332d56c",
-      "title": "Minister of State for Youth and Sports Affairs Tareq Al-Jalahma extols the launch of the Saudi Super Cup currently hosted by #Kuwait  #KUNA",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2134388905797423187",
-      "published": "2026-12-19T20:42:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Saudi Arabia",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "53e8971c633e7284a09bac9f6577ef6d",
-      "title": "Ambassadors of several Arabian Gulf states to #Kuwait extended their warmest congratulations and best wishes to His Highness the Amir Sheikh Meshal Al-Ahmad Al-Jaber Al-Sabah on the third anniversary of his accession to power, praising his wisdom, vision, and efforts to strengthen Kuwait's security, stability, development, and joint Gulf action  #KUNA",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2134388334961029164",
-      "published": "2026-12-19T20:40:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
-      },
-      "credibility": 95,
-      "is_government": true,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -355,28 +663,6 @@
       }
     },
     {
-      "id": "5c75a147155fbe32b878099fd4a46970",
-      "title": "First Deputy Prime Minister and Minister of Interior Sheikh Fahad Yusuf Saud Al-Sabah attends the conclusion of the Police Sports Federation International Show Jumping Championship  #KUNA #KUWAIT",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2134364695893032968",
-      "published": "2026-12-19T19:06:00+00:00",
-      "type": "naval",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "11a421fe96c395229dbdfcb2a8c7beca",
       "title": "Italy's efforts to maintain diplomatic engagement with Iran have been accompanied by contradictory positions, putting Rome's credibility to the test ahead of a possible visit by an Italian diplomatic delegation to Tehran.",
       "source": "Mehr News (RSS.app)",
@@ -392,28 +678,6 @@
       },
       "credibility": 70,
       "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "48532ff5c797ca220810b8d843a559a9",
-      "title": "#GCC Chief condemns Houth attack on Saudi power plant.  #KUNA #KUWAIT",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2134325129047892125",
-      "published": "2026-12-19T16:28:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Saudi Arabia",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
-      },
-      "credibility": 95,
-      "is_government": true,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -443,50 +707,6 @@
       }
     },
     {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/19/iraq-militias-kataib-hezbollah/",
-      "title": "Kataib Hezbollah downplays claims it has been brought under Iraqi state control",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/19/iraq-militias-kataib-hezbollah/",
-      "published": "2026-12-19T14:27:24+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iraq",
-        "city": null,
-        "lat": 33.2232,
-        "lng": 43.6793
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/19/syria-nepal-golan/",
-      "title": "Syria offers to help Nepal seek justice for peacekeepers killed in Golan Heights",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/19/syria-nepal-golan/",
-      "published": "2026-12-19T14:13:36+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Syria",
-        "city": null,
-        "lat": 34.8021,
-        "lng": 38.9968
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "088a67449e10adb7896072ab5955953a",
       "title": "The United Arab Emirates has condemned in the strongest terms the Houthi group\u2019s targeting of power plant in Jazan regio...",
       "source": "WAM News (RSS.app)",
@@ -502,28 +722,6 @@
       },
       "credibility": 95,
       "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/19/gaza-faces-new-assault-if-hamas-does-not-disarm-in-four-months-say-israeli-media/",
-      "title": "Gaza faces new assault if Hamas does not disarm in four months, say Israeli media",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/19/gaza-faces-new-assault-if-hamas-does-not-disarm-in-four-months-say-israeli-media/",
-      "published": "2026-12-19T12:14:48+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Palestine",
-        "city": null,
-        "lat": 31.5017,
-        "lng": 34.4668
-      },
-      "credibility": 85,
-      "is_government": false,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -1125,50 +1323,6 @@
       }
     },
     {
-      "id": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
-      "title": "Two Iranian men jailed for spying on UK-based journalists",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
-      "published": "2026-12-18T01:34:24+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-      "title": "Egypt to train new police force in Gaza after deal with Trump\u2019s Board of Peace",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-      "published": "2026-12-17T21:58:47+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Palestine",
-        "city": null,
-        "lat": 31.5017,
-        "lng": 34.4668
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://one.sightlinemg.com/defensenews/news/2026/12/17/senator-says-army-chiefs-nomination-held-due-to-lack-of-confidence-in-hegseth/",
       "title": "Senator says Army chief\u2019s nomination held due to lack of confidence in Hegseth",
       "source": "Defense News",
@@ -1293,116 +1447,6 @@
         "lng": 53.688
       },
       "credibility": 70,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "984ce9046a54ec56cce2385edbe7f009",
-      "title": "A Historic Milestone in Israel-Germany Defense Cooperation: Israel MOD and Elbit Systems Sign a Landmark Deal Worth Approximately $5 Billion to Supply Precision Surface-to-Surface Missiles and Training Missiles to the German Army \ud83c\uddee\ud83c\uddf1\ud83c\udde9\ud83c\uddea Read More:",
-      "source": "Israel MOD (RSS.app)",
-      "source_url": "https://x.com/Israel_MOD/status/2133554319496487318",
-      "published": "2026-12-17T13:26:00+00:00",
-      "type": "missile",
-      "status": "confirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "82c9151105f3d0cbcd14f01dcb56c193",
-      "title": "\u0627\u0633\u062a\u0642\u0628\u0644 \u0627\u0644\u0644\u0648\u0627\u0621 \u0639\u0648\u0636 \u0628\u0646 \u0645\u0635\u0644\u062d \u0627\u0644\u0623\u062d\u0628\u0627\u0628\u064a\u060c \u0642\u0627\u0626\u062f \u0627\u0644\u0639\u0645\u0644\u064a\u0627\u062a \u0627\u0644\u0645\u0634\u062a\u0631\u0643\u0629\u060c \u0627\u0644\u0641\u0631\u064a\u0642 \u062c\u0633\u062a\u064a\u0646 \u062c\u0648\u0646\u0632\u060c \u0631\u0626\u064a\u0633 \u0627\u0644\u0639\u0645\u0644\u064a\u0627\u062a \u0627\u0644\u0645\u0634\u062a\u0631\u0643\u0629 \u0627\u0644\u0623\u0633\u062a\u0631\u0627\u0644\u064a\u0629\u060c \u0648\u0627\u0644\u0648\u0641\u062f \u0627\u0644\u0645\u0631\u0627\u0641\u0642 \u0644\u0647. \u0648\u062a\u0646\u0627\u0648\u0644 \u0627\u0644\u0644\u0642\u0627\u0621 \u0622\u0641\u0627\u0642 \u0627\u0644\u062a\u0639\u0627\u0648\u0646 \u0627\u0644\u0639\u0633\u0643\u0631\u064a \u0628\u064a\u0646 \u062f\u0648\u0644\u0629 \u0627\u0644\u0625\u0645\u0627\u0631\u0627\u062a \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u0627\u0644\u0645\u062a\u062d\u062f\u0629 \u0648\u0623\u0633\u062a\u0631\u0627\u0644\u064a\u0627\u060c \u0648\u0633\u0628\u0644 \u062a\u0637\u0648\u064a\u0631 \u0627\u0644\u0634\u0631\u0627\u0643\u0629 \u0641\u064a \u0627\u0644\u0645\u062c\u0627\u0644\u0627\u062a \u0627\u0644\u0639\u0633\u0643\u0631\u064a\u0629\u060c \u0625\u0644\u0649 \u062c\u0627\u0646\u0628 \u062a\u0628\u0627\u062f\u0644 \u0648\u062c\u0647\u0627\u062a \u0627\u0644\u0646\u0638\u0631 \u062d\u0648\u0644 \u0639\u062f\u062f \u0645\u0646 \u0627\u0644\u0645\u0648\u0636\u0648\u0639\u0627\u062a \u0630\u0627\u062a \u0627\u0644\u0627\u0647\u062a\u0645\u0627\u0645 \u0627\u0644\u0645\u0634\u062a\u0631\u0643. Major General Awad bin Musleh Al Ahbabi, Commander of Joint Operations, received Vice Admiral Justin Jones, Australian Chief of Joint Operations, and his accompanying delegation. The meeting addressed prospects for strengthening military cooperation between the United Arab Emirates and Australia, advancing their partnership across various military fields, and exchanging vie",
-      "source": "UAE MOD (RSS.app)",
-      "source_url": "https://x.com/modgovae/status/2133547483162886273",
-      "published": "2026-12-17T12:58:00+00:00",
-      "type": "naval",
-      "status": "confirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "e113a2083ff2bd5f07afc5cf1fca51eb",
-      "title": "\u0642\u0627\u0626\u062f \u0627\u0644\u0642\u0648\u0627\u062a \u0627\u0644\u062c\u0648\u064a\u0629 \u0648\u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a \u064a\u0633\u062a\u0642\u0628\u0644 \u0631\u0626\u064a\u0633 \u0623\u0631\u0643\u0627\u0646 \u0627\u0644\u0642\u0648\u0627\u062a \u0627\u0644\u062c\u0648\u064a\u0629 \u0648\u0627\u0644\u0641\u0636\u0627\u0621 \u0627\u0644\u0641\u0631\u0646\u0633\u064a \u0627\u0633\u062a\u0642\u0628\u0644 \u0627\u0644\u0644\u0648\u0627\u0621 \u0631\u0627\u0634\u062f \u0645\u062d\u0645\u062f \u0627\u0644\u0634\u0627\u0645\u0633\u064a\u060c \u0642\u0627\u0626\u062f \u0627\u0644\u0642\u0648\u0627\u062a \u0627\u0644\u062c\u0648\u064a\u0629 \u0648\u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a\u060c \u0627\u0644\u0641\u0631\u064a\u0642 \u0623\u0648\u0644 \u0631\u0643\u0646 \u0637\u064a\u0627\u0631 \u062c\u064a\u0631\u0648\u0645 \u0628\u064a\u0644\u0627\u0646\u062c\u0631\u060c \u0631\u0626\u064a\u0633 \u0623\u0631\u0643\u0627\u0646 \u0627\u0644\u0642\u0648\u0627\u062a \u0627\u0644\u062c\u0648\u064a\u0629 \u0648\u0627\u0644\u0641\u0636\u0627\u0621 \u0627\u0644\u0641\u0631\u0646\u0633\u064a\u060c \u0648\u0627\u0644\u0648\u0641\u062f \u0627\u0644\u0645\u0631\u0627\u0641\u0642 \u0644\u0647. \u0648\u062c\u0631\u0649 \u062e\u0644\u0627\u0644 \u0627\u0644\u0644\u0642\u0627\u0621 \u0628\u062d\u062b \u0633\u0628\u0644 \u062a\u0639\u0632\u064a\u0632 \u0627\u0644\u062a\u0639\u0627\u0648\u0646\u060c \u0648\u062a\u0628\u0627\u062f\u0644 \u0627\u0644\u062e\u0628\u0631\u0627\u062a \u0648\u0627\u0644\u062a\u062c\u0627\u0631\u0628 \u0641\u064a \u0627\u0644\u0645\u062c\u0627\u0644\u0627\u062a \u0627\u0644\u0639\u0633\u0643\u0631\u064a\u0629 \u0648\u0627\u0644\u0639\u0645\u0644\u064a\u0627\u062a\u064a\u0629\u060c \u0625\u0644\u0649 \u062c\u0627\u0646\u0628 \u0645\u0646\u0627\u0642\u0634\u0629 \u0639\u062f\u062f \u0645\u0646 \u0627\u0644\u0645\u0648\u0636\u0648\u0639\u0627\u062a \u0630\u0627\u062a \u0627\u0644\u0627\u0647\u062a\u0645\u0627\u0645 \u0627\u0644\u0645\u0634\u062a\u0631\u0643\u060c \u0628\u0645\u0627 \u064a\u0633\u0647\u0645 \u0641\u064a \u062f\u0639\u0645 \u0627\u0644\u0639\u0645\u0644 \u0627\u0644\u0645\u0634\u062a\u0631\u0643 \u0648\u062a\u0639\u0632\u064a\u0632 \u0627\u0644\u062c\u0627\u0647\u0632\u064a\u0629 \u0648\u0631\u0641\u0639 \u0645\u0633\u062a\u0648\u0649 \u0627\u0644\u062a\u0646\u0633\u064a\u0642 \u0628\u064a\u0646 \u0627\u0644\u062c\u0627\u0646\u0628\u064a\u0646. Air Force and Air Defence Commander Receives Chief of Staff of the French Air and Space Force Major General Rashid Mohammed Al Shamsi, Commander of the UAE Air Force and Air Defence, received General J\u00e9r\u00f4me Bellanger, Chief",
-      "source": "UAE MOD (RSS.app)",
-      "source_url": "https://x.com/modgovae/status/2133525416900022509",
-      "published": "2026-12-17T11:31:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 23.4241,
-        "lng": 53.8478
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.theguardian.com/commentisfree/2026/dec/17/gadi-eisenkot-israel-moderate-western-complicity",
-      "title": "The west wants to believe Israel\u2019s new prime minister is a moderate. Tell that to the Palestinians | Owen Jones",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/commentisfree/2026/dec/17/gadi-eisenkot-israel-moderate-western-complicity",
-      "published": "2026-12-17T11:13:54+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives",
-      "title": "Blair and Bush \u2018caught short\u2019 by their forces\u2019 strikes on Iraq in 2001, files reveal",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives",
-      "published": "2026-12-17T10:00:10+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iraq",
-        "city": null,
-        "lat": 33.2232,
-        "lng": 43.6793
-      },
-      "credibility": 90,
       "is_government": false,
       "casualties": {
         "total": 0,
