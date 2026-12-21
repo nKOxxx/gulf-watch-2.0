@@ -1,14 +1,80 @@
 {
-  "generated_at": "2026-12-21T02:20:45.369380+00:00",
-  "total_incidents": 59,
+  "generated_at": "2026-12-21T09:14:39.023578+00:00",
+  "total_incidents": 61,
   "incidents": [
     {
-      "id": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
-      "title": "Hezbollah chief vows \u2018no limits\u2019 as one killed at huge anti-government protest in Beirut",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
-      "published": "2026-12-21T02:00:16+00:00",
+      "id": "https://www.thenationalnews.com/news/mena/2026/12/21/lebanon-arrests-former-army-chief-jean-kahwaji-over-beirut-port-blast/",
+      "title": "Lebanon arrests former army chief Jean Kahwaji over Beirut port blast",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/21/lebanon-arrests-former-army-chief-jean-kahwaji-over-beirut-port-blast/",
+      "published": "2026-12-21T09:11:00+00:00",
+      "type": "explosion",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Lebanon",
+        "city": null,
+        "lat": 33.8938,
+        "lng": 35.5018
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/mena/2026/12/21/french-fm-enters-gaza-netanyahus-blockade-has-been-lifted/",
+      "title": "French FM enters Gaza: Netanyahu\u2019s blockade 'has been lifted'",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/21/french-fm-enters-gaza-netanyahus-blockade-has-been-lifted/",
+      "published": "2026-12-21T08:50:18+00:00",
       "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Palestine",
+        "city": null,
+        "lat": 31.5017,
+        "lng": 34.4668
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797830855",
+      "title": "Two more ships attacked in Hormuz as Iran remains defiant",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
+      "published": "2026-12-21T08:37:50+00:00",
+      "type": "naval",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797840774",
+      "title": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
+      "published": "2026-12-21T08:28:59+00:00",
+      "type": "explosion",
       "status": "unconfirmed",
       "location": {
         "country": "Lebanon",
@@ -25,18 +91,18 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1797808672",
-      "title": "US Senate passes chip export controls amid Nvidia scandal",
+      "id": "https://www.aljazeera.com/?t=1797841009",
+      "title": "Ship ablaze at Yemeni port after reported Saudi-led strike",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
-      "published": "2026-12-21T01:46:28+00:00",
-      "type": "incident",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike?traffic_source=rss",
+      "published": "2026-12-21T08:24:17+00:00",
+      "type": "naval",
       "status": "unconfirmed",
       "location": {
-        "country": null,
+        "country": "Saudi Arabia",
         "city": null,
-        "lat": 29.0,
-        "lng": 48.0
+        "lat": 15.5527,
+        "lng": 48.5164
       },
       "credibility": 90,
       "is_government": false,
@@ -47,55 +113,11 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1797814058",
-      "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+      "id": "https://www.aljazeera.com/?t=1797758736",
+      "title": "Iran\u2019s security establishment is taking over rationing and losing cover",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
-      "published": "2026-12-21T00:51:23+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1797809047",
-      "title": "Cyberattack targets Libya\u2019s government websites, disrupts services",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
-      "published": "2026-12-21T00:37:47+00:00",
-      "type": "cyber",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1797808139",
-      "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-      "published": "2026-12-21T00:00:00+00:00",
+      "source_url": "https://www.aljazeera.com/opinions/2026/12/21/irans-security-establishment-is-taking-over-rationing-and-losing-cover?traffic_source=rss",
+      "published": "2026-12-21T08:03:43+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
@@ -113,18 +135,326 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1797808379",
-      "title": "Students narrowly escape university fire in Hama, Syria",
+      "id": "https://www.aljazeera.com/?t=1797248039",
+      "title": "How Israel turned Jordan\u2019s water scarcity into political dependency",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
-      "published": "2026-12-20T23:46:22+00:00",
+      "source_url": "https://www.aljazeera.com/opinions/2026/12/21/how-israel-turned-jordans-water-scarcity-into-political-dependency?traffic_source=rss",
+      "published": "2026-12-21T07:58:14+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
-        "country": "Syria",
+        "country": "Israel",
         "city": null,
-        "lat": 34.8021,
-        "lng": 38.9968
+        "lat": 31.0461,
+        "lng": 34.8516
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/uae/2026/12/21/12-killed-in-collision-between-truck-and-bus-in-sharjah/",
+      "title": "Twelve dead and dozens injured as lorry and bus collide in Sharjah",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/uae/2026/12/21/12-killed-in-collision-between-truck-and-bus-in-sharjah/",
+      "published": "2026-12-21T07:44:25+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 25.3463,
+        "lng": 55.4209
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.theguardian.com/australia-news/2026/dec/21/iran-india-tourist-visa-australia-refused-home-affairs-department-war-ntwnfb",
+      "title": "Alicia Kaur wants to bring her Iranian partner to Australia for Christmas. But the government refused his tourist visa",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/australia-news/2026/dec/21/iran-india-tourist-visa-australia-refused-home-affairs-department-war-ntwnfb",
+      "published": "2026-12-21T07:03:51+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/uae/2026/12/21/traffic-diversion-in-place-on-abu-dhabi-route-after-multi-vehicle-crash/",
+      "title": "Traffic diversion in place on Abu Dhabi route after multi-vehicle crash",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/uae/2026/12/21/traffic-diversion-in-place-on-abu-dhabi-route-after-multi-vehicle-crash/",
+      "published": "2026-12-21T06:56:54+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 24.4539,
+        "lng": 54.3773
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797832868",
+      "title": "Chat GPT-6.3 Astra: Has AI killed privacy forever?",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever?traffic_source=rss",
+      "published": "2026-12-21T06:05:33+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/21/two-killed-at-hezbollah-rally-eisenkot-seeks-americas-trust-and-power-cut-as-iranian-general-decries-west/",
+      "title": "Two killed at Hezbollah rally, Eisenkot seeks America's trust and power cut as Iranian general decries West",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/21/two-killed-at-hezbollah-rally-eisenkot-seeks-americas-trust-and-power-cut-as-iranian-general-decries-west/",
+      "published": "2026-12-21T05:50:37+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/gulf/2026/12/21/lights-go-out-on-iran-general-as-he-speaks-of-confronting-superpowers/",
+      "title": "Lights go out on Iranian general as he speaks of confronting superpowers",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/gulf/2026/12/21/lights-go-out-on-iran-general-as-he-speaks-of-confronting-superpowers/",
+      "published": "2026-12-21T05:44:11+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "ad1e388c304a38054c9665f118bb0df3",
+      "title": "RT by @moiuae: #AbuDhabiPolice has announced a traffic diversion from the Yas Bridges Complex towards Al Raha Beach following a multi-vehicle incident that has caused congestion on Sheikh Khalifa bin Zayed Road, before Ramhan Island, this morning, Monday, 21 December 2026. Drivers are urged to follow traffic patrol instructions and use alternative routes to ensure their safety and smooth traffic flow.",
+      "source": "UAE MOI (RSS.app)",
+      "source_url": "https://x.com/ADPoliceHQ/status/2134884128697049300",
+      "published": "2026-12-21T05:30:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 32.794,
+        "lng": 34.9896
+      },
+      "credibility": 100,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "ad1e388c304a38054c9665f118bb0df3",
+      "title": "RT by @moiuae: #AbuDhabiPolice has announced a traffic diversion from the Yas Bridges Complex towards Al Raha Beach following a multi-vehicle incident that has caused congestion on Sheikh Khalifa bin Zayed Road, before Ramhan Island, this morning, Monday, 21 December 2026. Drivers are urged to follow traffic patrol instructions and use alternative routes to ensure their safety and smooth traffic flow.",
+      "source": "IDF (RSS.app)",
+      "source_url": "https://x.com/ADPoliceHQ/status/2134884128697049300",
+      "published": "2026-12-21T05:30:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 32.794,
+        "lng": 34.9896
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "8c0adfd5bd569ebd30436d780bd7376a",
+      "title": "RT by @moiuae: #AbuDhabiPolice is responding to a multi-vehicle incident that occurred this morning, Monday, 21 December 2026, on Sheikh Khalifa bin Zayed Street before Ramhan Island, resulting in congestion. Motorists are urged to drive with caution, remain alert and use alternative routes. Abu Dhabi Police urges the public to obtain information only from official sources and refrain from circulating rumours or unverified information.",
+      "source": "UAE MOI (RSS.app)",
+      "source_url": "https://x.com/ADPoliceHQ/status/2134877422235553937",
+      "published": "2026-12-21T05:03:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 24.4539,
+        "lng": 54.3773
+      },
+      "credibility": 100,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "8c0adfd5bd569ebd30436d780bd7376a",
+      "title": "RT by @moiuae: #AbuDhabiPolice is responding to a multi-vehicle incident that occurred this morning, Monday, 21 December 2026, on Sheikh Khalifa bin Zayed Street before Ramhan Island, resulting in congestion. Motorists are urged to drive with caution, remain alert and use alternative routes. Abu Dhabi Police urges the public to obtain information only from official sources and refrain from circulating rumours or unverified information.",
+      "source": "IDF (RSS.app)",
+      "source_url": "https://x.com/ADPoliceHQ/status/2134877422235553937",
+      "published": "2026-12-21T05:03:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 24.4539,
+        "lng": 54.3773
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "ae3c839e268d1944dae1a4093ca33500",
+      "title": "#CENTCOM: #US forces redirected 174 vessels since beginning of blockade against Iran  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2134867617538007269",
+      "published": "2026-12-21T04:24:00+00:00",
+      "type": "naval",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "911886a15ca7e3010c4a5e44e83e28e0",
+      "title": "#Coalition: Houthi militia attacks maritime pier in #Saudi_Arabia \u2019s #Jazan  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2134866985548750862",
+      "published": "2026-12-21T04:22:00+00:00",
+      "type": "naval",
+      "status": "confirmed",
+      "location": {
+        "country": "Saudi Arabia",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o#0",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "source": "BBC Middle East",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T03:20:39+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Lebanon",
+        "city": null,
+        "lat": 33.8938,
+        "lng": 35.5018
+      },
+      "credibility": 95,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+      "title": "Hezbollah chief vows \u2018no limits\u2019 as one killed at huge anti-government protest in Beirut",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+      "published": "2026-12-21T02:00:16+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Lebanon",
+        "city": null,
+        "lat": 33.8938,
+        "lng": 35.5018
       },
       "credibility": 90,
       "is_government": false,
@@ -179,42 +509,20 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1797809262",
-      "title": "Lebanon\u2019s PM reacts after shooting death at Hezbollah protest",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
-      "published": "2026-12-20T23:32:15+00:00",
+      "id": "https://www.bbc.co.uk/news/articles/cw98859qnl0do#0",
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "source": "BBC Middle East",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T21:06:14+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
-        "country": "Lebanon",
+        "country": "Oman",
         "city": null,
-        "lat": 33.8547,
-        "lng": 35.8623
+        "lat": 23.5859,
+        "lng": 58.4059
       },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1797797416",
-      "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
-      "published": "2026-12-20T22:28:58+00:00",
-      "type": "explosion",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
+      "credibility": 95,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -377,72 +685,6 @@
       }
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o#0",
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "source": "BBC Middle East",
-      "source_url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T17:57:08+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Lebanon",
-        "city": null,
-        "lat": 33.8938,
-        "lng": 35.5018
-      },
-      "credibility": 95,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/20/iran-examines-assassination-claims-after-car-explosion-near-tehran/",
-      "title": "Iran examines assassination claims after car explosion near Tehran",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/20/iran-examines-assassination-claims-after-car-explosion-near-tehran/",
-      "published": "2026-12-20T17:32:54+00:00",
-      "type": "explosion",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 35.6892,
-        "lng": 51.389
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/business/energy/2026/12/20/why-have-the-houthis-turned-their-weapons-towards-saudi-power-plants/",
-      "title": "Why have the Houthis turned their weapons towards Saudi power plants?",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/business/energy/2026/12/20/why-have-the-houthis-turned-their-weapons-towards-saudi-power-plants/",
-      "published": "2026-12-20T16:34:27+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Saudi Arabia",
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro#0",
       "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
       "source": "BBC Middle East",
@@ -479,28 +721,6 @@
         "lng": 34.8516
       },
       "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/20/two-killed-as-gunmen-open-fire-on-hezbollah-supporters-after-mass-beirut-rally/",
-      "title": "Two killed in gunfire on Hezbollah supporters after mass Beirut rally",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/20/two-killed-as-gunmen-open-fire-on-hezbollah-supporters-after-mass-beirut-rally/",
-      "published": "2026-12-20T15:43:13+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Lebanon",
-        "city": null,
-        "lat": 33.8938,
-        "lng": 35.5018
-      },
-      "credibility": 85,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -597,50 +817,6 @@
       }
     },
     {
-      "id": "0dd39e9f61765b58c88c3c9434682183",
-      "title": "#Kuwait's Minister of Defense receives #US Central Command Commander Admiral Brad Cooper on the occasion of his official visit to the country.  #KUNA",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2134628714252005563",
-      "published": "2026-12-20T12:35:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "166ca0a48764e20f3527f23746bc2437",
-      "title": "His Highness the Crown Prince receives His Highness the Prime Minister, First Deputy Prime Minister & Minister of Interior, Minister of Defense & Minister of Foreign Affairs.  #KUNA #Kuwait",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2134601917921710488",
-      "published": "2026-12-20T10:48:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "f10e0e978e9392d7b2e58cd88c7b2f49",
       "title": "\u062e\u0644\u0627\u0644 \u0623\u0633\u0628\u0648\u0639.. \u0636\u0628\u0637 (32) \u0645\u062e\u0627\u0644\u0641\u064b\u0627 \u0644\u0646\u0638\u0627\u0645 \u0627\u0644\u0628\u064a\u0626\u0629 \u0641\u064a \u0639\u062f\u062f \u0645\u0646 \u0645\u0646\u0627\u0637\u0642 \u0627\u0644\u0645\u0645\u0644\u0643\u0629. @SFES_KSA @security_gov @BG994 @GDM_MOI #\u0644\u0623\u062c\u0644_\u0628\u064a\u0626\u0629_\u0645\u0633\u062a\u062f\u0627\u0645\u0629",
       "source": "Saudi MOI (RSS.app)",
@@ -700,50 +876,6 @@
       },
       "credibility": 90,
       "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "d67519fe10126f1b4e31542a180b03fc",
-      "title": "\u0627\u0633\u062a\u0636\u0627\u0641\u062a \u0645\u0646\u0635\u0629 \u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u062f\u0627\u062e\u0644\u064a\u0629\u060c \u0636\u0645\u0646 \u0641\u0639\u0627\u0644\u064a\u0627\u062a \u0645\u0644\u062a\u0642\u0649 \u0623\u0628\u0648\u0638\u0628\u064a \u0627\u0644\u0623\u0633\u0631\u064a (2026)\u060c \u062c\u0644\u0633\u0629 \u062d\u0648\u0627\u0631\u064a\u0629 \u0628\u0639\u0646\u0648\u0627\u0646 \"\u0623\u0642\u062f\u0627\u0631\u0643\u0645 \u062a\u0624\u062e\u0630 \u0645\u0646 \u0623\u0641\u0648\u0627\u0647\u0643\u0645\"\u060c \u0646\u0638\u0645\u062a\u0647\u0627 \u0625\u062f\u0627\u0631\u0629 \u0627\u0644\u062f\u0639\u0645 \u0627\u0644\u0627\u062c\u062a\u0645\u0627\u0639\u064a \u0627\u0644\u0627\u062a\u062d\u0627\u062f\u064a\u0629 \u0628\u0627\u0644\u0648\u0632\u0627\u0631\u0629\u060c \u0628\u0645\u0634\u0627\u0631\u0643\u0629 \u0645\u062e\u062a\u0635\u064a\u0646 \u0641\u064a \u0627\u0644\u0645\u062c\u0627\u0644\u0627\u062a \u0627\u0644\u0623\u0633\u0631\u064a\u0629 \u0648\u0627\u0644\u062a\u0631\u0628\u0648\u064a\u0629. \u0648\u062a\u0646\u0627\u0648\u0644\u062a \u0627\u0644\u062c\u0644\u0633\u0629 \u0623\u062b\u0631 \u0627\u0644\u0643\u0644\u0645\u0627\u062a \u0648\u0627\u0644\u0623\u0641\u0643\u0627\u0631 \u0627\u0644\u064a\u0648\u0645\u064a\u0629 \u0641\u064a \u062a\u0634\u0643\u064a\u0644 \u0627\u0644\u0634\u062e\u0635\u064a\u0627\u062a \u0648\u062a\u0648\u062c\u064a\u0647 \u0627\u0644\u0633\u0644\u0648\u0643\u064a\u0627\u062a \u0648\u062a\u0639\u0632\u064a\u0632 \u0627\u0644\u062b\u0642\u0629 \u0628\u0627\u0644\u0646\u0641\u0633\u060c \u0645\u0633\u0644\u0637\u0629\u064b \u0627\u0644\u0636\u0648\u0621 \u0639\u0644\u0649 \u062f\u0648\u0631 \u0627\u0644\u0623\u0633\u0631\u0629 \u0641\u064a \u063a\u0631\u0633 \u0627\u0644\u062b\u0642\u0629 \u0641\u064a \u0646\u0641\u0648\u0633 \u0627\u0644\u0623\u0628\u0646\u0627\u0621\u060c \u0648\u062a\u0646\u0645\u064a\u0629 \u0642\u062f\u0631\u0627\u062a\u0647\u0645\u060c \u0648\u062a\u062d\u0641\u064a\u0632\u0647\u0645 \u0639\u0644\u0649 \u0627\u0644\u0646\u062c\u0627\u062d \u0648\u0627\u0644\u062a\u0645\u064a\u0632\u060c \u0625\u0644\u0649 \u062c\u0627\u0646\u0628 \u062f\u0648\u0631\u0647\u0627 \u0641\u064a \u0625\u0639\u062f\u0627\u062f \u0623\u062c\u064a\u0627\u0644 \u0648\u0627\u0639\u064a\u0629 \u0648\u0645\u0624\u0647\u0644\u0629 \u0644\u0644\u062a\u062d\u0644\u064a \u0628\u0627\u0644\u0645\u0633\u0624\u0648\u0644\u064a\u0629 \u0648\u0627\u0644\u0645\u0633\u0627\u0647\u0645\u0629 \u0641\u064a \u0628\u0646\u0627\u0621 \u0627\u0644\u0645\u062c\u062a\u0645\u0639. The Ministry of Interior\u2019s platform at the 2026 Abu Dhabi Family Forum hosted a panel discussion titled \u201cYour Destinies Are Shaped by Your Words.\u201d Organized by the Ministry\u2019s Federal Social Support D",
-      "source": "UAE MOI (RSS.app)",
-      "source_url": "https://x.com/moiuae/status/2134573660061286720",
-      "published": "2026-12-20T08:56:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 24.4539,
-        "lng": 54.3773
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "d67519fe10126f1b4e31542a180b03fc",
-      "title": "\u0627\u0633\u062a\u0636\u0627\u0641\u062a \u0645\u0646\u0635\u0629 \u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u062f\u0627\u062e\u0644\u064a\u0629\u060c \u0636\u0645\u0646 \u0641\u0639\u0627\u0644\u064a\u0627\u062a \u0645\u0644\u062a\u0642\u0649 \u0623\u0628\u0648\u0638\u0628\u064a \u0627\u0644\u0623\u0633\u0631\u064a (2026)\u060c \u062c\u0644\u0633\u0629 \u062d\u0648\u0627\u0631\u064a\u0629 \u0628\u0639\u0646\u0648\u0627\u0646 \"\u0623\u0642\u062f\u0627\u0631\u0643\u0645 \u062a\u0624\u062e\u0630 \u0645\u0646 \u0623\u0641\u0648\u0627\u0647\u0643\u0645\"\u060c \u0646\u0638\u0645\u062a\u0647\u0627 \u0625\u062f\u0627\u0631\u0629 \u0627\u0644\u062f\u0639\u0645 \u0627\u0644\u0627\u062c\u062a\u0645\u0627\u0639\u064a \u0627\u0644\u0627\u062a\u062d\u0627\u062f\u064a\u0629 \u0628\u0627\u0644\u0648\u0632\u0627\u0631\u0629\u060c \u0628\u0645\u0634\u0627\u0631\u0643\u0629 \u0645\u062e\u062a\u0635\u064a\u0646 \u0641\u064a \u0627\u0644\u0645\u062c\u0627\u0644\u0627\u062a \u0627\u0644\u0623\u0633\u0631\u064a\u0629 \u0648\u0627\u0644\u062a\u0631\u0628\u0648\u064a\u0629. \u0648\u062a\u0646\u0627\u0648\u0644\u062a \u0627\u0644\u062c\u0644\u0633\u0629 \u0623\u062b\u0631 \u0627\u0644\u0643\u0644\u0645\u0627\u062a \u0648\u0627\u0644\u0623\u0641\u0643\u0627\u0631 \u0627\u0644\u064a\u0648\u0645\u064a\u0629 \u0641\u064a \u062a\u0634\u0643\u064a\u0644 \u0627\u0644\u0634\u062e\u0635\u064a\u0627\u062a \u0648\u062a\u0648\u062c\u064a\u0647 \u0627\u0644\u0633\u0644\u0648\u0643\u064a\u0627\u062a \u0648\u062a\u0639\u0632\u064a\u0632 \u0627\u0644\u062b\u0642\u0629 \u0628\u0627\u0644\u0646\u0641\u0633\u060c \u0645\u0633\u0644\u0637\u0629\u064b \u0627\u0644\u0636\u0648\u0621 \u0639\u0644\u0649 \u062f\u0648\u0631 \u0627\u0644\u0623\u0633\u0631\u0629 \u0641\u064a \u063a\u0631\u0633 \u0627\u0644\u062b\u0642\u0629 \u0641\u064a \u0646\u0641\u0648\u0633 \u0627\u0644\u0623\u0628\u0646\u0627\u0621\u060c \u0648\u062a\u0646\u0645\u064a\u0629 \u0642\u062f\u0631\u0627\u062a\u0647\u0645\u060c \u0648\u062a\u062d\u0641\u064a\u0632\u0647\u0645 \u0639\u0644\u0649 \u0627\u0644\u0646\u062c\u0627\u062d \u0648\u0627\u0644\u062a\u0645\u064a\u0632\u060c \u0625\u0644\u0649 \u062c\u0627\u0646\u0628 \u062f\u0648\u0631\u0647\u0627 \u0641\u064a \u0625\u0639\u062f\u0627\u062f \u0623\u062c\u064a\u0627\u0644 \u0648\u0627\u0639\u064a\u0629 \u0648\u0645\u0624\u0647\u0644\u0629 \u0644\u0644\u062a\u062d\u0644\u064a \u0628\u0627\u0644\u0645\u0633\u0624\u0648\u0644\u064a\u0629 \u0648\u0627\u0644\u0645\u0633\u0627\u0647\u0645\u0629 \u0641\u064a \u0628\u0646\u0627\u0621 \u0627\u0644\u0645\u062c\u062a\u0645\u0639. The Ministry of Interior\u2019s platform at the 2026 Abu Dhabi Family Forum hosted a panel discussion titled \u201cYour Destinies Are Shaped by Your Words.\u201d Organized by the Ministry\u2019s Federal Social Support D",
-      "source": "IDF (RSS.app)",
-      "source_url": "https://x.com/moiuae/status/2134573660061286720",
-      "published": "2026-12-20T08:56:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 24.4539,
-        "lng": 54.3773
-      },
-      "credibility": 95,
-      "is_government": true,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -1015,50 +1147,6 @@
       }
     },
     {
-      "id": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
-      "title": "Miliband warns US against renewing hostilities against Iran",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
-      "published": "2026-12-18T17:17:44+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
-      "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
-      "published": "2026-12-18T17:00:44+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://breakingdefense.com/?p=104305",
       "title": "GM Defense to make Tomahawk missile parts in new deal with Raytheon",
       "source": "Breaking Defense",
@@ -1249,50 +1337,6 @@
         "lng": 53.8478
       },
       "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "c90699c6e04a41a01e00b6b7df756bd4",
-      "title": "\u0627\u0644\u062a\u0642\u0649 \u0633\u0639\u0627\u062f\u0629 \u0639\u0644\u064a \u0639\u0628\u062f\u0627\u0644\u0644\u0647 \u0627\u0644\u0623\u062d\u0645\u062f\u060c \u0627\u0644\u0648\u0643\u064a\u0644 \u0627\u0644\u0645\u0633\u0627\u0639\u062f \u0644\u0644\u0633\u064a\u0627\u0633\u0627\u062a \u0648\u0627\u0644\u0627\u062a\u0635\u0627\u0644 \u0627\u0644\u062f\u0641\u0627\u0639\u064a\u060c \u0633\u0639\u0627\u062f\u0629 \u0643\u064a\u0646 \u0623\u0648\u0643\u0627\u0646\u064a\u0648\u0627\u060c \u0633\u0641\u064a\u0631 \u0627\u0644\u064a\u0627\u0628\u0627\u0646 \u0644\u062f\u0649 \u0627\u0644\u062f\u0648\u0644\u0629\u060c \u0648\u0627\u0644\u0648\u0641\u062f \u0627\u0644\u0645\u0631\u0627\u0641\u0642 \u0644\u0647. \u0648\u062c\u0631\u0649 \u062e\u0644\u0627\u0644 \u0627\u0644\u0644\u0642\u0627\u0621 \u0628\u062d\u062b \u0639\u062f\u062f \u0645\u0646 \u0627\u0644\u0645\u0648\u0636\u0648\u0639\u0627\u062a \u0627\u0644\u0645\u0631\u062a\u0628\u0637\u0629 \u0628\u062a\u0637\u0648\u064a\u0631 \u0627\u0644\u0639\u0644\u0627\u0642\u0627\u062a \u0627\u0644\u062b\u0646\u0627\u0626\u064a\u0629 \u0641\u064a \u0645\u062e\u062a\u0644\u0641 \u0627\u0644\u0645\u062c\u0627\u0644\u0627\u062a\u060c \u0628\u0645\u0627 \u064a\u062e\u062f\u0645 \u0627\u0644\u0645\u0635\u0627\u0644\u062d \u0627\u0644\u0645\u0634\u062a\u0631\u0643\u0629 \u0628\u064a\u0646 \u0627\u0644\u062c\u0627\u0646\u0628\u064a\u0646. His Excellency Ali Abdullah Al Ahmad, Assistant Undersecretary for Defence Policies and Communications, met with His Excellency Ken Okaniwa, Ambassador of Japan to the UAE, and his accompanying delegation. The meeting addressed a number of topics related to advancing bilateral relations across various fields in support of the shared interests of both countries. #\u0648\u0632\u0627\u0631\u0629_\u0627\u0644\u062f\u0641\u0627\u0639 #\u0648\u0632\u0627\u0631\u0629_\u0627\u0644\u062f\u0641\u0627\u0639_\u0627\u0644\u0625\u0645\u0627\u0631\u0627\u062a\u064a\u0629 #MOD #UAEMinistryOfDefence",
-      "source": "UAE MOD (RSS.app)",
-      "source_url": "https://x.com/modgovae/status/2133804393157861436",
-      "published": "2026-12-18T05:59:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 23.4241,
-        "lng": 53.8478
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "50ecf96918d84c48ce2e7367b7b43099",
-      "title": "A short while ago, the State of Israel conducted a test launch of a rocket propulsion system from a base in central Israel. The test was planned in advance by the defense establishment and was carried out as planned.",
-      "source": "Israel MOD (RSS.app)",
-      "source_url": "https://x.com/Israel_MOD/status/2133787168015593757",
-      "published": "2026-12-18T04:51:00+00:00",
-      "type": "missile",
-      "status": "confirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 95,
       "is_government": true,
       "casualties": {
         "total": 0,
