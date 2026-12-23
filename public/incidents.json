@@ -1,13 +1,387 @@
 {
-  "generated_at": "2026-12-23T10:28:02.339447+00:00",
-  "total_incidents": 73,
+  "generated_at": "2026-12-23T17:57:59.176386+00:00",
+  "total_incidents": 66,
   "incidents": [
     {
-      "id": "1d0109c78525497d5ace3bb7b57caa3e",
-      "title": "The World Sports Summit, taking place in Dubai on 28 and 29 December 2026, announces the continuation of its partnership with Emirates for the second consecutive year. The national carrier will be the Official Airline Partner of the Summit\u2019s second edition under its existing sponsorship agreement with the Dubai Sports Council.",
+      "id": "https://one.sightlinemg.com/defensenews/news/2026/12/23/the-us-military-just-released-a-new-counter-drone-handbook-here-are-the-highlights/",
+      "title": "The US military just released a new counter-drone handbook. Here are the highlights.",
+      "source": "Defense News",
+      "source_url": "https://www.defensenews.com/industry/techwatch/2026/12/23/the-us-military-just-released-a-new-counter-drone-handbook-here-are-the-highlights/",
+      "published": "2026-12-23T17:43:52+00:00",
+      "type": "drone",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/mena/2026/12/23/live-qatar-lng-vessel-gulf/",
+      "title": "Middle East latest: Qatar condemns Iranian attack on LNG tanker Al Shamal",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/23/live-qatar-lng-vessel-gulf/",
+      "published": "2026-12-23T17:38:15+00:00",
+      "type": "ground",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Qatar",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "1e8aa9d2149493f61d784153da71d281",
+      "title": "#Kuwait's Cabinet strongly condemns and denounces the recent heinous terrorist Houthi aggression on the country's territory, using missiles and drones as a flagrant violation of #Kuwait's sovereignty, a direct threat to its security and stability  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2135787555136098751",
+      "published": "2026-12-23T17:20:00+00:00",
+      "type": "missile",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798040069",
+      "title": "Is NATO still fit for purpose? Military chief on a changing threat",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
+      "published": "2026-12-23T17:00:00+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero#0",
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "source": "BBC Middle East",
+      "source_url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T16:56:28+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Lebanon",
+        "city": null,
+        "lat": 33.8938,
+        "lng": 35.5018
+      },
+      "credibility": 95,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798043743",
+      "title": "People in Lebanon adapt to protests and road closures",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
+      "published": "2026-12-23T16:38:11+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Lebanon",
+        "city": null,
+        "lat": 33.8547,
+        "lng": 35.8623
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798024572",
+      "title": "Settler raids and demolitions mount as Israel pushes \u2018Greater Jerusalem\u2019",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
+      "published": "2026-12-23T16:34:23+00:00",
+      "type": "raid",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.7683,
+        "lng": 35.2137
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "953f6b82dcb9885e32ce51c965629b0c",
+      "title": "Closures of Roads Leading to Burj Khalifa During Dubai\u2019s New Year\u2019s Eve Celebrations From 4:00 PM - Al Asayel St. - Sheikh Mohammed Bin Rashid Blvd. - Burj Khalifa St. - Financial Centre St. Lower Deck - Al Mustaqbal St. (between Financial Centre St. and Trade Centre St.) From 8:00 PM - Al Sukook St. From 9:00 PM - Financial Centre St. Upper Deck From 11:00 PM - Sheikh Zayed Rd. (between Al Meydan St. intersection and Trade Centre Interchange) #MyDubaiNewYear",
       "source": "Dubai Media Office (RSS.app)",
-      "source_url": "https://x.com/DXBMediaOffice/status/2135681919329464765",
-      "published": "2026-12-23T10:20:00+00:00",
+      "source_url": "https://x.com/DXBMediaOffice/status/2135770963191251374",
+      "published": "2026-12-23T16:14:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 25.2048,
+        "lng": 55.2708
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798035080",
+      "title": "Spain withdraws from Eurovision over Gaza for second consecutive year",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
+      "published": "2026-12-23T16:12:58+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Palestine",
+        "city": null,
+        "lat": 31.5017,
+        "lng": 34.4668
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza",
+      "title": "World Central Kitchen chef Jos\u00e9 Andr\u00e9s presses Israel to ease import restrictions in Gaza",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza",
+      "published": "2026-12-23T16:12:28+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Palestine",
+        "city": null,
+        "lat": 31.5017,
+        "lng": 34.4668
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "6184d61ef8d93068d19d4e6c3a299a84",
+      "title": "President of #Kuwait's Public Authority for Civil Aviation Sheikh Humoud Mubarak Al-Humoud Al-Sabah discusses with #Iraq's Ambassador to #Kuwait Dr. Osama Al-Nashi, ways to promote bilateral cooperation in civil aviation  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2135766842341794065",
+      "published": "2026-12-23T15:57:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 33.2232,
+        "lng": 43.6793
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/uk/2026/12/23/family-hail-breakthrough-over-british-couple-jailed-in-iran/",
+      "title": "Family hail breakthrough over British couple jailed in Iran",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/uk/2026/12/23/family-hail-breakthrough-over-british-couple-jailed-in-iran/",
+      "published": "2026-12-23T15:50:36+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://one.sightlinemg.com/defensenews/news/2026/12/23/japan-to-fortify-iwo-jima-with-new-military-base/",
+      "title": "Japan to fortify Iwo Jima with new military base",
+      "source": "Defense News",
+      "source_url": "https://www.defensenews.com/global/asia-pacific/2026/12/23/japan-to-fortify-iwo-jima-with-new-military-base/",
+      "published": "2026-12-23T15:43:34+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797854374",
+      "title": "Iran\u2019s strategy for a wider war and building economic resilience",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
+      "published": "2026-12-23T15:43:05+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o#0",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "source": "BBC Middle East",
+      "source_url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T15:26:37+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 95,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "d3705505b8fbfee27ab5198dfebb15e5",
+      "title": "#Kuwait Ministry of Interior, represented by the State Security Apparatus, thwarts a terrorist plot targeting a vital facility in the country and arrests a citizen before carrying out the act  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2135756051701956832",
+      "published": "2026-12-23T15:14:00+00:00",
+      "type": "raid",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798038065",
+      "title": "Ukrainians shelter in Kyiv\u2019s metro station before Christmas ceasefire",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss",
+      "published": "2026-12-23T15:03:08+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "330783664c656e0fe21c97acf76de30c",
+      "title": "Dubai Police Academy, in cooperation with the Mohammed bin Rashid Center for Leadership Development, concludes interviews with 70 shortlisted candidates representing 30 government and private sector entities in the UAE and abroad for the Mohammed bin Rashid Master in Police and Security Leadership programme. The programme, which attracted more than 1,000 applications, will commence on 18 January 2027 with an inaugural cohort of 30 students.",
+      "source": "Dubai Media Office (RSS.app)",
+      "source_url": "https://x.com/DXBMediaOffice/status/2135751685939356091",
+      "published": "2026-12-23T14:57:00+00:00",
       "type": "naval",
       "status": "confirmed",
       "location": {
@@ -25,15 +399,59 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1798013226",
-      "title": "Are the US and Israel shifting strategy in the war on Iran?",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
-      "published": "2026-12-23T10:07:28+00:00",
+      "id": "https://www.thenationalnews.com/news/uae/2026/12/23/dubai-ruler-issues-law-to-strengthen-womens-empowerment-and-equal-opportunities/",
+      "title": "Dubai Ruler issues law to strengthen women's empowerment and equal opportunities",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/uae/2026/12/23/dubai-ruler-issues-law-to-strengthen-womens-empowerment-and-equal-opportunities/",
+      "published": "2026-12-23T14:39:38+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
-        "country": "Israel",
+        "country": "UAE",
+        "city": null,
+        "lat": 25.2048,
+        "lng": 55.2708
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "013e352554d77558e962ed08827e3373",
+      "title": "Undersecretary of the Kuwaiti Ministry of Interior: It is essential to keep monitoring, boost security readiness, unify efforts, address security and technical developments and overcome work obstacles, in a bid to upgrade services and enhance national security and stability  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2135747231324013034",
+      "published": "2026-12-23T14:39:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+      "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+      "published": "2026-12-23T14:22:17+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
         "city": null,
         "lat": 32.4279,
         "lng": 53.688
@@ -47,20 +465,42 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1798009786",
-      "title": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss",
-      "published": "2026-12-23T10:06:54+00:00",
-      "type": "incident",
+      "id": "d57b493fce8664a264ca06847f3f7f22",
+      "title": "#Kuwait Ministry of Interior (MoI) security forces foil a terrorist plot targeting religious events of a sect in the country and arrest a citizen affiliated with the terrorist Daesh organization before execution, following thorough surveillance and follow-up  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2135736541544685789",
+      "published": "2026-12-23T13:57:00+00:00",
+      "type": "raid",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm2kkdl04202o#0",
+      "title": "Iran's detention of British couple arbitrary, UK Foreign Office says",
+      "source": "BBC Middle East",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm2kkdl04202o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T13:54:28+00:00",
+      "type": "raid",
       "status": "unconfirmed",
       "location": {
-        "country": "Israel",
+        "country": "Iran",
         "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
+        "lat": 32.4279,
+        "lng": 53.688
       },
-      "credibility": 90,
+      "credibility": 95,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -69,21 +509,21 @@
       }
     },
     {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/23/iraq-tests-anti-drone-system-as-it-races-to-rebuild-defences-after-us-withdrawal/",
-      "title": "Iraq tests anti-drone system as it races to rebuild defences after US withdrawal",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/23/iraq-tests-anti-drone-system-as-it-races-to-rebuild-defences-after-us-withdrawal/",
-      "published": "2026-12-23T09:27:37+00:00",
-      "type": "drone",
-      "status": "unconfirmed",
+      "id": "be382b061ffb4375f9b7e94f3a79d558",
+      "title": "#raq's President Nizar Amedi meets with #Kuwait's Ambassador to #Iraq Hassan Zaman at Al-Salam Palace in Baghdad, on ways to promote bilateral relations between the two countries  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2135733050759651563",
+      "published": "2026-12-23T13:43:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
       "location": {
         "country": "Iraq",
         "city": null,
-        "lat": 33.2232,
-        "lng": 43.6793
+        "lat": 33.3152,
+        "lng": 44.3661
       },
-      "credibility": 85,
-      "is_government": false,
+      "credibility": 95,
+      "is_government": true,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -91,21 +531,21 @@
       }
     },
     {
-      "id": "https://www.thenationalnews.com/arts-culture/film-tv/2026/12/23/abu-dhabis-dune-passport-challenge-where-to-collect-stamps-and-how-to-win-prizes/",
-      "title": "Abu Dhabi's Dune passport challenge: Where to collect stamps and how to win prizes",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/arts-culture/film-tv/2026/12/23/abu-dhabis-dune-passport-challenge-where-to-collect-stamps-and-how-to-win-prizes/",
-      "published": "2026-12-23T09:23:43+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
+      "id": "947df095f78fdb75ac2e32649d944a52",
+      "title": "#Saudi-led Coalition to Support Legitimacy in #Yemen: air defenses intercepted and destroyed a drone launched by the terrorist Houthi militia toward Riyadh  #KUNA",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2135698764773896696",
+      "published": "2026-12-23T11:27:00+00:00",
+      "type": "drone",
+      "status": "confirmed",
       "location": {
-        "country": "UAE",
+        "country": "Saudi Arabia",
         "city": null,
-        "lat": 24.4539,
-        "lng": 54.3773
+        "lat": 24.7136,
+        "lng": 46.6753
       },
-      "credibility": 85,
-      "is_government": false,
+      "credibility": 95,
+      "is_government": true,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -113,21 +553,21 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1798015816",
-      "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
-      "published": "2026-12-23T09:22:23+00:00",
+      "id": "0019b5755e0a3a904f806a239772a72e",
+      "title": "#Pakistan Army: At least 20 militants were killed in multiple intelligence-based operations as part of ongoing counter-terrorism campaign in Pakistan\u2019s southwestern Balochistan province  #KUNA",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2135697855914418539",
+      "published": "2026-12-23T11:23:00+00:00",
       "type": "incident",
-      "status": "unconfirmed",
+      "status": "confirmed",
       "location": {
         "country": null,
         "city": null,
         "lat": 29.0,
         "lng": 48.0
       },
-      "credibility": 90,
-      "is_government": false,
+      "credibility": 95,
+      "is_government": true,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -179,270 +619,6 @@
       }
     },
     {
-      "id": "https://www.thenationalnews.com/news/europe/2026/12/23/russia-mounts-ferocious-attack-on-kyiv-a-day-before-ceasefire/",
-      "title": "Russia mounts ferocious attack on Kyiv a day before ceasefire",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/europe/2026/12/23/russia-mounts-ferocious-attack-on-kyiv-a-day-before-ceasefire/",
-      "published": "2026-12-23T08:56:24+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1797944024",
-      "title": "\u2018Outrageous\u2019: Florida blacklists EU nations over Israeli settlement curbs",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs?traffic_source=rss",
-      "published": "2026-12-23T08:42:43+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "88e51cfa1e35203a92290ffd7aa1e79d",
-      "title": "#Kuwait's Minister of Foreign Affairs receives Chairman of the Arab Gulf Programme for Development (AGFUND) & Chairman of the Arab Open University Board of Trustees  #KUNA",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2135655682271518841",
-      "published": "2026-12-23T08:36:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1797968899",
-      "title": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss",
-      "published": "2026-12-23T08:33:21+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Palestine",
-        "city": null,
-        "lat": 31.5017,
-        "lng": 34.4668
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "e30969b926c2b82b1d12f6d6c7a3a831",
-      "title": "#Kuwait's oil price up 82 cents to USD 75.71 pb",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2135649110749319188",
-      "published": "2026-12-23T08:10:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/23/iraq-forms-two-committees-over-tanker-attacks-and-warns-armed-groups-to-obey-state/",
-      "title": "\u2018Iraqi livelihoods a red line\u2019: Al Zaidi orders probe into drone attacks on tankers",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/23/iraq-forms-two-committees-over-tanker-attacks-and-warns-armed-groups-to-obey-state/",
-      "published": "2026-12-23T07:58:52+00:00",
-      "type": "drone",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iraq",
-        "city": null,
-        "lat": 33.2232,
-        "lng": 43.6793
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798011733",
-      "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
-      "published": "2026-12-23T07:55:25+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1797929164",
-      "title": "Qatar\u2019s hedge against Hormuz, and the opportunity beyond it",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss",
-      "published": "2026-12-23T07:23:19+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Qatar",
-        "city": null,
-        "lat": 25.3548,
-        "lng": 51.1839
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "816cc5a23e07543d33329c5964468282",
-      "title": "Mohammed bin Rashid Aerospace Hub at Dubai South marks the groundbreaking of Midline Aviation\u2019s new aircraft maintenance, repair and overhaul facility, which is expected to be completed in December 2027. The facility will comprise two aircraft maintenance hangars, each covering approximately 5,000 square metres and standing 14.5 metres high.",
-      "source": "Dubai Media Office (RSS.app)",
-      "source_url": "https://x.com/DXBMediaOffice/status/2135630167225843969",
-      "published": "2026-12-23T06:54:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 25.2048,
-        "lng": 55.2708
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "29bb4f859deabcf716b2dddc3de9eb4a",
-      "title": "\u0645\u0634\u0631\u0648\u0639 \u0645\u062d\u0645\u062f \u0628\u0646 \u0631\u0627\u0634\u062f \u0644\u0644\u0637\u064a\u0631\u0627\u0646 \u0641\u064a \u062f\u0628\u064a \u0627\u0644\u062c\u0646\u0648\u0628 \u064a\u0634\u0647\u062f \u0648\u0636\u0639 \u062d\u062c\u0631 \u0627\u0644\u0623\u0633\u0627\u0633 \u0644\u0645\u0646\u0634\u0623\u0629 Midline Aviation \u0627\u0644\u062c\u062f\u064a\u062f\u0629 \u0644\u0635\u064a\u0627\u0646\u0629 \u0648\u0625\u0635\u0644\u0627\u062d \u0648\u062a\u062c\u062f\u064a\u062f \u0627\u0644\u0637\u0627\u0626\u0631\u0627\u062a\u060c \u0627\u0644\u0645\u062a\u0648\u0642\u0639 \u0625\u0646\u062c\u0627\u0632\u0647\u0627 \u0641\u064a \u062f\u064a\u0633\u0645\u0628\u0631 2027. \u0648\u062a\u0636\u0645 \u0627\u0644\u0645\u0646\u0634\u0623\u0629 \u062d\u0638\u064a\u0631\u062a\u064a\u0646 \u0644\u0635\u064a\u0627\u0646\u0629 \u0627\u0644\u0637\u0627\u0626\u0631\u0627\u062a\u060c \u062a\u0628\u0644\u063a \u0645\u0633\u0627\u062d\u0629 \u0643\u0644 \u0645\u0646\u0647\u0645\u0627 \u0646\u062d\u0648 5,000 \u0645\u062a\u0631 \u0645\u0631\u0628\u0639\u060c \u0628\u0627\u0631\u062a\u0641\u0627\u0639 14.5 \u0645\u062a\u0631.",
-      "source": "Dubai Media Office (RSS.app)",
-      "source_url": "https://x.com/DXBMediaOffice/status/2135630129095442729",
-      "published": "2026-12-23T06:54:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/23/hezbollah-seeks-to-paralyse-beirut-ahead-of-christmas-as-festive-tree-set-ablaze/",
-      "title": "Iran-backed Hezbollah seeks to paralyse Beirut before Christmas",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/23/hezbollah-seeks-to-paralyse-beirut-ahead-of-christmas-as-festive-tree-set-ablaze/",
-      "published": "2026-12-23T06:25:13+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Lebanon",
-        "city": null,
-        "lat": 33.8938,
-        "lng": 35.5018
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/23/no-missile-no-bomb-judges-report-reconstructs-beirut-port-explosion/",
-      "title": "No missile, no bomb: judge's report reconstructs Beirut port explosion",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/23/no-missile-no-bomb-judges-report-reconstructs-beirut-port-explosion/",
-      "published": "2026-12-23T06:21:48+00:00",
-      "type": "missile",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Lebanon",
-        "city": null,
-        "lat": 33.8938,
-        "lng": 35.5018
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "ed6c3b5916926ff1226cb2a927bc90b1",
       "title": "\u0625\u0631\u0634\u0627\u062f\u0627\u062a \u0644\u0634\u0631\u0643\u0627\u062a \u0627\u0644\u0646\u0642\u0644 \u0648\u0645\u0644\u0627\u0643 \u0627\u0644\u0634\u0627\u062d\u0646\u0627\u062a Responsibilities of Transport Companies and Heavy Vehicle Owners \u0679\u0631\u0627\u0646\u0633\u067e\u0648\u0631\u0679 \u06a9\u0645\u067e\u0646\u06cc\u0648\u06ba \u0627\u0648\u0631 \u0679\u0631\u06a9 \u0645\u0627\u0644\u06a9\u0627\u0646 \u06a9\u06d2 \u0644\u06cc\u06d2 \u0631\u06c1\u0646\u0645\u0627 \u062e\u0637\u0648\u0637 #\u0642\u064a\u0627\u062f\u0629_\u0622\u0645\u0646\u0629_\u0648\u0646\u0642\u0644_\u0645\u0633\u062a\u062f\u0627\u0645 #SafeDrivingAndSustainableTransport",
       "source": "UAE MOI (RSS.app)",
@@ -521,50 +697,6 @@
         "city": null,
         "lat": 23.4241,
         "lng": 53.8478
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "fc42a5bcdab6740ff1a3151ab9a34f8e",
-      "title": "Coalition forces repel Houthi cruise missile and drone launched toward western Saudi Arabia  #KUNA",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2135565314230202466",
-      "published": "2026-12-23T02:37:00+00:00",
-      "type": "missile",
-      "status": "confirmed",
-      "location": {
-        "country": "Saudi Arabia",
-        "city": null,
-        "lat": 23.8859,
-        "lng": 45.0792
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "070e051c72d2d0c354d3647ed156179e",
-      "title": "US President Donald Trump expressed his belief that the Israeli occupation would return territory to Syria and noted that Damascus wants Israeli forces to withdraw from its territories.  #KUNA",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2135564928194916685",
-      "published": "2026-12-23T02:35:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Syria",
-        "city": null,
-        "lat": 33.5138,
-        "lng": 36.2765
       },
       "credibility": 95,
       "is_government": true,
@@ -590,50 +722,6 @@
       },
       "credibility": 90,
       "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmn003y2p407o#0",
-      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-      "source": "BBC Middle East",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T22:17:03+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 95,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "6a12c35df6350355d4b2eabb70ed6fc7",
-      "title": "The United Arab Emirates has condemned in the strongest terms the racist and hostile statements against Arab citizens of...",
-      "source": "WAM News (RSS.app)",
-      "source_url": "https://www.instagram.com/p/DhQ3eyEtoMQ",
-      "published": "2026-12-22T20:03:26+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 95,
-      "is_government": true,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -678,50 +766,6 @@
       },
       "credibility": 85,
       "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "96b35b112bc736b0b371154db9fe8411",
-      "title": "Muslim World League (MWL) strongly condemns the repeated, illegal Iranian attacks against the State of #Kuwait involving missiles and drones.  #KUNA",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2135444103923896362",
-      "published": "2026-12-22T18:35:00+00:00",
-      "type": "missile",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "cd1ef41d455b83b433fec6f4bd72d769",
-      "title": "Dubai completes preparations for New Year 2027 celebrations with a comprehensive security, organisational and service plan involving 55 government, semi-government and private entities. #MyDubaiNewYear celebrations will feature 42 fireworks displays at 33 locations across the emirate.",
-      "source": "Dubai Media Office (RSS.app)",
-      "source_url": "https://x.com/DXBMediaOffice/status/2135437256131596364",
-      "published": "2026-12-22T18:08:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 25.2048,
-        "lng": 55.2708
-      },
-      "credibility": 95,
-      "is_government": true,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -861,28 +905,6 @@
       }
     },
     {
-      "id": "40770a8697f757ef9b62048b6816b3b0",
-      "title": "Dubai\u2019s Events Security Committee (ESC) has completed preparations to secure the New Year 2027 celebrations under a comp...",
-      "source": "WAM News (RSS.app)",
-      "source_url": "https://www.instagram.com/p/DhQU5H5N86p",
-      "published": "2026-12-22T15:01:11+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 25.2048,
-        "lng": 55.2708
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://one.sightlinemg.com/defensenews/?p=89091",
       "title": "A sweeping veterans bill heads to Trump\u2019s desk | Defense News Weekly Full Episode 12.22.26",
       "source": "Defense News",
@@ -898,28 +920,6 @@
       },
       "credibility": 90,
       "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "294b55f17054a9a7fdb68838066508cc",
-      "title": "The United Arab Emirates has condemned in the strongest terms the hostile attack by Iran targeting the State of Kuwait, ...",
-      "source": "WAM News (RSS.app)",
-      "source_url": "https://www.instagram.com/p/DhQQkTpNxth",
-      "published": "2026-12-22T14:23:23+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 95,
-      "is_government": true,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -1213,7 +1213,7 @@
       }
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo#0",
+      "id": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo#1",
       "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
       "source": "BBC Middle East",
       "source_url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
@@ -1279,28 +1279,6 @@
       }
     },
     {
-      "id": "https://one.sightlinemg.com/defensenews/news/2026/12/21/us-navys-mq-25a-stingray-flies-nearly-900-miles-nonstop-for-first-ferry-flight/",
-      "title": "US Navy\u2019s MQ-25A Stingray flies nearly 900 miles nonstop for first ferry flight",
-      "source": "Defense News",
-      "source_url": "https://www.defensenews.com/industry/techwatch/2026/12/21/us-navys-mq-25a-stingray-flies-nearly-900-miles-nonstop-for-first-ferry-flight/",
-      "published": "2026-12-21T18:02:39+00:00",
-      "type": "naval",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po#1",
       "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
       "source": "BBC Middle East",
@@ -1323,28 +1301,6 @@
       }
     },
     {
-      "id": "https://one.sightlinemg.com/defensenews/news/2026/12/21/us-troops-on-frontline-with-china-step-up-training-to-repair-runways-under-fire/",
-      "title": "US troops on frontline with China step up training to repair runways under fire",
-      "source": "Defense News",
-      "source_url": "https://www.defensenews.com/global/asia-pacific/2026/12/21/us-troops-on-frontline-with-china-step-up-training-to-repair-runways-under-fire/",
-      "published": "2026-12-21T17:29:28+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://breakingdefense.com/?p=102456",
       "title": "Sabotage, drones and Europe\u2019s changing defense posture: 2026 in review",
       "source": "Breaking Defense",
@@ -1359,50 +1315,6 @@
         "lng": 48.0
       },
       "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
-      "title": "Israel tightens minister\u2019s protection as he warns of \u2018Netanyahu\u2019s intifada\u2019",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
-      "published": "2026-12-21T16:50:44+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://one.sightlinemg.com/defensenews/news/2026/12/21/us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker-says/",
-      "title": "US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
-      "source": "Defense News",
-      "source_url": "https://www.defensenews.com/news/2026/12/21/us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker-says/",
-      "published": "2026-12-21T16:50:03+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 90,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -1455,51 +1367,7 @@
       }
     },
     {
-      "id": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
-      "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
-      "published": "2026-12-21T14:31:15+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Palestine",
-        "city": null,
-        "lat": 31.5017,
-        "lng": 34.4668
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://breakingdefense.com/?p=104194",
-      "title": "Senate clears top defense nominees, including Navy No. 2 and first ever International Armaments boss",
-      "source": "Breaking Defense",
-      "source_url": "https://breakingdefense.com/2026/12/senate-clears-top-defense-nominees-including-navy-no-2-and-first-ever-international-armaments-boss/",
-      "published": "2026-12-21T14:15:09+00:00",
-      "type": "naval",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o#0",
+      "id": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o#1",
       "title": "Hormuz ship attacks reach new weekly record",
       "source": "BBC Middle East",
       "source_url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o?at_medium=RSS&at_campaign=rss",
@@ -1558,28 +1426,6 @@
       },
       "credibility": 100,
       "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o#1",
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "source": "BBC Middle East",
-      "source_url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T03:20:39+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Lebanon",
-        "city": null,
-        "lat": 33.8938,
-        "lng": 35.5018
-      },
-      "credibility": 95,
-      "is_government": false,
       "casualties": {
         "total": 0,
         "military": 0,
