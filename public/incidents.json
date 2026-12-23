@@ -1,13 +1,57 @@
 {
-  "generated_at": "2026-12-22T22:10:39.681845+00:00",
+  "generated_at": "2026-12-23T02:35:58.367522+00:00",
   "total_incidents": 66,
   "incidents": [
     {
-      "id": "https://www.aljazeera.com/?t=1797974711",
-      "title": "Father tries to build a life in Spain after Israel killed his wife and son",
+      "id": "https://www.thenationalnews.com/magazine/2026/12/23/how-the-humble-shirt-is-helping-tell-the-story-of-lebanons-disappearing-crafts/",
+      "title": "How the humble shirt is helping tell the story of Lebanon\u2019s disappearing crafts",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/magazine/2026/12/23/how-the-humble-shirt-is-helping-tell-the-story-of-lebanons-disappearing-crafts/",
+      "published": "2026-12-23T02:17:00+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Lebanon",
+        "city": null,
+        "lat": 33.8547,
+        "lng": 35.8623
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797983230",
+      "title": "Trump meets Israel\u2019s Eisenkot, says he has \u2018no immediate plan\u2019 on Iran",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
-      "published": "2026-12-22T21:31:52+00:00",
+      "source_url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+      "published": "2026-12-23T01:49:45+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797990407",
+      "title": "Anti-Eisenkot government protests in Israel",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
+      "published": "2026-12-23T01:48:47+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
@@ -25,33 +69,11 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1797974536",
-      "title": "Are Hezbollah protests an existential fight?",
+      "id": "https://www.aljazeera.com/?t=1797987516",
+      "title": "Eisenkot thanks \u2018best friend of Israel\u2019 Trump",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss",
-      "published": "2026-12-22T21:26:19+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1797966661",
-      "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
-      "published": "2026-12-22T21:09:30+00:00",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
+      "published": "2026-12-23T01:20:45+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
@@ -69,11 +91,33 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1797968676",
-      "title": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
+      "id": "https://www.aljazeera.com/?t=1797980685",
+      "title": "Lebanon\u2019s ex-PM among more than 50 accused of murder over Beirut blast",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
-      "published": "2026-12-22T20:57:23+00:00",
+      "source_url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
+      "published": "2026-12-23T01:08:42+00:00",
+      "type": "explosion",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Lebanon",
+        "city": null,
+        "lat": 33.8938,
+        "lng": 35.5018
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+      "title": "Trump says \u2018no immediate plan\u2019 for Iran action after first meeting with Eisenkot",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+      "published": "2026-12-23T00:57:38+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
@@ -91,12 +135,12 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1797972051",
-      "title": "Trump picks energy official Jarrod Agen as new White House comms director",
+      "id": "https://www.aljazeera.com/?t=1797986516",
+      "title": "SpaceX completes historic double-catch of orbital rocket",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director?traffic_source=rss",
-      "published": "2026-12-22T20:57:10+00:00",
-      "type": "incident",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
+      "published": "2026-12-23T00:47:26+00:00",
+      "type": "missile",
       "status": "unconfirmed",
       "location": {
         "country": null,
@@ -105,6 +149,72 @@
         "lng": 48.0
       },
       "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797975763",
+      "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+      "published": "2026-12-23T00:00:00+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797955768",
+      "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
+      "published": "2026-12-22T22:36:31+00:00",
+      "type": "missile",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Saudi Arabia",
+        "city": null,
+        "lat": 23.8859,
+        "lng": 45.0792
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmn003y2p407o#0",
+      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+      "source": "BBC Middle East",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T22:17:03+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 95,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -135,28 +245,6 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1797964152",
-      "title": "Live: Israel\u2019s Eisenkot to meet Trump, marking first foreign trip as PM",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
-      "published": "2026-12-22T20:01:27+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://breakingdefense.com/?p=103121",
       "title": "AI is everywhere, from Iran airstrikes to muddy fields: 2026 in review",
       "source": "Breaking Defense",
@@ -176,28 +264,6 @@
         "total": 0,
         "military": 0,
         "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1797962933",
-      "title": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss",
-      "published": "2026-12-22T19:57:51+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 23,
-        "military": 0,
-        "civilian": 23
       }
     },
     {
@@ -421,28 +487,6 @@
       }
     },
     {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/22/five-killed-in-gaza-as-israel-warns-it-will-not-let-hamas-buy-time/",
-      "title": "Five killed in Gaza as Israel warns it will not let Hamas 'buy time'",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/22/five-killed-in-gaza-as-israel-warns-it-will-not-let-hamas-buy-time/",
-      "published": "2026-12-22T16:49:00+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Palestine",
-        "city": null,
-        "lat": 31.5017,
-        "lng": 34.4668
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "a0258bc8a52e7a1bd72de55adff8407b",
       "title": "The United Arab Emirates condemns in the strongest terms the hostile attack by Iran targeting the State of #Kuwait, using missiles & drones.  #KUNA",
       "source": "KUNA Kuwait (RSS.app)",
@@ -480,28 +524,6 @@
       },
       "credibility": 95,
       "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/uae/2026/12/22/eleven-indian-nationals-killed-in-sharjah-bus-and-lorry-accident/",
-      "title": "Eleven Indians killed in Sharjah bus and lorry crash, Indian government says",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/uae/2026/12/22/eleven-indian-nationals-killed-in-sharjah-bus-and-lorry-accident/",
-      "published": "2026-12-22T15:49:09+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 25.3463,
-        "lng": 55.4209
-      },
-      "credibility": 85,
-      "is_government": false,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -634,28 +656,6 @@
       },
       "credibility": 95,
       "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmn003y2p407o#0",
-      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-      "source": "BBC Middle East",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T14:07:48+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 95,
-      "is_government": false,
       "casualties": {
         "total": 0,
         "military": 0,
