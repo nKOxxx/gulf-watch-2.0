@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-24T18:56:59.203868+00:00",
-  "total_incidents": 69,
+  "generated_at": "2026-12-24T23:35:52.758644+00:00",
+  "total_incidents": 70,
   "incidents": [
     {
-      "id": "https://www.aljazeera.com/?t=1798132772",
-      "title": "Hezbollah pauses protests for Christmas as Lebanon\u2019s PM condemns rioters",
+      "id": "https://www.aljazeera.com/?t=1798154801",
+      "title": "Libya\u2019s eastern commander hands military command to son in succession move",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
-      "published": "2026-12-24T18:38:02+00:00",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
+      "published": "2026-12-24T23:28:18+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
-        "country": "Lebanon",
+        "country": null,
         "city": null,
-        "lat": 33.8547,
-        "lng": 35.8623
+        "lat": 29.0,
+        "lng": 48.0
       },
       "credibility": 90,
       "is_government": false,
@@ -25,12 +25,210 @@
       }
     },
     {
+      "id": "e121d2e9e0c771ba6484dc158c6ac135",
+      "title": "Israeli occupation forces strike 3 sites in #Gaza_Strip  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2136224772937671141",
+      "published": "2026-12-24T22:17:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Palestine",
+        "city": null,
+        "lat": 31.5017,
+        "lng": 34.4668
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "56e1b5b74939a6288a341d28269edcc0",
+      "title": "#Iraq reports USD 700+ million in daily losses from attacks on oil tankers  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2136224636941517087",
+      "published": "2026-12-24T22:16:00+00:00",
+      "type": "ground",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 33.2232,
+        "lng": 43.6793
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "2bbb2f7d9399098c9e428cd682497b39",
+      "title": "Death toll tops 27 from funeral suicide bombing in #Pakistan  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2136224351062003967",
+      "published": "2026-12-24T22:15:00+00:00",
+      "type": "airstrike",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798141549",
+      "title": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
+      "published": "2026-12-24T19:52:23+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798139106",
+      "title": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
+      "published": "2026-12-24T19:36:19+00:00",
+      "type": "explosion",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iraq",
+        "city": null,
+        "lat": 33.2232,
+        "lng": 43.6793
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "778d9fe2c0bc8c3ba0d7f7b0be64c03b",
+      "title": ". The United Arab Emirates has condemned in the strongest terms the bombing in the Mazzeh district of Damascus, in the S...",
+      "source": "WAM News (RSS.app)",
+      "source_url": "https://www.instagram.com/p/DhV9l6KNG35",
+      "published": "2026-12-24T19:33:01+00:00",
+      "type": "airstrike",
+      "status": "confirmed",
+      "location": {
+        "country": "Syria",
+        "city": null,
+        "lat": 33.5138,
+        "lng": 36.2765
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798140381",
+      "title": "Three killed, several injured in Damascus taxi explosion",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
+      "published": "2026-12-24T19:28:18+00:00",
+      "type": "explosion",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Syria",
+        "city": null,
+        "lat": 33.5138,
+        "lng": 36.2765
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797364456",
+      "title": "UFO transparency or political distraction? Critics doubt Trump\u2019s disclosure",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure?traffic_source=rss",
+      "published": "2026-12-24T19:17:56+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "a177c48d80606a272729183a6b99adc1",
+      "title": "#UK bans drone flights over military sites  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2136176157854703753",
+      "published": "2026-12-24T19:04:00+00:00",
+      "type": "drone",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
       "id": "https://www.thenationalnews.com/news/2026/12/24/three-killed-and-seven-injured-in-damascus-car-bombing/",
-      "title": "Three killed and seven injured in Damascus car bombing",
+      "title": "Car bomb kills three and wounds seven in Damascus",
       "source": "The National UAE",
       "source_url": "https://www.thenationalnews.com/news/2026/12/24/three-killed-and-seven-injured-in-damascus-car-bombing/",
       "published": "2026-12-24T18:28:28+00:00",
-      "type": "airstrike",
+      "type": "explosion",
       "status": "unconfirmed",
       "location": {
         "country": "Syria",
@@ -52,28 +250,6 @@
       "source": "Defense News",
       "source_url": "https://www.defensenews.com/pentagon/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/",
       "published": "2026-12-24T18:20:26+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798128994",
-      "title": "Ethiopia\u2019s Abiy warns Sudan\u2019s paramilitary RSF to stay away from border",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
-      "published": "2026-12-24T18:01:52+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
@@ -179,28 +355,6 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1798121482",
-      "title": "Yemen\u2019s children take on the burden of feeding families as war rages",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
-      "published": "2026-12-24T17:38:04+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 15.5527,
-        "lng": 48.5164
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://www.thenationalnews.com/news/mena/2026/12/24/live-iran-war-oman-tanker/",
       "title": "Middle East latest: Kuwait's air defences responding to drone attacks, army says",
       "source": "The National UAE",
@@ -237,28 +391,6 @@
         "lng": 48.0
       },
       "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798128307",
-      "title": "26 miners rescued from flooded gold mine in northern Bolivia",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
-      "published": "2026-12-24T16:36:17+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -311,28 +443,6 @@
       }
     },
     {
-      "id": "f456dba650aae57b9544bbc818b08cc7",
-      "title": "The Arab Interior Ministers Council condemns the continued Iranian attacks on civilian sites & economic facilities in Saudi Arabia, Qatar & Bahrain  #KUNA #Kuwait",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2136117528711622736",
-      "published": "2026-12-24T15:11:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Saudi Arabia",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "aa02e381adadc1bb2b01052b983d346d",
       "title": "Dubai Humanitarian holds its final Board of Directors meeting of 2026, chaired by Eng. Marwan Ahmed bin Ghalita, Chairman of the Board. The Board reviews the organisation\u2019s annual performance and progress against its strategic objectives, discusses initiatives and support for members and partners, and identifies strategic priorities for 2027\u20132030. In 2026, the international humanitarian community dispatched more than 11,600 tonnes of aid through Dubai Humanitarian to 98 countries worldwide, benefiting more than 11.3 million people.",
       "source": "Dubai Media Office (RSS.app)",
@@ -367,28 +477,6 @@
         "city": null,
         "lat": 25.2048,
         "lng": 55.2708
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "a42c51252c3ad29f4b5720c619f19b2c",
-      "title": "#Kuwait Paralympic Committee's Head: Ahmadi Sports Day, co-organized by Kuwait Oil Company & Kuwait Disabled Sport Club, empowers disabled persons  #KUNA",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2136103252726886618",
-      "published": "2026-12-24T14:14:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
       },
       "credibility": 95,
       "is_government": true,
@@ -457,28 +545,6 @@
         "lng": 53.8478
       },
       "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "04d855e377ca8dd1b364baf6150462b4",
-      "title": "#Kuwait strongly condemns the bombing that hit Khyber Pakhtunkhwa province in northwestern #Pakistan, which claimed multiple casualties  #KUNA",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2136090895359381787",
-      "published": "2026-12-24T13:25:00+00:00",
-      "type": "airstrike",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
-      },
-      "credibility": 95,
       "is_government": true,
       "casualties": {
         "total": 0,
@@ -678,28 +744,6 @@
       },
       "credibility": 90,
       "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "4a70326817c79fec6b791f6b5444aeda",
-      "title": ". The United Arab Emirates has condemned in the strongest terms the hostile Iranian attack that targeted the Al Shamal l...",
-      "source": "WAM News (RSS.app)",
-      "source_url": "https://www.instagram.com/p/DhU7rRBITNg",
-      "published": "2026-12-24T09:57:10+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 95,
-      "is_government": true,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -1492,28 +1536,6 @@
       },
       "credibility": 95,
       "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo#1",
-      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-      "source": "BBC Middle East",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T22:44:35+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Palestine",
-        "city": null,
-        "lat": 31.5017,
-        "lng": 34.4668
-      },
-      "credibility": 95,
-      "is_government": false,
       "casualties": {
         "total": 0,
         "military": 0,
