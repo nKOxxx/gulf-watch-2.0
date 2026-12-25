@@ -1,13 +1,101 @@
 {
-  "generated_at": "2026-12-24T23:35:52.758644+00:00",
-  "total_incidents": 70,
+  "generated_at": "2026-12-25T06:28:09.505515+00:00",
+  "total_incidents": 62,
   "incidents": [
     {
-      "id": "https://www.aljazeera.com/?t=1798154801",
-      "title": "Libya\u2019s eastern commander hands military command to son in succession move",
+      "id": "https://www.thenationalnews.com/news/uae/2026/12/25/why-undertaking-and-hogging-the-fast-lane-are-putting-uae-motorists-in-danger/",
+      "title": "Why undertaking and hogging the fast lane are putting UAE motorists in danger",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/uae/2026/12/25/why-undertaking-and-hogging-the-fast-lane-are-putting-uae-motorists-in-danger/",
+      "published": "2026-12-25T06:23:36+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 23.4241,
+        "lng": 53.8478
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
+      "title": "Alarm at US building new Jerusalem embassy on Palestinian land",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
+      "published": "2026-12-25T06:00:44+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.7683,
+        "lng": 35.2137
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/mena/2026/12/25/former-commander-criticises-us-hubris-over-iran-war/",
+      "title": "Former commander criticises US 'hubris' over Iran war",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/25/former-commander-criticises-us-hubris-over-iran-war/",
+      "published": "2026-12-25T06:00:01+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/25/oman-tanker-attack-kills-sailors-hezbollah-pauses-protests-and-uae-sets-rules-for-event-coverage/",
+      "title": "Oman tanker attack kills sailors, Hezbollah pauses protests and UAE sets rules for event coverage",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/25/oman-tanker-attack-kills-sailors-hezbollah-pauses-protests-and-uae-sets-rules-for-event-coverage/",
+      "published": "2026-12-25T05:52:42+00:00",
+      "type": "ground",
+      "status": "unconfirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 23.4241,
+        "lng": 53.8478
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798177417",
+      "title": "A Ukrainian soldier prays for peace on Christmas",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
-      "published": "2026-12-24T23:28:18+00:00",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
+      "published": "2026-12-25T05:47:58+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
@@ -17,6 +105,72 @@
         "lng": 48.0
       },
       "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/mena/2026/12/25/explosion-involving-kataib-hezbollah-vehicles-kills-five-in-iraq/",
+      "title": "Explosion involving Kataib Hezbollah vehicles kills five in Iraq",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/25/explosion-involving-kataib-hezbollah-vehicles-kills-five-in-iraq/",
+      "published": "2026-12-25T04:54:49+00:00",
+      "type": "explosion",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iraq",
+        "city": null,
+        "lat": 33.2232,
+        "lng": 43.6793
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798169276",
+      "title": "China accuses US of \u2018weaponising\u2019 trade as Trump to sign chip export bill",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+      "published": "2026-12-25T04:52:42+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/mena/2026/12/25/live-iran-war-tanker-strikes-iraq-damage-shipping/",
+      "title": "Middle East latest: Iraq suffers more than $700 million in damage from tanker attacks",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/25/live-iran-war-tanker-strikes-iraq-damage-shipping/",
+      "published": "2026-12-25T04:27:51+00:00",
+      "type": "ground",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 35.6892,
+        "lng": 51.389
+      },
+      "credibility": 85,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -91,50 +245,6 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1798141549",
-      "title": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
-      "published": "2026-12-24T19:52:23+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798139106",
-      "title": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
-      "published": "2026-12-24T19:36:19+00:00",
-      "type": "explosion",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iraq",
-        "city": null,
-        "lat": 33.2232,
-        "lng": 43.6793
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "778d9fe2c0bc8c3ba0d7f7b0be64c03b",
       "title": ". The United Arab Emirates has condemned in the strongest terms the bombing in the Mazzeh district of Damascus, in the S...",
       "source": "WAM News (RSS.app)",
@@ -157,50 +267,6 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1798140381",
-      "title": "Three killed, several injured in Damascus taxi explosion",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
-      "published": "2026-12-24T19:28:18+00:00",
-      "type": "explosion",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Syria",
-        "city": null,
-        "lat": 33.5138,
-        "lng": 36.2765
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1797364456",
-      "title": "UFO transparency or political distraction? Critics doubt Trump\u2019s disclosure",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure?traffic_source=rss",
-      "published": "2026-12-24T19:17:56+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "a177c48d80606a272729183a6b99adc1",
       "title": "#UK bans drone flights over military sites  #KUNA #KUWAIT",
       "source": "KUNA Kuwait (RSS.app)",
@@ -216,28 +282,6 @@
       },
       "credibility": 95,
       "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/2026/12/24/three-killed-and-seven-injured-in-damascus-car-bombing/",
-      "title": "Car bomb kills three and wounds seven in Damascus",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/2026/12/24/three-killed-and-seven-injured-in-damascus-car-bombing/",
-      "published": "2026-12-24T18:28:28+00:00",
-      "type": "explosion",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Syria",
-        "city": null,
-        "lat": 33.5138,
-        "lng": 36.2765
-      },
-      "credibility": 85,
-      "is_government": false,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -355,28 +399,6 @@
       }
     },
     {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/24/live-iran-war-oman-tanker/",
-      "title": "Middle East latest: Kuwait's air defences responding to drone attacks, army says",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/24/live-iran-war-oman-tanker/",
-      "published": "2026-12-24T17:19:19+00:00",
-      "type": "drone",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://breakingdefense.com/?p=104059",
       "title": "Breaking Defense Europe\u2019s 5 most-clicked stories: 2026 in review",
       "source": "Breaking Defense",
@@ -389,28 +411,6 @@
         "city": null,
         "lat": 29.0,
         "lng": 48.0
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/24/three-indian-sailors-injured-in-attack-on-tanker-off-oman/",
-      "title": "Three Indian sailors injured and two missing after attack on tanker off Oman",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/24/three-indian-sailors-injured-in-attack-on-tanker-off-oman/",
-      "published": "2026-12-24T15:48:10+00:00",
-      "type": "ground",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Oman",
-        "city": null,
-        "lat": 21.4735,
-        "lng": 55.9754
       },
       "credibility": 85,
       "is_government": false,
@@ -487,28 +487,6 @@
       }
     },
     {
-      "id": "https://www.thenationalnews.com/opinion/comment/2026/12/24/cyber-security-technology-ai-2027/",
-      "title": "Cyber security will dominate the global agenda in 2027",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/opinion/comment/2026/12/24/cyber-security-technology-ai-2027/",
-      "published": "2026-12-24T14:00:00+00:00",
-      "type": "cyber",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://breakingdefense.com/?p=102656",
       "title": "Breaking Defense\u2019s 5 most-clicked stories: 2026 in review",
       "source": "Breaking Defense",
@@ -568,28 +546,6 @@
       },
       "credibility": 95,
       "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/travel/2026/12/24/saudi-arabia-flight-cancellations-riyadh-dammam/",
-      "title": "Saudi Arabia flight cancellations: Indigo, Cathay Pacific and KLM extend suspensions",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/travel/2026/12/24/saudi-arabia-flight-cancellations-riyadh-dammam/",
-      "published": "2026-12-24T12:52:13+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Saudi Arabia",
-        "city": null,
-        "lat": 23.8859,
-        "lng": 45.0792
-      },
-      "credibility": 85,
-      "is_government": false,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -678,28 +634,6 @@
       },
       "credibility": 100,
       "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/24/one-million-trapped-by-fighting-in-yemens-taiz-says-un-chief/",
-      "title": "One million trapped by fighting in Yemen\u2019s Taiz, says UN chief",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/24/one-million-trapped-by-fighting-in-yemens-taiz-says-un-chief/",
-      "published": "2026-12-24T11:22:47+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 15.5527,
-        "lng": 48.5164
-      },
-      "credibility": 85,
-      "is_government": false,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -1279,28 +1213,6 @@
       }
     },
     {
-      "id": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
-      "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
-      "published": "2026-12-22T18:01:51+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Palestine",
-        "city": null,
-        "lat": 31.5017,
-        "lng": 34.4668
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://one.sightlinemg.com/defensenews/?p=89209",
       "title": "Greenland wants prosperity payoff from US and Danish military buildup",
       "source": "Defense News",
@@ -1433,28 +1345,6 @@
       }
     },
     {
-      "id": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
-      "title": "Tehran vows \u2018painful revenge\u2019 after US strike kills three Iranians inside Iraq",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
-      "published": "2026-12-22T13:27:25+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 35.6892,
-        "lng": 51.389
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o#1",
       "title": "Iran blames US for deadly drone strike in Iraq",
       "source": "BBC Middle East",
@@ -1470,72 +1360,6 @@
       },
       "credibility": 95,
       "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo#0",
-      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-      "source": "BBC Middle East",
-      "source_url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T06:00:17+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 95,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "67ead62adbf7f3f450d6cf2ac8beea90",
-      "title": "\u0625\u0631\u0634\u0627\u062f\u0627\u062a \u0644\u0633\u0627\u0626\u0642\u064a \u0627\u0644\u0634\u0627\u062d\u0646\u0627\u062a.. \u0644\u0642\u064a\u0627\u062f\u0629 \u0622\u0645\u0646\u0629 \u0648\u0637\u0631\u0642 \u0623\u0643\u062b\u0631 \u0623\u0645\u0627\u0646\u0627\u064b \u0644\u0644\u062c\u0645\u064a\u0639. \u0679\u0631\u06a9 \u0688\u0631\u0627\u0626\u06cc\u0648\u0631\u0648\u06ba \u06a9\u06d2 \u0644\u06cc\u06d2 \u0631\u06c1\u0646\u0645\u0627 \u0627\u0635\u0648\u0644 Safety Requirements for Heavy Vehicle Drivers #\u0642\u064a\u0627\u062f\u0629_\u0622\u0645\u0646\u0629_\u0648\u0646\u0642\u0644_\u0645\u0633\u062a\u062f\u0627\u0645 #SafeDrivingAndSustainableTransport",
-      "source": "UAE MOI (RSS.app)",
-      "source_url": "https://x.com/moiuae/status/2135248664201441484",
-      "published": "2026-12-22T05:38:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "67ead62adbf7f3f450d6cf2ac8beea90",
-      "title": "\u0625\u0631\u0634\u0627\u062f\u0627\u062a \u0644\u0633\u0627\u0626\u0642\u064a \u0627\u0644\u0634\u0627\u062d\u0646\u0627\u062a.. \u0644\u0642\u064a\u0627\u062f\u0629 \u0622\u0645\u0646\u0629 \u0648\u0637\u0631\u0642 \u0623\u0643\u062b\u0631 \u0623\u0645\u0627\u0646\u0627\u064b \u0644\u0644\u062c\u0645\u064a\u0639. \u0679\u0631\u06a9 \u0688\u0631\u0627\u0626\u06cc\u0648\u0631\u0648\u06ba \u06a9\u06d2 \u0644\u06cc\u06d2 \u0631\u06c1\u0646\u0645\u0627 \u0627\u0635\u0648\u0644 Safety Requirements for Heavy Vehicle Drivers #\u0642\u064a\u0627\u062f\u0629_\u0622\u0645\u0646\u0629_\u0648\u0646\u0642\u0644_\u0645\u0633\u062a\u062f\u0627\u0645 #SafeDrivingAndSustainableTransport",
-      "source": "IDF (RSS.app)",
-      "source_url": "https://x.com/moiuae/status/2135248664201441484",
-      "published": "2026-12-22T05:38:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 95,
-      "is_government": true,
       "casualties": {
         "total": 0,
         "military": 0,
