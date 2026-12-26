@@ -1,13 +1,35 @@
 {
-  "generated_at": "2026-12-26T07:26:09.296995+00:00",
-  "total_incidents": 48,
+  "generated_at": "2026-12-26T14:58:57.633683+00:00",
+  "total_incidents": 42,
   "incidents": [
     {
-      "id": "https://www.theguardian.com/commentisfree/2026/dec/26/dreamed-escaping-gaza-study-uk-potential-young-palestinians",
-      "title": "I dreamed of escaping Gaza to study in the UK. Now my success will show the potential of young Palestinians | Hassan Abo Qamar",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/commentisfree/2026/dec/26/dreamed-escaping-gaza-study-uk-potential-young-palestinians",
-      "published": "2026-12-26T07:00:16+00:00",
+      "id": "066c31432c76cd621cc3e3fe788f8a5e",
+      "title": "#Kuwait charitable societies are seeking to palliate the burdens and hardships of Palestinians in the Gaza Strip amid a mounting wave of displacement compounded by biting cold, severe shortages of food and basic necessities (News report)",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2136825921717907528",
+      "published": "2026-12-26T14:06:00+00:00",
+      "type": "naval",
+      "status": "confirmed",
+      "location": {
+        "country": "Palestine",
+        "city": null,
+        "lat": 31.5017,
+        "lng": 34.4668
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798286763",
+      "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+      "published": "2026-12-26T13:13:59+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
@@ -25,20 +47,240 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1798223881",
-      "title": "War and inflation define uncertain future prospects for Iranians",
+      "id": "https://www.thenationalnews.com/news/mena/2026/12/26/iran-backed-kataib-hezbollah-threatens-to-attack-us-embassy-in-baghdad-as-commanders-arrested/",
+      "title": "Kataib Hezbollah threatens to attack US embassy in Baghdad as commanders arrested",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/26/iran-backed-kataib-hezbollah-threatens-to-attack-us-embassy-in-baghdad-as-commanders-arrested/",
+      "published": "2026-12-26T12:57:39+00:00",
+      "type": "raid",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iraq",
+        "city": null,
+        "lat": 33.3152,
+        "lng": 44.3661
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "b198b06e877ddcbd2535a83e1799d747",
+      "title": "A group of Kuwaiti schoolchildren is embarking on a new mission beyond the classroom as cybersecurity ambassadors, promoting a culture of safe technology use and raising awareness of digital risks across their schools and wider communities (Photo feature)  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2136806146937659649",
+      "published": "2026-12-26T12:47:00+00:00",
+      "type": "cyber",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798287094",
+      "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
-      "published": "2026-12-26T06:26:45+00:00",
+      "source_url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
+      "published": "2026-12-26T12:38:46+00:00",
       "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iraq",
+        "city": null,
+        "lat": 33.3152,
+        "lng": 44.3661
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "2e9c68058dfa27bfa0c81311668e2dd7",
+      "title": "The Saudi-led Coalition to Restore Legitimacy in #Yemen announces that its air defenses intercepted and destroyed a cruise missile launched by the terrorist Houthi militia toward Riyadh  #KUNA",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2136802479354315092",
+      "published": "2026-12-26T12:33:00+00:00",
+      "type": "missile",
+      "status": "confirmed",
+      "location": {
+        "country": "Saudi Arabia",
+        "city": null,
+        "lat": 24.7136,
+        "lng": 46.6753
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "70baeccf27f9dbd2ba9cd3dae2a859dd",
+      "title": "#Kuwait's First Deputy Prime Minister and Minister of Interior Sheikh Fahad Yusuf Saud Al-Sabah commends the results of the 2026 National Cybersecurity Awareness Campaign (Soor), organized by the National Cyber Security Center (NCSC), which graduated 32 school student cybersecurity ambassadors  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2136802194561081663",
+      "published": "2026-12-26T12:31:00+00:00",
+      "type": "cyber",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798284013",
+      "title": "As the US threatens Cuba, what are the possible scenarios?",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
+      "published": "2026-12-26T12:17:42+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798281351",
+      "title": "Ebola death toll surpasses 7,000 in DR Congo",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
+      "published": "2026-12-26T11:35:49+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "3fd9b570d88e8e0a34e8700fa6676cc3",
+      "title": "Gulf Cooperation Council strongly condemns attacks targeting #Kuwait  #KUNA",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2136767034738303455",
+      "published": "2026-12-26T10:12:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "87242750727cb667b4805c91de03a0fd",
+      "title": "The Arab League condemns attacks targeting #Kuwait  #KUNA",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2136766422093029510",
+      "published": "2026-12-26T10:09:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/mena/2026/12/26/tensions-between-ethiopia-and-sudans-military-backed-government-spike/",
+      "title": "Tension surges between Ethiopia and Sudan's army-backed government over 'act of war'",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/26/tensions-between-ethiopia-and-sudans-military-backed-government-spike/",
+      "published": "2026-12-26T08:43:00+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/mena/2026/12/26/iraq-sends-pro-iran-politician-to-tehran-over-oil-tanker-drone-attacks-that-caused-700-million-in-damage/",
+      "title": "Iraq sends pro-Iran politician to Tehran talks after ship attacks cause $700m in damage",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/26/iraq-sends-pro-iran-politician-to-tehran-over-oil-tanker-drone-attacks-that-caused-700-million-in-damage/",
+      "published": "2026-12-26T08:31:41+00:00",
+      "type": "naval",
       "status": "unconfirmed",
       "location": {
         "country": "Iran",
         "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
+        "lat": 35.6892,
+        "lng": 51.389
       },
-      "credibility": 90,
+      "credibility": 85,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -47,40 +289,18 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1798265565",
-      "title": "17 people killed in landslides and floods in Ecuador",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
-      "published": "2026-12-26T06:13:54+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/uae/2026/12/26/uae-calls-on-government-and-private-sectors-to-immediately-report-cyber-attacks/",
-      "title": "UAE calls on government and private sectors to immediately report cyber attacks",
+      "id": "https://www.thenationalnews.com/news/uae/2026/12/26/dubai-new-years-eve-2027-guide-to-road-closures-metro-times-and-free-buses/",
+      "title": "Dubai New Year's Eve 2027: Guide to road closures, Metro times and free buses",
       "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/uae/2026/12/26/uae-calls-on-government-and-private-sectors-to-immediately-report-cyber-attacks/",
-      "published": "2026-12-26T06:13:39+00:00",
-      "type": "cyber",
+      "source_url": "https://www.thenationalnews.com/news/uae/2026/12/26/dubai-new-years-eve-2027-guide-to-road-closures-metro-times-and-free-buses/",
+      "published": "2026-12-26T07:42:57+00:00",
+      "type": "incident",
       "status": "unconfirmed",
       "location": {
         "country": "UAE",
         "city": null,
-        "lat": 23.4241,
-        "lng": 53.8478
+        "lat": 25.2048,
+        "lng": 55.2708
       },
       "credibility": 85,
       "is_government": false,
@@ -91,64 +311,20 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1798115792",
-      "title": "Government versus Hezbollah: Can Lebanon\u2019s political system change?",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
-      "published": "2026-12-26T06:09:11+00:00",
+      "id": "https://www.theguardian.com/commentisfree/2026/dec/26/dreamed-escaping-gaza-study-uk-potential-young-palestinians",
+      "title": "I dreamed of escaping Gaza to study in the UK. Now my success will show the potential of young Palestinians | Hassan Abo Qamar",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/commentisfree/2026/dec/26/dreamed-escaping-gaza-study-uk-potential-young-palestinians",
+      "published": "2026-12-26T07:00:16+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
-        "country": "Lebanon",
+        "country": "Palestine",
         "city": null,
-        "lat": 33.8547,
-        "lng": 35.8623
+        "lat": 31.5017,
+        "lng": 34.4668
       },
       "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798262130",
-      "title": "US warship spotted near Cuba as military tensions escalate",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
-      "published": "2026-12-26T05:16:38+00:00",
-      "type": "naval",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/uae/2026/12/26/from-nuclear-power-to-drones-and-space-emiratis-test-limits-of-ai-in-governance/",
-      "title": "From nuclear power to drones and space: Emiratis test limits of AI in governance",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/uae/2026/12/26/from-nuclear-power-to-drones-and-space-emiratis-test-limits-of-ai-in-governance/",
-      "published": "2026-12-26T04:22:37+00:00",
-      "type": "drone",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 85,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -201,160 +377,6 @@
       }
     },
     {
-      "id": "https://www.thenationalnews.com/business/economy/2026/12/26/how-an-abu-dhabi-backed-energy-project-is-set-to-transform-life-in-a-corner-of-argentina/",
-      "title": "How an Abu Dhabi-backed energy project is set to transform life in a corner of Argentina",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/business/economy/2026/12/26/how-an-abu-dhabi-backed-energy-project-is-set-to-transform-life-in-a-corner-of-argentina/",
-      "published": "2026-12-26T04:00:00+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 24.4539,
-        "lng": 54.3773
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "9d5499cd7827a07a724db39e1b73cbb0",
-      "title": "Jordan condemns Iraqi militia's drone attacks on Kuwait  #KUNA #KUWAIT #JORDAN",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2136666699885662592",
-      "published": "2026-12-26T03:33:00+00:00",
-      "type": "drone",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 33.2232,
-        "lng": 43.6793
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "770b36aaaba5f4838c8afe823273ce2b",
-      "title": "The United Arab Emirates condemns Iraqi militia's drone attacks against Kuwait  #KUNA #KUWAIT #UAE",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2136666275954802730",
-      "published": "2026-12-26T03:31:00+00:00",
-      "type": "drone",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 33.2232,
-        "lng": 43.6793
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "42c10f63547b67f719f10aae97f49512",
-      "title": "Muslim World League decries Iraqi militia attacks on Kuwait.  #KUNA #KUWAIT",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2136592387069579651",
-      "published": "2026-12-25T22:38:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 33.2232,
-        "lng": 43.6793
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "ec870cb16eb96a6c4c503fbadfedf142",
-      "title": "Saudi Arabia denounces Iraqi militia attacks on Kuwait.  #KUNA #KUWAIT",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2136591530873717223",
-      "published": "2026-12-25T22:34:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Saudi Arabia",
-        "city": null,
-        "lat": 33.2232,
-        "lng": 43.6793
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "cafae92be36717aca5ff0bf26396e6d8",
-      "title": "Minister of Youth: Registration open for Kuwait Sports Day.  #KUNA #KUWAIT",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2136562969798431229",
-      "published": "2026-12-25T20:41:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "1bab5260319a1201c5b26e75d601d0c2",
-      "title": "#Kuwait condemns bomb attack on security checkpoint in #Syria.  #KUNA #KUWAIT",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2136558447936118888",
-      "published": "2026-12-25T20:23:00+00:00",
-      "type": "explosion",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 34.8021,
-        "lng": 38.9968
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "7ec5ca03c91e55747efe3a037aa2acd6",
       "title": ". The United Arab Emirates has condemned in the strongest terms the attacks targeting the State of Kuwait, using several...",
       "source": "WAM News (RSS.app)",
@@ -370,50 +392,6 @@
       },
       "credibility": 95,
       "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/gulf/2026/12/26/iraqs-kataib-hezbollah-claims-responsibility-for-drone-attack-on-kuwait/",
-      "title": "Iraq's Kataib Hezbollah claims responsibility for drone attack on Kuwait",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/gulf/2026/12/26/iraqs-kataib-hezbollah-claims-responsibility-for-drone-attack-on-kuwait/",
-      "published": "2026-12-25T18:00:15+00:00",
-      "type": "drone",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 33.2232,
-        "lng": 43.6793
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/2026/12/25/pictures-of-the-week-from-hezbollah-supporters-protesting-in-beirut-to-a-spacex-launch-in-texas/",
-      "title": "Pictures of the week: From Hezbollah supporters protesting in Beirut to a SpaceX launch in Texas",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/2026/12/25/pictures-of-the-week-from-hezbollah-supporters-protesting-in-beirut-to-a-spacex-launch-in-texas/",
-      "published": "2026-12-25T16:47:00+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Lebanon",
-        "city": null,
-        "lat": 33.8938,
-        "lng": 35.5018
-      },
-      "credibility": 85,
-      "is_government": false,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -685,28 +663,6 @@
       }
     },
     {
-      "id": "5fac900b452d45c066e0ff5b81b79ec9",
-      "title": "Weekly security report #\u0645\u0645\u0644\u0643\u0629_\u0627\u0644\u0628\u062d\u0631\u064a\u0646 #\u0648\u0632\u0627\u0631\u0629_\u0627\u0644\u062f\u0627\u062e\u0644\u064a\u0629 #\u0627\u0644\u0623\u0645\u0646_\u0641\u064a_\u0623\u0633\u0628\u0648\u0639 #Bahrain #Moi\u2069",
-      "source": "Bahrain MOI (RSS.app)",
-      "source_url": "https://www.instagram.com/p/DhVDfH2zYsk",
-      "published": "2026-12-24T10:30:40+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Bahrain",
-        "city": null,
-        "lat": 26.0667,
-        "lng": 50.5577
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza",
       "title": "Israeli military data shows it has held back vital aid to Gaza in breach of Trump plan",
       "source": "The Guardian",
@@ -778,28 +734,6 @@
       "source": "UAE NCEMA (RSS.app)",
       "source_url": "https://x.com/NCEMAUAE/status/2135965421157466232",
       "published": "2026-12-24T05:06:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "2a3491cb6d2ca1041d4af7812979e4f5",
-      "title": "\u062a\u0646\u0628\u064a\u0647 \u0632\u0627\u0644 \u0627\u0644\u062e\u0637\u0631 \u0639\u0646 \u0627\u0644\u0645\u0646\u0637\u0642\u0629 \u0627\u0644\u0634\u0631\u0642\u064a\u0629\u060c \u0644\u0633\u0644\u0627\u0645\u062a\u0643 \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u0641\u064a \u0627\u062a\u0628\u0627\u0639 \u062a\u0639\u0644\u064a\u0645\u0627\u062a #\u0627\u0644\u062f\u0641\u0627\u0639_\u0627\u0644\u0645\u062f\u0646\u064a \u0648\u062a\u062c\u0646\u0628 \u0627\u0644\u062a\u062c\u0645\u0647\u0631 \u0648\u0627\u0644\u062a\u0635\u0648\u064a\u0631 \u0646\u0647\u0627\u0626\u064a\u064b\u0627. \u0641\u064a \u062d\u0627\u0644\u0629 \u0627\u0644\u0637\u0648\u0627\u0631\u0626 \u0627\u062a\u0635\u0644 \u0628\u0627\u0644\u0631\u0642\u0645 (911). Alert: The danger has passed in Eastern Province. For your safety, continue following #CivilDefense instructions and avoid gathering and filming. In case of emergency, call (911).",
-      "source": "Saudi Civil Defense (RSS.app)",
-      "source_url": "https://x.com/SaudiDCD/status/2135898628778516602",
-      "published": "2026-12-24T00:41:00+00:00",
       "type": "incident",
       "status": "confirmed",
       "location": {
@@ -986,72 +920,6 @@
       },
       "credibility": 95,
       "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
-      "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
-      "published": "2026-12-23T14:22:17+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm2kkdl04202o#0",
-      "title": "Iran's detention of British couple arbitrary, UK Foreign Office says",
-      "source": "BBC Middle East",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm2kkdl04202o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T13:54:28+00:00",
-      "type": "raid",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 95,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "b230468d56c5579f8474853ed37c88a3",
-      "title": "\u0627\u0633\u062a\u0642\u0628\u0644 \u0627\u0644\u0644\u0648\u0627\u0621 \u064a\u0648\u0633\u0641 \u0639\u0628\u062f\u0627\u0644\u0644\u0647 \u0627\u0644\u0643\u0639\u0628\u064a\u060c \u0642\u0627\u0626\u062f \u0627\u0644\u0637\u064a\u0631\u0627\u0646 \u0627\u0644\u0645\u0634\u062a\u0631\u0643\u060c \u0627\u0644\u0641\u0631\u064a\u0642 \u0623\u0648\u0644 \u0631\u0643\u0646 \u062c\u0627\u0643 \u0644\u0627\u0646\u063a\u0644\u0627\u062f \u062f\u064a \u0645\u0648\u0646\u063a\u0631\u0648\u060c \u0642\u0627\u0626\u062f \u0627\u0644\u0642\u0648\u0627\u062a \u0627\u0644\u0628\u0631\u064a\u0629 \u0627\u0644\u0641\u0631\u0646\u0633\u064a\u0629\u060c \u0648\u0627\u0644\u0648\u0641\u062f \u0627\u0644\u0645\u0631\u0627\u0641\u0642 \u0644\u0647. \u062c\u0631\u0649 \u062e\u0644\u0627\u0644 \u0627\u0644\u0644\u0642\u0627\u0621 \u0627\u0644\u0630\u064a \u062d\u0636\u0631\u0647 \u0639\u062f\u062f \u0645\u0646 \u0643\u0628\u0627\u0631 \u0636\u0628\u0627\u0637 \u0648\u0645\u0633\u0624\u0648\u0644\u064a \u0627\u0644\u062c\u0627\u0646\u0628\u064a\u0646\u060c \u0627\u0633\u062a\u0639\u0631\u0627\u0636 \u0639\u0644\u0627\u0642\u0627\u062a \u0627\u0644\u062a\u0639\u0627\u0648\u0646 \u0628\u064a\u0646 \u0627\u0644\u0628\u0644\u062f\u064a\u0646 \u0641\u064a \u0627\u0644\u0645\u062c\u0627\u0644\u0627\u062a \u0627\u0644\u0639\u0633\u0643\u0631\u064a\u0629 \u0648\u0627\u0644\u062f\u0641\u0627\u0639\u064a\u0629 \u0648\u0627\u0644\u0645\u0648\u0627\u0636\u064a\u0639 \u0630\u0627\u062a \u0627\u0644\u0627\u0647\u062a\u0645\u0627\u0645 \u0627\u0644\u0645\u0634\u062a\u0631\u0643 \u0648\u0633\u0628\u0644 \u062a\u0639\u0632\u064a\u0632\u0647\u0627 \u0648\u062a\u0646\u0645\u064a\u062a\u0647\u0627 \u0628\u0645\u0627 \u064a\u062e\u062f\u0645 \u0627\u0644\u0645\u0635\u0627\u0644\u062d \u0627\u0644\u0645\u0634\u062a\u0631\u0643\u0629. Major General Yousef Abdullah Al Kaabi, Commander of Joint Aviation, received General Jacques Langlade de Montgros, Commander of the French Army, and his accompanying delegation. The meeting, attended by a number of senior officers and officials from both sides, reviewed bilateral cooperation in the military and defence fields, as well as matters o",
-      "source": "UAE MOD (RSS.app)",
-      "source_url": "https://x.com/modgovae/status/2135662524150526436",
-      "published": "2026-12-23T09:03:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 100,
-      "is_government": true,
       "casualties": {
         "total": 0,
         "military": 0,
