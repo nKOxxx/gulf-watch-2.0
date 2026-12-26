@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-26T01:21:08.116039+00:00",
-  "total_incidents": 51,
+  "generated_at": "2026-12-26T07:26:09.296995+00:00",
+  "total_incidents": 48,
   "incidents": [
     {
-      "id": "https://www.aljazeera.com/?t=1798242809",
-      "title": "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
-      "published": "2026-12-26T00:28:49+00:00",
+      "id": "https://www.theguardian.com/commentisfree/2026/dec/26/dreamed-escaping-gaza-study-uk-potential-young-palestinians",
+      "title": "I dreamed of escaping Gaza to study in the UK. Now my success will show the potential of young Palestinians | Hassan Abo Qamar",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/commentisfree/2026/dec/26/dreamed-escaping-gaza-study-uk-potential-young-palestinians",
+      "published": "2026-12-26T07:00:16+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
-        "country": "Iraq",
+        "country": "Palestine",
         "city": null,
-        "lat": 33.2232,
-        "lng": 43.6793
+        "lat": 31.5017,
+        "lng": 34.4668
       },
       "credibility": 90,
       "is_government": false,
@@ -25,12 +25,12 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1798234944",
-      "title": "Iran war live: Air strike hits vessel at Yemen\u2019s Houthi-run Ras Isa port",
+      "id": "https://www.aljazeera.com/?t=1798223881",
+      "title": "War and inflation define uncertain future prospects for Iranians",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
-      "published": "2026-12-26T00:00:00+00:00",
-      "type": "airstrike",
+      "source_url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
+      "published": "2026-12-26T06:26:45+00:00",
+      "type": "incident",
       "status": "unconfirmed",
       "location": {
         "country": "Iran",
@@ -47,11 +47,11 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1798241232",
-      "title": "AI Disaster Deadlines",
+      "id": "https://www.aljazeera.com/?t=1798265565",
+      "title": "17 people killed in landslides and floods in Ecuador",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
-      "published": "2026-12-25T23:31:32+00:00",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
+      "published": "2026-12-26T06:13:54+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
@@ -69,12 +69,56 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1798233262",
-      "title": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
+      "id": "https://www.thenationalnews.com/news/uae/2026/12/26/uae-calls-on-government-and-private-sectors-to-immediately-report-cyber-attacks/",
+      "title": "UAE calls on government and private sectors to immediately report cyber attacks",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/uae/2026/12/26/uae-calls-on-government-and-private-sectors-to-immediately-report-cyber-attacks/",
+      "published": "2026-12-26T06:13:39+00:00",
+      "type": "cyber",
+      "status": "unconfirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 23.4241,
+        "lng": 53.8478
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798115792",
+      "title": "Government versus Hezbollah: Can Lebanon\u2019s political system change?",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
-      "published": "2026-12-25T23:08:46+00:00",
+      "source_url": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
+      "published": "2026-12-26T06:09:11+00:00",
       "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Lebanon",
+        "city": null,
+        "lat": 33.8547,
+        "lng": 35.8623
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798262130",
+      "title": "US warship spotted near Cuba as military tensions escalate",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
+      "published": "2026-12-26T05:16:38+00:00",
+      "type": "naval",
       "status": "unconfirmed",
       "location": {
         "country": null,
@@ -84,6 +128,138 @@
       },
       "credibility": 90,
       "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/uae/2026/12/26/from-nuclear-power-to-drones-and-space-emiratis-test-limits-of-ai-in-governance/",
+      "title": "From nuclear power to drones and space: Emiratis test limits of AI in governance",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/uae/2026/12/26/from-nuclear-power-to-drones-and-space-emiratis-test-limits-of-ai-in-governance/",
+      "published": "2026-12-26T04:22:37+00:00",
+      "type": "drone",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "d70d4bd55a755473a9b9e1d0892f392e",
+      "title": "Bahrain strongly condemns Iraqi militia's drone attacks on Kuwait  #KUNA #KUWAIT #BAHRAIN",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2136678764184478027",
+      "published": "2026-12-26T04:21:00+00:00",
+      "type": "drone",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 33.2232,
+        "lng": 43.6793
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "08c500d84bbfc334a50b24382ec1840f",
+      "title": "Egypt condemns drone attacks targeting Kuwait  #KUNA #KUWAIT #EGYPT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2136675509576544622",
+      "published": "2026-12-26T04:08:00+00:00",
+      "type": "drone",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/business/economy/2026/12/26/how-an-abu-dhabi-backed-energy-project-is-set-to-transform-life-in-a-corner-of-argentina/",
+      "title": "How an Abu Dhabi-backed energy project is set to transform life in a corner of Argentina",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/business/economy/2026/12/26/how-an-abu-dhabi-backed-energy-project-is-set-to-transform-life-in-a-corner-of-argentina/",
+      "published": "2026-12-26T04:00:00+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 24.4539,
+        "lng": 54.3773
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "9d5499cd7827a07a724db39e1b73cbb0",
+      "title": "Jordan condemns Iraqi militia's drone attacks on Kuwait  #KUNA #KUWAIT #JORDAN",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2136666699885662592",
+      "published": "2026-12-26T03:33:00+00:00",
+      "type": "drone",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 33.2232,
+        "lng": 43.6793
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "770b36aaaba5f4838c8afe823273ce2b",
+      "title": "The United Arab Emirates condemns Iraqi militia's drone attacks against Kuwait  #KUNA #KUWAIT #UAE",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2136666275954802730",
+      "published": "2026-12-26T03:31:00+00:00",
+      "type": "drone",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 33.2232,
+        "lng": 43.6793
+      },
+      "credibility": 95,
+      "is_government": true,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -128,50 +304,6 @@
       },
       "credibility": 95,
       "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798217635",
-      "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
-      "published": "2026-12-25T22:13:39+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798235779",
-      "title": "Analyst criticises closure of Al Jazeera in Pakistan",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
-      "published": "2026-12-25T21:58:09+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -245,10 +377,10 @@
       }
     },
     {
-      "id": "https://www.thenationalnews.com/news/gulf/2026/12/25/kuwait-accuses-armed-groups-in-iraq-of-launching-drone-attack-on-thursday/",
-      "title": "Kuwait accuses armed groups in Iraq of  launching drone attack on Thursday",
+      "id": "https://www.thenationalnews.com/news/gulf/2026/12/26/iraqs-kataib-hezbollah-claims-responsibility-for-drone-attack-on-kuwait/",
+      "title": "Iraq's Kataib Hezbollah claims responsibility for drone attack on Kuwait",
       "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/gulf/2026/12/25/kuwait-accuses-armed-groups-in-iraq-of-launching-drone-attack-on-thursday/",
+      "source_url": "https://www.thenationalnews.com/news/gulf/2026/12/26/iraqs-kataib-hezbollah-claims-responsibility-for-drone-attack-on-kuwait/",
       "published": "2026-12-25T18:00:15+00:00",
       "type": "drone",
       "status": "unconfirmed",
@@ -260,28 +392,6 @@
       },
       "credibility": 85,
       "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "e02cf4444c432b15fb5fb49fe308d11b",
-      "title": "#Kuwait's Foreign Ministry expresses its condemnation and denunciation in the strongest terms of the heinous drone attacks launched by factions, militias and armed groups from Iraqi territory against the country on Thursday  #KUNA #KUWAIT",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2136506489384718582",
-      "published": "2026-12-25T16:56:00+00:00",
-      "type": "drone",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 33.2232,
-        "lng": 43.6793
-      },
-      "credibility": 95,
-      "is_government": true,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -311,28 +421,6 @@
       }
     },
     {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/25/how-life-is-gradually-returning-to-palestines-valley-of-death/",
-      "title": "How life is gradually returning to Palestine's Valley of Death",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/25/how-life-is-gradually-returning-to-palestines-valley-of-death/",
-      "published": "2026-12-25T16:45:00+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 31.9522,
-        "lng": 35.2332
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "50e4d2197826d96076a18de44414976a",
       "title": ". The Cyber Security Council has called on all government and private entities in the UAE to raise their level of cyber ...",
       "source": "WAM News (RSS.app)",
@@ -345,50 +433,6 @@
         "city": null,
         "lat": 23.4241,
         "lng": 53.8478
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "b959b4c54efa558041aca4009abcdb9e",
-      "title": "#Yemen's Armed Forces: 1,257 operations were executed against Houthi militia over the past 24 hours, mainly in Taiz Governorate, neutralizing 987 Houthi leaders and members and destroying 126 combat vehicles and equipment  #KUNA",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2136472580869558281",
-      "published": "2026-12-25T14:42:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 38.0962,
-        "lng": 46.2738
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "5e14bdbde7bae8146a7e5e18e9d6c311",
-      "title": "The European Union (EU) & NATO express full solidarity with #Finland after Finnish authorities determined that a Russian cruise missile had highly likely violated the country's airspace on December 23  #KUNA",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2136446901448814719",
-      "published": "2026-12-25T13:00:00+00:00",
-      "type": "missile",
-      "status": "confirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
       },
       "credibility": 95,
       "is_government": true,
@@ -1007,116 +1051,6 @@
         "lng": 48.0
       },
       "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.theguardian.com/world/gallery/2026/dec/23/cold-weather-winter-gaza-in-photos",
-      "title": "Cold weather inflicts more misery on Gaza - in pictures",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/gallery/2026/dec/23/cold-weather-winter-gaza-in-photos",
-      "published": "2026-12-23T09:00:27+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Palestine",
-        "city": null,
-        "lat": 31.5017,
-        "lng": 34.4668
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "ed6c3b5916926ff1226cb2a927bc90b1",
-      "title": "\u0625\u0631\u0634\u0627\u062f\u0627\u062a \u0644\u0634\u0631\u0643\u0627\u062a \u0627\u0644\u0646\u0642\u0644 \u0648\u0645\u0644\u0627\u0643 \u0627\u0644\u0634\u0627\u062d\u0646\u0627\u062a Responsibilities of Transport Companies and Heavy Vehicle Owners \u0679\u0631\u0627\u0646\u0633\u067e\u0648\u0631\u0679 \u06a9\u0645\u067e\u0646\u06cc\u0648\u06ba \u0627\u0648\u0631 \u0679\u0631\u06a9 \u0645\u0627\u0644\u06a9\u0627\u0646 \u06a9\u06d2 \u0644\u06cc\u06d2 \u0631\u06c1\u0646\u0645\u0627 \u062e\u0637\u0648\u0637 #\u0642\u064a\u0627\u062f\u0629_\u0622\u0645\u0646\u0629_\u0648\u0646\u0642\u0644_\u0645\u0633\u062a\u062f\u0627\u0645 #SafeDrivingAndSustainableTransport",
-      "source": "UAE MOI (RSS.app)",
-      "source_url": "https://x.com/moiuae/status/2135604624518443453",
-      "published": "2026-12-23T05:13:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "ed6c3b5916926ff1226cb2a927bc90b1",
-      "title": "\u0625\u0631\u0634\u0627\u062f\u0627\u062a \u0644\u0634\u0631\u0643\u0627\u062a \u0627\u0644\u0646\u0642\u0644 \u0648\u0645\u0644\u0627\u0643 \u0627\u0644\u0634\u0627\u062d\u0646\u0627\u062a Responsibilities of Transport Companies and Heavy Vehicle Owners \u0679\u0631\u0627\u0646\u0633\u067e\u0648\u0631\u0679 \u06a9\u0645\u067e\u0646\u06cc\u0648\u06ba \u0627\u0648\u0631 \u0679\u0631\u06a9 \u0645\u0627\u0644\u06a9\u0627\u0646 \u06a9\u06d2 \u0644\u06cc\u06d2 \u0631\u06c1\u0646\u0645\u0627 \u062e\u0637\u0648\u0637 #\u0642\u064a\u0627\u062f\u0629_\u0622\u0645\u0646\u0629_\u0648\u0646\u0642\u0644_\u0645\u0633\u062a\u062f\u0627\u0645 #SafeDrivingAndSustainableTransport",
-      "source": "IDF (RSS.app)",
-      "source_url": "https://x.com/moiuae/status/2135604624518443453",
-      "published": "2026-12-23T05:13:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "fcc585b9c1ba3bfe733bbb1cc3a99fad",
-      "title": "RT by @moiuae: Today, we announce 2027 as the Year of Resilience, with 28 February to be observed each year as the Day of Resilience. The Year of Resilience aims to strengthen national preparedness while advancing the UAE community\u2019s ability to adapt to future change and support our shared development. Recognising the dedication and determination of the people of the UAE, the Day of Resilience will honour their outstanding contributions to our nation\u2019s progress and unity. Resilience, resolve, and collaboration are deeply rooted values in the UAE\u2019s approach, established by our Founding Father, the late Sheikh Zayed. Through ambition and action, we will continue to work together across society",
-      "source": "UAE MOI (RSS.app)",
-      "source_url": "https://x.com/MohamedBinZayed/status/2135600466503569559",
-      "published": "2026-12-23T04:56:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 23.4241,
-        "lng": 53.8478
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "fcc585b9c1ba3bfe733bbb1cc3a99fad",
-      "title": "RT by @moiuae: Today, we announce 2027 as the Year of Resilience, with 28 February to be observed each year as the Day of Resilience. The Year of Resilience aims to strengthen national preparedness while advancing the UAE community\u2019s ability to adapt to future change and support our shared development. Recognising the dedication and determination of the people of the UAE, the Day of Resilience will honour their outstanding contributions to our nation\u2019s progress and unity. Resilience, resolve, and collaboration are deeply rooted values in the UAE\u2019s approach, established by our Founding Father, the late Sheikh Zayed. Through ambition and action, we will continue to work together across society",
-      "source": "IDF (RSS.app)",
-      "source_url": "https://x.com/MohamedBinZayed/status/2135600466503569559",
-      "published": "2026-12-23T04:56:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 23.4241,
-        "lng": 53.8478
-      },
-      "credibility": 95,
       "is_government": true,
       "casualties": {
         "total": 0,
