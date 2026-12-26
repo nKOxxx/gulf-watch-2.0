@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-25T20:39:39.682768+00:00",
+  "generated_at": "2026-12-26T01:21:08.116039+00:00",
   "total_incidents": 51,
   "incidents": [
     {
-      "id": "1bab5260319a1201c5b26e75d601d0c2",
-      "title": "#Kuwait condemns bomb attack on security checkpoint in #Syria.  #KUNA #KUWAIT",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2136558447936118888",
-      "published": "2026-12-25T20:23:00+00:00",
-      "type": "explosion",
-      "status": "confirmed",
+      "id": "https://www.aljazeera.com/?t=1798242809",
+      "title": "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
+      "published": "2026-12-26T00:28:49+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
       "location": {
-        "country": "Kuwait",
+        "country": "Iraq",
         "city": null,
-        "lat": 34.8021,
-        "lng": 38.9968
+        "lat": 33.2232,
+        "lng": 43.6793
       },
-      "credibility": 95,
-      "is_government": true,
+      "credibility": 90,
+      "is_government": false,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -25,11 +25,33 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1798229092",
-      "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+      "id": "https://www.aljazeera.com/?t=1798234944",
+      "title": "Iran war live: Air strike hits vessel at Yemen\u2019s Houthi-run Ras Isa port",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-      "published": "2026-12-25T20:18:38+00:00",
+      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+      "published": "2026-12-26T00:00:00+00:00",
+      "type": "airstrike",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798241232",
+      "title": "AI Disaster Deadlines",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
+      "published": "2026-12-25T23:31:32+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
@@ -47,11 +69,77 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1798198722",
-      "title": "As Trump again threatens Iran, what are the war\u2019s prospects in 2027?",
+      "id": "https://www.aljazeera.com/?t=1798233262",
+      "title": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
-      "published": "2026-12-25T20:12:52+00:00",
+      "source_url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
+      "published": "2026-12-25T23:08:46+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "42c10f63547b67f719f10aae97f49512",
+      "title": "Muslim World League decries Iraqi militia attacks on Kuwait.  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2136592387069579651",
+      "published": "2026-12-25T22:38:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 33.2232,
+        "lng": 43.6793
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "ec870cb16eb96a6c4c503fbadfedf142",
+      "title": "Saudi Arabia denounces Iraqi militia attacks on Kuwait.  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2136591530873717223",
+      "published": "2026-12-25T22:34:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Saudi Arabia",
+        "city": null,
+        "lat": 33.2232,
+        "lng": 43.6793
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798217635",
+      "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+      "published": "2026-12-25T22:13:39+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
@@ -69,21 +157,65 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1798226037",
-      "title": "Israeli strikes leave widespread destruction across Gaza",
+      "id": "https://www.aljazeera.com/?t=1798235779",
+      "title": "Analyst criticises closure of Al Jazeera in Pakistan",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
-      "published": "2026-12-25T19:15:44+00:00",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
+      "published": "2026-12-25T21:58:09+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
-        "country": "Palestine",
+        "country": null,
         "city": null,
-        "lat": 31.5017,
-        "lng": 34.4668
+        "lat": 29.0,
+        "lng": 48.0
       },
       "credibility": 90,
       "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "cafae92be36717aca5ff0bf26396e6d8",
+      "title": "Minister of Youth: Registration open for Kuwait Sports Day.  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2136562969798431229",
+      "published": "2026-12-25T20:41:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "1bab5260319a1201c5b26e75d601d0c2",
+      "title": "#Kuwait condemns bomb attack on security checkpoint in #Syria.  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2136558447936118888",
+      "published": "2026-12-25T20:23:00+00:00",
+      "type": "explosion",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 34.8021,
+        "lng": 38.9968
+      },
+      "credibility": 95,
+      "is_government": true,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -113,50 +245,6 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1798224161",
-      "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
-      "published": "2026-12-25T18:45:31+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.7683,
-        "lng": 35.2137
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798209925",
-      "title": "How is Iran exporting oil despite the US naval blockade?",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
-      "published": "2026-12-25T18:18:20+00:00",
-      "type": "naval",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://www.thenationalnews.com/news/gulf/2026/12/25/kuwait-accuses-armed-groups-in-iraq-of-launching-drone-attack-on-thursday/",
       "title": "Kuwait accuses armed groups in Iraq of  launching drone attack on Thursday",
       "source": "The National UAE",
@@ -171,28 +259,6 @@
         "lng": 43.6793
       },
       "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798215861",
-      "title": "Air attack kills two at Yemen fuel port",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
-      "published": "2026-12-25T17:51:58+00:00",
-      "type": "airstrike",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 15.5527,
-        "lng": 48.5164
-      },
-      "credibility": 90,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -333,28 +399,6 @@
       }
     },
     {
-      "id": "7947647ee708444d8b230c76ff681df1",
-      "title": "Acting Director General of #Kuwait's Public Authority for Youth and Sport congratulates Kuwaiti shooting champions on their outstanding achievements in the Asian Shooting Confederation's 2026 Asian Shotgun Rankings  #KUNA",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2136437550290022637",
-      "published": "2026-12-25T12:22:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "32354f4fc89b1db1841246b127f3d760",
       "title": "RT by @DXBMediaOffice: Warmest Christmas greetings to everyone celebrating in the UAE and around the world. Here in the UAE, our diverse cultures and faiths are brought together by shared values of love, tolerance and coexistence. May this season of joy and goodwill strengthen our shared aspirations for a world of peace, security and prosperity.",
       "source": "Dubai Media Office (RSS.app)",
@@ -367,28 +411,6 @@
         "city": null,
         "lat": 23.4241,
         "lng": 53.8478
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "9ef53058f6c5838658376f742cf0a5fe",
-      "title": "#KPC: #Kuwait's oil price down USD 2.31 to USD 73.63 pb  #KUNA @kpcofficialkw",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2136404355251060862",
-      "published": "2026-12-25T10:11:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
       },
       "credibility": 95,
       "is_government": true,
@@ -414,28 +436,6 @@
       },
       "credibility": 90,
       "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "e121d2e9e0c771ba6484dc158c6ac135",
-      "title": "Israeli occupation forces strike 3 sites in #Gaza_Strip  #KUNA #KUWAIT",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2136224772937671141",
-      "published": "2026-12-24T22:17:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Palestine",
-        "city": null,
-        "lat": 31.5017,
-        "lng": 34.4668
-      },
-      "credibility": 95,
-      "is_government": true,
       "casualties": {
         "total": 0,
         "military": 0,
