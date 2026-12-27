@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-27T13:38:38.150074+00:00",
+  "generated_at": "2026-12-27T18:57:13.595060+00:00",
   "total_incidents": 35,
   "incidents": [
     {
-      "id": "https://www.aljazeera.com/?t=1798370420",
-      "title": "Israeli forces bombard several areas of southern Syria",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
-      "published": "2026-12-27T13:09:16+00:00",
-      "type": "explosion",
+      "id": "https://www.theguardian.com/world/video/2026/dec/27/demonstrators-clash-with-police-in-violent-israel-protests-video",
+      "title": "Demonstrators clash with police in violent Israel protests \u2013 video",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/video/2026/dec/27/demonstrators-clash-with-police-in-violent-israel-protests-video",
+      "published": "2026-12-27T18:22:59+00:00",
+      "type": "incident",
       "status": "unconfirmed",
       "location": {
         "country": "Israel",
@@ -25,18 +25,18 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1798369568",
-      "title": "Iraq\u2019s PM walks a \u2018tightrope\u2019 in escalating Kataib Hezbollah standoff",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss",
-      "published": "2026-12-27T13:07:15+00:00",
-      "type": "incident",
+      "id": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+      "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+      "published": "2026-12-27T18:18:58+00:00",
+      "type": "airstrike",
       "status": "unconfirmed",
       "location": {
-        "country": "Iraq",
+        "country": "Israel",
         "city": null,
-        "lat": 33.2232,
-        "lng": 43.6793
+        "lat": 31.0461,
+        "lng": 34.8516
       },
       "credibility": 90,
       "is_government": false,
@@ -47,18 +47,62 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1798366804",
-      "title": "Hezbollah commander\u2019s killing thrusts Lebanon into new round of uncertainty",
+      "id": "https://www.aljazeera.com/?t=1798394407",
+      "title": "Ethiopia insists \u2018RSF didn\u2019t launch an attack from Ethiopia\u2019s territory\u2019",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss",
-      "published": "2026-12-27T13:03:18+00:00",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+      "published": "2026-12-27T18:04:36+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
-        "country": "Lebanon",
+        "country": null,
         "city": null,
-        "lat": 33.8547,
-        "lng": 35.8623
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "5ee64364d518ef1518b02bff401b762f",
+      "title": "The Saudi-Omani Coordination Council approved the creation of a transport and logistics committee during its fourth meeting co-chaired on Sunday by Saudi Minister of Foreign Affairs Prince Faisal bin Farhan and his Omani counterpart Bader Al Busaidi.  #KUNA",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2137246794153070863",
+      "published": "2026-12-27T17:58:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Saudi Arabia",
+        "city": null,
+        "lat": 21.4735,
+        "lng": 55.9754
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798381971",
+      "title": "Wartime budget leaves Iranian workers facing runaway inflation",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
+      "published": "2026-12-27T17:54:48+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
       },
       "credibility": 90,
       "is_government": false,
@@ -70,10 +114,10 @@
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o#0",
-      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
       "source": "BBC Middle East",
       "source_url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T12:53:59+00:00",
+      "published": "2026-12-27T17:51:10+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
@@ -83,6 +127,248 @@
         "lng": 34.8516
       },
       "credibility": 95,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+      "title": "Eisenkot promises \u2018firm action\u2019 after more violent protests by Netanyahu supporters",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+      "published": "2026-12-27T17:13:32+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "8d0b1d6e3f25015698f5bc4d09e0562f",
+      "title": "Ministry of Interior announced on Sunday the launch of a new electronic service through \"Sahel\" for reporting improper parking that obstructs vehicle movement.  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2137232509507109177",
+      "published": "2026-12-27T17:01:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798385457",
+      "title": "Estonian FM Tsahkna: \u2018Putin is boiling Europe like a frog\u2019",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
+      "published": "2026-12-27T17:00:00+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798376924",
+      "title": "Anti-drone netting installed on Kharkiv\u2019s outdoor ice rink",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss",
+      "published": "2026-12-27T16:36:01+00:00",
+      "type": "drone",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798388961",
+      "title": "Gaza\u2019s displaced children share their wishes for 2027",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
+      "published": "2026-12-27T16:31:03+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Palestine",
+        "city": null,
+        "lat": 31.5017,
+        "lng": 34.4668
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798378375",
+      "title": "Russian attacks kill at least 13 across Ukraine",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+      "published": "2026-12-27T16:30:35+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798387814",
+      "title": "Hezbollah holds funeral for commander killed in Israeli strike",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
+      "published": "2026-12-27T16:17:30+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.0461,
+        "lng": 34.8516
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "1a6b2eae7bedd1be4460ef897f44918f",
+      "title": "Dubai hosts the World Sports Summit 2026 under the theme \u2018Uniting the World Through Sport\u2019. Organised by the Dubai Sports Council, the Summit takes place on 28 and 29 December 2026 at Madinat Jumeirah Arena, bringing together 2,200 sporting stars, decision-makers and influential figures representing more than 20 sports. The opening day will see the announcement of the results of the inaugural World Sports Cities Index. @DubaiSC I @WSS",
+      "source": "Dubai Media Office (RSS.app)",
+      "source_url": "https://x.com/DXBMediaOffice/status/2137204688034709596",
+      "published": "2026-12-27T15:11:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 25.2048,
+        "lng": 55.2708
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "da6792cef67186677ee3707394c7b4ff",
+      "title": "Hamdan bin Mohammed: The World Sports Summit 2026, organised by the Dubai Sports Council, begins tomorrow, bringing together more than 2,000 sports stars, leaders of sports federations and organisations, and experts from around the world, representing over 20 sports. The second edition will unveil the results of the first-ever World Sports Cities Index, which measures the performance of sports ecosystems across 50 cities worldwide. The summit embodies Dubai\u2019s vision of sport as a universal language that unites people, brings cultures closer together and opens up new opportunities for future generations. A warm welcome to all our guests joining us in Dubai for the World Sports Summit.",
+      "source": "Dubai Media Office (RSS.app)",
+      "source_url": "https://x.com/DXBMediaOffice/status/2137203772572971098",
+      "published": "2026-12-27T15:07:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 25.2048,
+        "lng": 55.2708
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "03ae35d303b8e1b2fb2bf3f7976cfac5",
+      "title": "Secretary-General of the Gulf Cooperation Council (#GCC) and #Egypt's Ambassador to #SaudiArabia discuss the strategic relations between the GCC and Egypt  #KUNA",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2137201833470812454",
+      "published": "2026-12-27T14:59:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Saudi Arabia",
+        "city": null,
+        "lat": 26.8206,
+        "lng": 30.8025
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/mena/2026/12/27/iran-to-allocate-nearly-13-of-public-budget-to-defence/",
+      "title": "Iran to raise defence spending so weapons can be produced 'around the clock'",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/27/iran-to-allocate-nearly-13-of-public-budget-to-defence/",
+      "published": "2026-12-27T13:57:37+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 85,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -105,28 +391,6 @@
         "lng": 55.2708
       },
       "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798362102",
-      "title": "Why have US lawmakers warned Trump over attacking Cuba?",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss",
-      "published": "2026-12-27T12:13:07+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -179,50 +443,6 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1798370861",
-      "title": "Nurse survives DR Congo clinic attack as Ebola cases soar",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss",
-      "published": "2026-12-27T11:34:26+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798365677",
-      "title": "Israel pounds Lebanon\u2019s Bekaa after killing top Hezbollah commander",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
-      "published": "2026-12-27T11:24:35+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "985fa8cf17ce9cb2f8bf6ba4c89e1c3a",
       "title": "\u062e\u0644\u0627\u0644 \u0623\u0633\u0628\u0648\u0639.. \u0636\u0628\u0637 (24) \u0645\u062e\u0627\u0644\u0641\u064b\u0627 \u0644\u0646\u0638\u0627\u0645 \u0627\u0644\u0628\u064a\u0626\u0629 \u0641\u064a \u0639\u062f\u062f \u0645\u0646 \u0645\u0646\u0627\u0637\u0642 \u0627\u0644\u0645\u0645\u0644\u0643\u0629. @SFES_KSA @security_gov @BG994 @GDM_MOI #\u0644\u0623\u062c\u0644_\u0628\u064a\u0626\u0629_\u0645\u0633\u062a\u062f\u0627\u0645\u0629",
       "source": "Saudi MOI (RSS.app)",
@@ -260,28 +480,6 @@
       },
       "credibility": 100,
       "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
-      "title": "Israeli minister to hold emergency meeting with PM after latest night of violent protests",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
-      "published": "2026-12-27T09:45:53+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 90,
-      "is_government": false,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -377,62 +575,18 @@
       }
     },
     {
-      "id": "337da09dfe0af3c5b49214b33a674942",
-      "title": "The Public Authority for Applied Education & Training & #Kuwait Institute for Scientific Research discuss strengthening cooperation in food security & sustainability.  #KUNA",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2137098814720819481",
-      "published": "2026-12-27T08:10:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "5a5e6864463421a0ff7637afb6abc3b6",
-      "title": "Mattar Al Tayer, Director General, Chairman of the Board of Executive Directors, Roads and Transport Authority (RTA), inaugurates a specialised Corporate Services Hub at Al Mutakamela Vehicle Testing and Registration Centre in Al Qusais. The hub, the first of its kind in the UAE's vehicle testing and registration sector, offers businesses a seamless, integrated service experience on a dedicated floor of the centre, which operates around the clock. The inauguration follows a comprehensive upgrade of the centre's facilities and the modernisation of its testing systems and procedures. Al Tayer also witnessed the trial operation of a smart inspection system powered by artificial intelligence (AI",
-      "source": "Dubai Media Office (RSS.app)",
-      "source_url": "https://x.com/DXBMediaOffice/status/2137096786527256684",
-      "published": "2026-12-27T08:02:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 23.4241,
-        "lng": 53.8478
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/uae/2026/12/27/dubai-chocolate-creators-open-first-permanent-shop-outside-airport/",
-      "title": "Dubai chocolate creators open first permanent shop outside airport",
+      "id": "https://www.thenationalnews.com/news/mena/2026/12/27/live-iran-war-tanker-strikes-saudi-arabia/",
+      "title": "Middle East latest: Houthi attack targeted power transformer in Jeddah, says Saudi-led coalition",
       "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/uae/2026/12/27/dubai-chocolate-creators-open-first-permanent-shop-outside-airport/",
-      "published": "2026-12-27T06:36:04+00:00",
+      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/27/live-iran-war-tanker-strikes-saudi-arabia/",
+      "published": "2026-12-27T08:02:17+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
-        "country": "UAE",
+        "country": "Saudi Arabia",
         "city": null,
-        "lat": 25.2048,
-        "lng": 55.2708
+        "lat": 21.4858,
+        "lng": 39.1925
       },
       "credibility": 85,
       "is_government": false,
@@ -575,28 +729,6 @@
       }
     },
     {
-      "id": "a83f038e1db12d6ecf0dfd3d0f852a44",
-      "title": "The World Sports Summit announces 10 leading government entities and local and international companies as partners of its second edition. The Summit will take place on 28 and 29 December 2026 at Madinat Jumeirah Arena in Dubai.",
-      "source": "Dubai Media Office (RSS.app)",
-      "source_url": "https://x.com/DXBMediaOffice/status/2136857228053496025",
-      "published": "2026-12-26T16:10:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 25.2048,
-        "lng": 55.2708
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://www.theguardian.com/commentisfree/2026/dec/26/dreamed-escaping-gaza-study-uk-potential-young-palestinians",
       "title": "I dreamed of escaping Gaza to study in the UK. Now my success will show the potential of young Palestinians | Hassan Abo Qamar",
       "source": "The Guardian",
@@ -619,28 +751,6 @@
       }
     },
     {
-      "id": "7ec5ca03c91e55747efe3a037aa2acd6",
-      "title": ". The United Arab Emirates has condemned in the strongest terms the attacks targeting the State of Kuwait, using several...",
-      "source": "WAM News (RSS.app)",
-      "source_url": "https://www.instagram.com/p/DhYdLlat37I",
-      "published": "2026-12-25T18:47:31+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
       "title": "Alarm at US building new Jerusalem embassy on Palestinian land",
       "source": "The Guardian",
@@ -656,116 +766,6 @@
       },
       "credibility": 90,
       "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://one.sightlinemg.com/defensenews/news/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/",
-      "title": "Hegseth authorizes more military flights for ICE deportations",
-      "source": "Defense News",
-      "source_url": "https://www.defensenews.com/pentagon/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/",
-      "published": "2026-12-24T18:20:26+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "80b4b7b9b17a1cc1c2ac28f085315b59",
-      "title": "The Islamic Revolution Guards Corps (IRGC) says its electronic warfare specialists forced a U.S. MQ-9 Reaper drone to land on the Persian Gulf after a 90-minute operation, before two other U.S. drones destroyed it with Hellfire missiles.",
-      "source": "Mehr News (RSS.app)",
-      "source_url": "https://x.com/MehrnewsCom/status/2136155820568023237",
-      "published": "2026-12-24T17:43:00+00:00",
-      "type": "missile",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 26.0,
-        "lng": 52.0
-      },
-      "credibility": 70,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://breakingdefense.com/?p=104059",
-      "title": "Breaking Defense Europe\u2019s 5 most-clicked stories: 2026 in review",
-      "source": "Breaking Defense",
-      "source_url": "https://breakingdefense.com/2026/12/breaking-defense-europes-5-most-clicked-stories-2026-in-review/",
-      "published": "2026-12-24T17:00:00+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://breakingdefense.com/?p=102656",
-      "title": "Breaking Defense\u2019s 5 most-clicked stories: 2026 in review",
-      "source": "Breaking Defense",
-      "source_url": "https://breakingdefense.com/2026/12/breaking-defenses-5-most-clicked-stories-2026-in-review/",
-      "published": "2026-12-24T14:00:00+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "15271542f0be975d22870a9ec46f9be3",
-      "title": "\u0627\u0633\u062a\u0642\u0628\u0644 \u0627\u0644\u0644\u0648\u0627\u0621 \u064a\u0648\u0633\u0641 \u0639\u0628\u062f\u0627\u0644\u0644\u0647 \u0627\u0644\u0643\u0639\u0628\u064a\u060c \u0642\u0627\u0626\u062f \u0627\u0644\u0637\u064a\u0631\u0627\u0646 \u0627\u0644\u0645\u0634\u062a\u0631\u0643\u060c \u0627\u0644\u0639\u0642\u064a\u062f \u064a\u0648 \u0647\u064a\u0627\u0646 \u0647\u0648\u060c \u0642\u0627\u0626\u062f \u0627\u0644\u0642\u0648\u0627\u062a \u0627\u0644\u0643\u0648\u0631\u064a\u0629 \u0627\u0644\u062e\u0627\u0635\u0629 \u0641\u064a \u062f\u0648\u0644\u0629 \u0627\u0644\u0627\u0645\u0627\u0631\u0627\u062a \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u0627\u0644\u0645\u062a\u062d\u062f\u0629 \u0648\u0627\u0644\u0648\u0641\u062f \u0627\u0644\u0645\u0631\u0627\u0641\u0642 \u0644\u0647. \u0648\u062a\u0646\u0627\u0648\u0644 \u0627\u0644\u0644\u0642\u0627\u0621 \u0623\u0648\u062c\u0647 \u0627\u0644\u062a\u0639\u0627\u0648\u0646 \u0627\u0644\u0639\u0633\u0643\u0631\u064a \u0628\u064a\u0646 \u062f\u0648\u0644\u0629 \u0627\u0644\u0627\u0645\u0627\u0631\u0627\u062a \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u0627\u0644\u0645\u062a\u062d\u062f\u0629 \u0648\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0643\u0648\u0631\u064a\u0627\u060c \u0648\u0633\u0628\u0644 \u062a\u0637\u0648\u064a\u0631 \u0627\u0644\u0634\u0631\u0627\u0643\u0629 \u0641\u064a \u0627\u0644\u0645\u062c\u0627\u0644\u0627\u062a \u0627\u0644\u0639\u0633\u0643\u0631\u064a\u0629\u060c \u0625\u0644\u0649 \u062c\u0627\u0646\u0628 \u062a\u0628\u0627\u062f\u0644 \u0648\u062c\u0647\u0627\u062a \u0627\u0644\u0646\u0638\u0631 \u062d\u0648\u0644 \u0639\u062f\u062f \u0645\u0646 \u0627\u0644\u0645\u0648\u0636\u0648\u0639\u0627\u062a \u0630\u0627\u062a \u0627\u0644\u0627\u0647\u062a\u0645\u0627\u0645 \u0627\u0644\u0645\u0634\u062a\u0631\u0643. Major General Yousef Abdullah Al Kaabi, Commander of Joint Aviation, received Colonel Yoo Hyun-ho, Commander of the Republic of Korea\u2019s Special Forces in the UAE, accompanied by his delegation. The meeting discussed aspects of military cooperation between the United Arab Emirates and the Republic of Korea, and explored ways to further strengthen t",
-      "source": "UAE MOD (RSS.app)",
-      "source_url": "https://x.com/modgovae/status/2136099649224372308",
-      "published": "2026-12-24T14:00:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 23.4241,
-        "lng": 53.8478
-      },
-      "credibility": 100,
-      "is_government": true,
       "casualties": {
         "total": 0,
         "military": 0,
