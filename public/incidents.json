@@ -1,13 +1,299 @@
 {
-  "generated_at": "2026-12-26T23:46:45.236825+00:00",
-  "total_incidents": 42,
+  "generated_at": "2026-12-27T06:01:04.422401+00:00",
+  "total_incidents": 45,
   "incidents": [
     {
-      "id": "https://www.aljazeera.com/?t=1798319013",
-      "title": "How Europe\u2019s security organisation narrowly avoided a breakdown",
+      "id": "https://www.thenationalnews.com/news/mena/2026/12/27/31-police-injured-as-netanyahu-backed-protests-turn-violent-in-israel/",
+      "title": "31 police injured as Netanyahu-backed protests turn violent in Israel",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/27/31-police-injured-as-netanyahu-backed-protests-turn-violent-in-israel/",
+      "published": "2026-12-27T05:55:47+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.0461,
+        "lng": 34.8516
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/travel/2026/12/27/saudi-arabia-flight-cancellations-riyadh-dammam/",
+      "title": "Saudi Arabia flight cancellations: Etihad, Indigo and KLM extend suspensions",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/travel/2026/12/27/saudi-arabia-flight-cancellations-riyadh-dammam/",
+      "published": "2026-12-27T05:49:13+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Saudi Arabia",
+        "city": null,
+        "lat": 23.8859,
+        "lng": 45.0792
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+      "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+      "published": "2026-12-27T05:40:00+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Lebanon",
+        "city": null,
+        "lat": 33.8938,
+        "lng": 35.5018
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/travel/2026/12/27/beirut-airport-protests-at-least-53-flights-cancelled-amid-six-hour-shutdown/",
+      "title": "Beirut airport protests: At least 53 flights cancelled amid six-hour shutdown",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/travel/2026/12/27/beirut-airport-protests-at-least-53-flights-cancelled-amid-six-hour-shutdown/",
+      "published": "2026-12-27T05:19:42+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Lebanon",
+        "city": null,
+        "lat": 33.8938,
+        "lng": 35.5018
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o#0",
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "source": "BBC Middle East",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T05:17:18+00:00",
+      "type": "airstrike",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.0461,
+        "lng": 34.8516
+      },
+      "credibility": 95,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798344559",
+      "title": "Israel releases footage of deadly airstrike in southern Syria",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
-      "published": "2026-12-26T23:05:52+00:00",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+      "published": "2026-12-27T04:11:01+00:00",
+      "type": "airstrike",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.0461,
+        "lng": 34.8516
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/sport/combat-sports/2026/12/27/boxing-in-2026-fury-v-joshua-flops-as-benavidez-rises-and-zuffa-shakes-up-sport/",
+      "title": "Boxing in 2026: Fury v Joshua flops as Benavidez rises and Zuffa shakes up sport",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/sport/combat-sports/2026/12/27/boxing-in-2026-fury-v-joshua-flops-as-benavidez-rises-and-zuffa-shakes-up-sport/",
+      "published": "2026-12-27T04:00:00+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798341602",
+      "title": "Israeli strike targeting Hezbollah commander threatens \u201cfragile\u201d truce",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+      "published": "2026-12-27T03:21:40+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.0461,
+        "lng": 34.8516
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798327487",
+      "title": "Targeted Israeli strike kills Hezbollah\u2019s chief of staff near Beirut",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+      "published": "2026-12-27T03:11:59+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Lebanon",
+        "city": null,
+        "lat": 33.8938,
+        "lng": 35.5018
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "6ea3754707163dba617a89708b9484f0",
+      "title": "Eleven civilians killed in Houthi attacks on #Yemen 's Taiz  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2137010125059600816",
+      "published": "2026-12-27T02:18:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 38.0962,
+        "lng": 46.2738
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798332985",
+      "title": "Beirut airport suspends flights as Hezbollah stages longest sit-in yet",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+      "published": "2026-12-27T01:53:44+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Lebanon",
+        "city": null,
+        "lat": 33.8938,
+        "lng": 35.5018
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+      "title": "Large protest against new government in Israel erupts into \u2018severe violence\u2019",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+      "published": "2026-12-27T01:52:53+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.0461,
+        "lng": 34.8516
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798335337",
+      "title": "Clashes erupt at anti-government protests in Israel",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+      "published": "2026-12-27T01:37:04+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.0461,
+        "lng": 34.8516
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798330264",
+      "title": "Arab bus driver attacked by group of yeshiva Jews",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
+      "published": "2026-12-27T00:12:17+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
@@ -179,144 +465,12 @@
       }
     },
     {
-      "id": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
-      "title": "Israel hits \u2018military target\u2019 near Beirut in worst breach of June ceasefire",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
-      "published": "2026-12-26T21:51:28+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Lebanon",
-        "city": null,
-        "lat": 33.8938,
-        "lng": 35.5018
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798320799",
-      "title": "Halal butchery in France faces online Islamophobic attacks",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
-      "published": "2026-12-26T21:44:53+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o#0",
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-      "source": "BBC Middle East",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T21:38:10+00:00",
-      "type": "airstrike",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 95,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798320923",
-      "title": "Israel says it targeted Hezbollah\u2019s chief of staff \u200cin Lebanon",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
-      "published": "2026-12-26T21:37:24+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798316307",
-      "title": "Poland and Finland report new Russian military airspace violations",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
-      "published": "2026-12-26T21:25:48+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798316324",
-      "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
-      "published": "2026-12-26T20:22:46+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iraq",
-        "city": null,
-        "lat": 33.2232,
-        "lng": 43.6793
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://www.thenationalnews.com/news/mena/2026/12/26/israel-targets-hezbollah-military-commander-in-air-strike-south-of-beirut/",
-      "title": "Israel targets Hezbollah military commander in air strike south of Beirut",
+      "title": "Hezbollah military chief killed in Israeli strike south of Beirut",
       "source": "The National UAE",
       "source_url": "https://www.thenationalnews.com/news/mena/2026/12/26/israel-targets-hezbollah-military-commander-in-air-strike-south-of-beirut/",
       "published": "2026-12-26T20:13:06+00:00",
-      "type": "airstrike",
+      "type": "incident",
       "status": "unconfirmed",
       "location": {
         "country": "Lebanon",
@@ -325,28 +479,6 @@
         "lng": 35.5018
       },
       "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798309204",
-      "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
-      "published": "2026-12-26T19:31:34+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -546,50 +678,6 @@
       },
       "credibility": 95,
       "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/26/iran-backed-kataib-hezbollah-threatens-to-attack-us-embassy-in-baghdad-as-commanders-arrested/",
-      "title": "Kataib Hezbollah threatens to attack US embassy in Baghdad as commanders arrested",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/26/iran-backed-kataib-hezbollah-threatens-to-attack-us-embassy-in-baghdad-as-commanders-arrested/",
-      "published": "2026-12-26T12:57:39+00:00",
-      "type": "raid",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iraq",
-        "city": null,
-        "lat": 33.3152,
-        "lng": 44.3661
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/26/tensions-between-ethiopia-and-sudans-military-backed-government-spike/",
-      "title": "Tension surges between Ethiopia and Sudan's army-backed government over 'act of war'",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/26/tensions-between-ethiopia-and-sudans-military-backed-government-spike/",
-      "published": "2026-12-26T08:43:00+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 85,
-      "is_government": false,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -898,28 +986,6 @@
       },
       "credibility": 70,
       "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "1727888d69e0ab285b0d95bbee625c18",
-      "title": "Statement of H.E Ali Saeed Al Neyadi, Chairman of the National Emergency Crisis and Disaster Management Authority #NCEMA on the occasion of the announcement of The Year of Resilience 2027.",
-      "source": "UAE NCEMA (RSS.app)",
-      "source_url": "https://x.com/NCEMAUAE/status/2135965421157466232",
-      "published": "2026-12-24T05:06:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 100,
-      "is_government": true,
       "casualties": {
         "total": 0,
         "military": 0,
