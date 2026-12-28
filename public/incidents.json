@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-28T02:56:51.115630+00:00",
-  "total_incidents": 29,
+  "generated_at": "2026-12-28T11:53:51.216505+00:00",
+  "total_incidents": 34,
   "incidents": [
     {
-      "id": "https://www.aljazeera.com/?t=1798423894",
-      "title": "Three explosions in Beirut\u2019s southern suburbs",
+      "id": "https://www.aljazeera.com/?t=1798450410",
+      "title": "World reacts to US military attack on Cuba",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
-      "published": "2026-12-28T02:16:37+00:00",
-      "type": "explosion",
+      "source_url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba?traffic_source=rss",
+      "published": "2026-12-28T11:43:04+00:00",
+      "type": "incident",
       "status": "unconfirmed",
       "location": {
-        "country": "Lebanon",
+        "country": null,
         "city": null,
-        "lat": 33.8938,
-        "lng": 35.5018
+        "lat": 29.0,
+        "lng": 48.0
       },
       "credibility": 90,
       "is_government": false,
@@ -25,12 +25,122 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1798417844",
-      "title": "Three blasts destroy buildings in Lebanon\u2019s Beirut suburbs",
+      "id": "fa18073c1ccab6338df3e747d97244fe",
+      "title": "Mohammed bin Rashid bin Mohammed attends the opening of the second edition of the World Sports Summit, which brings together more than 2,000 participants from around the world. His Highness also toured the accompanying exhibition, visiting the pavilions of several participating entities, where he was briefed on a range of solutions and services aimed at enhancing healthcare, human wellbeing and quality of life.",
+      "source": "Dubai Media Office (RSS.app)",
+      "source_url": "https://x.com/DXBMediaOffice/status/2137508604748194255",
+      "published": "2026-12-28T11:18:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 35.6892,
+        "lng": 51.389
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "044c0cbe6c1b6f90ca342f55e410e21a",
+      "title": ". Dubai ranked 18th globally and Abu Dhabi 22nd in the inaugural World Sports Cities Index, the results of which were an...",
+      "source": "WAM News (RSS.app)",
+      "source_url": "https://www.instagram.com/p/DhfX00JNw6h",
+      "published": "2026-12-28T11:15:25+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 25.2048,
+        "lng": 55.2708
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "3260b6481141a2d027d45827ea1027c1",
+      "title": "Mohammed bin Rashid bin Mohammed attends the opening of the second edition of the World Sports Summit, which brings together more than 2,000 sporting icons, decision-makers, investors and experts from around the world, representing more than 20 sporting disciplines, for a comprehensive programme featuring 14 sessions over two days. His Highness also toured the exhibition being held alongside the summit and visited the pavilions of several participating entities, where he was briefed on a range of solutions and services aimed at enhancing healthcare, human wellbeing and quality of life.",
+      "source": "Dubai Media Office (RSS.app)",
+      "source_url": "https://x.com/DXBMediaOffice/status/2137507001290637414",
+      "published": "2026-12-28T11:12:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 35.6892,
+        "lng": 51.389
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798455521",
+      "title": "Kremlin condemns US strike on Cuba, calling it \u2018unprovoked\u2019",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
-      "published": "2026-12-28T01:52:16+00:00",
-      "type": "explosion",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss",
+      "published": "2026-12-28T11:00:17+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798445574",
+      "title": "From the Bay of Pigs to Havana air strikes: A timeline of US-Cuba tensions",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions?traffic_source=rss",
+      "published": "2026-12-28T10:44:34+00:00",
+      "type": "airstrike",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/mena/2026/12/28/beirut-prepares-for-renewed-hezbollah-protests-after-turbulent-weekend/",
+      "title": "Beirut prepares for renewed Hezbollah protests after turbulent weekend",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/28/beirut-prepares-for-renewed-hezbollah-protests-after-turbulent-weekend/",
+      "published": "2026-12-28T10:41:11+00:00",
+      "type": "incident",
       "status": "unconfirmed",
       "location": {
         "country": "Lebanon",
@@ -38,8 +148,294 @@
         "lat": 33.8938,
         "lng": 35.5018
       },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798453560",
+      "title": "Cuba\u2019s ambassador to Qatar strongly condemns US attack on Cuba",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss",
+      "published": "2026-12-28T10:29:32+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Qatar",
+        "city": null,
+        "lat": 25.3548,
+        "lng": 51.1839
+      },
       "credibility": 90,
       "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798437975",
+      "title": "As Yemen\u2019s war escalates, consumers cut spending and businesses suffer",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
+      "published": "2026-12-28T10:15:52+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 15.5527,
+        "lng": 48.5164
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://one.sightlinemg.com/defensenews/?p=89260",
+      "title": "Trump says US hit military targets in Cuba",
+      "source": "Defense News",
+      "source_url": "https://www.defensenews.com/global/the-americas/2026/12/28/trump-says-us-hit-military-targets-in-cuba/",
+      "published": "2026-12-28T10:10:20+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/uae/2026/12/28/uae-ship-carrying-5848-tonnes-of-gaza-aid-sets-sail-on-relief-mission/",
+      "title": "Zayed Humanitarian Ship sets sail carrying 5,848 tonnes of Gaza aid",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/uae/2026/12/28/uae-ship-carrying-5848-tonnes-of-gaza-aid-sets-sail-on-relief-mission/",
+      "published": "2026-12-28T09:53:48+00:00",
+      "type": "naval",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Palestine",
+        "city": null,
+        "lat": 31.5017,
+        "lng": 34.4668
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/asia/2026/12/28/ex-pm-hasina-delays-return-to-bangladesh-as-prosecutor-threatens-death-sentence/",
+      "title": "Ex-PM Hasina delays return to Bangladesh as prosecutor threatens death sentence",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/asia/2026/12/28/ex-pm-hasina-delays-return-to-bangladesh-as-prosecutor-threatens-death-sentence/",
+      "published": "2026-12-28T09:53:08+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798443962",
+      "title": "US strikes Cuba: The Caribbean island explained in maps and charts",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts?traffic_source=rss",
+      "published": "2026-12-28T09:50:18+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/us/2026/12/28/can-cuba-strike-back-at-the-us/",
+      "title": "Can Cuba strike back at the US?",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/us/2026/12/28/can-cuba-strike-back-at-the-us/",
+      "published": "2026-12-28T09:10:36+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/gulf/2026/12/28/houthis-and-yemen-government-forces-trade-blame-over-deadly-market-strike/",
+      "title": "Yemeni government says Houthi missile killed 18 people in Taiz market",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/gulf/2026/12/28/houthis-and-yemen-government-forces-trade-blame-over-deadly-market-strike/",
+      "published": "2026-12-28T09:09:20+00:00",
+      "type": "missile",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 38.0962,
+        "lng": 46.2738
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "43af074494d8b3476746a0b66f531cbd",
+      "title": ". The second edition of the World Sports Summit, organised by the Dubai Sports Council, kicked off in Dubai on Monday, b...",
+      "source": "WAM News (RSS.app)",
+      "source_url": "https://www.instagram.com/p/DhfHQP-NAzC",
+      "published": "2026-12-28T08:50:36+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 25.2048,
+        "lng": 55.2708
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "50098d199cd908786123bd8e45c54b00",
+      "title": "#US President Donald Trump announces American forces had carried out a military strike against #Cuba, targeting what he describes as its offensive missile & drone program.  #KUNA",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2137450933852209290",
+      "published": "2026-12-28T07:29:00+00:00",
+      "type": "missile",
+      "status": "confirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "0176dac83d4373c708504b587c901a22",
+      "title": "#Kuwait's Public Authority for Manpower announces that a new ministerial decision has been issued setting requirements & standards for workers' accommodation in the private & oil sectors.  #KUNA",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2137449190649126937",
+      "published": "2026-12-28T07:22:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
+      "title": "Monday briefing: \u2018It doesn\u2019t feel like a ceasefire\u2019 \u2013 the reality of daily life in Gaza",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
+      "published": "2026-12-28T06:40:12+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Palestine",
+        "city": null,
+        "lat": 31.5017,
+        "lng": 34.4668
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "55bdb924e085deeb4c0a4a4ee53d9955",
+      "title": "#President_Donald_Trump: Export control act does \"serious damage\" to US-China relationship.  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2137413750218969368",
+      "published": "2026-12-28T05:02:00+00:00",
+      "type": "naval",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -62,28 +458,6 @@
       },
       "credibility": 95,
       "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/27/travel-chaos-grips-beirut-as-hezbollah-renews-blockades/",
-      "title": "Travel chaos grips Beirut as Hezbollah renews blockades",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/27/travel-chaos-grips-beirut-as-hezbollah-renews-blockades/",
-      "published": "2026-12-27T19:11:12+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Lebanon",
-        "city": null,
-        "lat": 33.8938,
-        "lng": 35.5018
-      },
-      "credibility": 85,
-      "is_government": false,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -201,174 +575,20 @@
       }
     },
     {
-      "id": "8d0b1d6e3f25015698f5bc4d09e0562f",
-      "title": "Ministry of Interior announced on Sunday the launch of a new electronic service through \"Sahel\" for reporting improper parking that obstructs vehicle movement.  #KUNA #KUWAIT",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2137232509507109177",
-      "published": "2026-12-27T17:01:00+00:00",
+      "id": "985fa8cf17ce9cb2f8bf6ba4c89e1c3a",
+      "title": "\u062e\u0644\u0627\u0644 \u0623\u0633\u0628\u0648\u0639.. \u0636\u0628\u0637 (24) \u0645\u062e\u0627\u0644\u0641\u064b\u0627 \u0644\u0646\u0638\u0627\u0645 \u0627\u0644\u0628\u064a\u0626\u0629 \u0641\u064a \u0639\u062f\u062f \u0645\u0646 \u0645\u0646\u0627\u0637\u0642 \u0627\u0644\u0645\u0645\u0644\u0643\u0629. @SFES_KSA @security_gov @BG994 @GDM_MOI #\u0644\u0623\u062c\u0644_\u0628\u064a\u0626\u0629_\u0645\u0633\u062a\u062f\u0627\u0645\u0629",
+      "source": "Saudi MOI (RSS.app)",
+      "source_url": "https://x.com/MOISaudiArabia/status/2137126359520415836",
+      "published": "2026-12-27T10:00:00+00:00",
       "type": "incident",
       "status": "confirmed",
       "location": {
-        "country": "Kuwait",
+        "country": null,
         "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
+        "lat": 29.0,
+        "lng": 48.0
       },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "1a6b2eae7bedd1be4460ef897f44918f",
-      "title": "Dubai hosts the World Sports Summit 2026 under the theme \u2018Uniting the World Through Sport\u2019. Organised by the Dubai Sports Council, the Summit takes place on 28 and 29 December 2026 at Madinat Jumeirah Arena, bringing together 2,200 sporting stars, decision-makers and influential figures representing more than 20 sports. The opening day will see the announcement of the results of the inaugural World Sports Cities Index. @DubaiSC I @WSS",
-      "source": "Dubai Media Office (RSS.app)",
-      "source_url": "https://x.com/DXBMediaOffice/status/2137204688034709596",
-      "published": "2026-12-27T15:11:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 25.2048,
-        "lng": 55.2708
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "da6792cef67186677ee3707394c7b4ff",
-      "title": "Hamdan bin Mohammed: The World Sports Summit 2026, organised by the Dubai Sports Council, begins tomorrow, bringing together more than 2,000 sports stars, leaders of sports federations and organisations, and experts from around the world, representing over 20 sports. The second edition will unveil the results of the first-ever World Sports Cities Index, which measures the performance of sports ecosystems across 50 cities worldwide. The summit embodies Dubai\u2019s vision of sport as a universal language that unites people, brings cultures closer together and opens up new opportunities for future generations. A warm welcome to all our guests joining us in Dubai for the World Sports Summit.",
-      "source": "Dubai Media Office (RSS.app)",
-      "source_url": "https://x.com/DXBMediaOffice/status/2137203772572971098",
-      "published": "2026-12-27T15:07:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 25.2048,
-        "lng": 55.2708
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "03ae35d303b8e1b2fb2bf3f7976cfac5",
-      "title": "Secretary-General of the Gulf Cooperation Council (#GCC) and #Egypt's Ambassador to #SaudiArabia discuss the strategic relations between the GCC and Egypt  #KUNA",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2137201833470812454",
-      "published": "2026-12-27T14:59:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Saudi Arabia",
-        "city": null,
-        "lat": 26.8206,
-        "lng": 30.8025
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/27/iran-to-allocate-nearly-13-of-public-budget-to-defence/",
-      "title": "Iran to raise defence spending so weapons can be produced 'around the clock'",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/27/iran-to-allocate-nearly-13-of-public-budget-to-defence/",
-      "published": "2026-12-27T13:57:37+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/uae/2026/12/27/dubai-opens-veterinary-centre-in-hatta-with-shelter-for-stray-camels/",
-      "title": "Dubai opens veterinary centre in Hatta with shelter for stray camels",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/uae/2026/12/27/dubai-opens-veterinary-centre-in-hatta-with-shelter-for-stray-camels/",
-      "published": "2026-12-27T12:29:39+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 25.2048,
-        "lng": 55.2708
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/27/israeli-shelling-damages-water-pumping-station-in-southern-syria-ministry-says/",
-      "title": "Israeli shelling damages water pumping station in southern Syria, ministry says",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/27/israeli-shelling-damages-water-pumping-station-in-southern-syria-ministry-says/",
-      "published": "2026-12-27T11:57:40+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "01daabed9850334f8ac6a493e080e706",
-      "title": "#Kuwait condemns the terrorist attack targeting a military patrol in the Republic of #Chad, which resulted in the death & injury of several armed forces personnel.  #KUNA",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2137154313424163157",
-      "published": "2026-12-27T11:51:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
-      },
-      "credibility": 95,
+      "credibility": 100,
       "is_government": true,
       "casualties": {
         "total": 0,
@@ -399,28 +619,6 @@
       }
     },
     {
-      "id": "985fa8cf17ce9cb2f8bf6ba4c89e1c3a",
-      "title": "\u062e\u0644\u0627\u0644 \u0623\u0633\u0628\u0648\u0639.. \u0636\u0628\u0637 (24) \u0645\u062e\u0627\u0644\u0641\u064b\u0627 \u0644\u0646\u0638\u0627\u0645 \u0627\u0644\u0628\u064a\u0626\u0629 \u0641\u064a \u0639\u062f\u062f \u0645\u0646 \u0645\u0646\u0627\u0637\u0642 \u0627\u0644\u0645\u0645\u0644\u0643\u0629. @SFES_KSA @security_gov @BG994 @GDM_MOI #\u0644\u0623\u062c\u0644_\u0628\u064a\u0626\u0629_\u0645\u0633\u062a\u062f\u0627\u0645\u0629",
-      "source": "Saudi MOI (RSS.app)",
-      "source_url": "https://x.com/MOISaudiArabia/status/2137126359520415836",
-      "published": "2026-12-27T10:00:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo#0",
       "title": "Beirut flights to resume after street protests stopped air travel",
       "source": "BBC Middle East",
@@ -435,28 +633,6 @@
         "lng": 35.5018
       },
       "credibility": 95,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/27/kataib-hezbollah-orders-fighters-to-stand-down-as-mediation-efforts-under-way-after-us-embassy-threat/",
-      "title": "Kataib Hezbollah orders fighters to stand down as mediation efforts under way after US embassy threat",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/27/kataib-hezbollah-orders-fighters-to-stand-down-as-mediation-efforts-under-way-after-us-embassy-threat/",
-      "published": "2026-12-27T08:56:17+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 85,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -531,50 +707,6 @@
       }
     },
     {
-      "id": "b308aa6172501d0c6c6bffca3abf82e3",
-      "title": "The United Arab Emirates has condemned in the strongest terms the Houthi group\u2019s targeting of the city of Riyadh in the ...",
-      "source": "WAM News (RSS.app)",
-      "source_url": "https://www.instagram.com/p/Dha94AltAJ0",
-      "published": "2026-12-26T18:11:41+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Saudi Arabia",
-        "city": null,
-        "lat": 24.7136,
-        "lng": 46.6753
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "506441abd94fb078f6a93d98049429f1",
-      "title": "The United Arab Emirates has strongly condemned the terrorist attack targeting a military patrol in the Republic of Chad...",
-      "source": "WAM News (RSS.app)",
-      "source_url": "https://www.instagram.com/p/Dha9ksztFHh",
-      "published": "2026-12-26T18:09:03+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
       "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
       "source": "The Guardian",
@@ -609,28 +741,6 @@
         "city": null,
         "lat": 31.5017,
         "lng": 34.4668
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
-      "title": "Alarm at US building new Jerusalem embassy on Palestinian land",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
-      "published": "2026-12-25T06:00:44+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.7683,
-        "lng": 35.2137
       },
       "credibility": 90,
       "is_government": false,
