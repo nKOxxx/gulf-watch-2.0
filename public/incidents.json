@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-29T13:43:01.399343+00:00",
-  "total_incidents": 53,
+  "generated_at": "2026-12-29T21:20:39.125561+00:00",
+  "total_incidents": 60,
   "incidents": [
     {
-      "id": "cffd32ca6d710e9a0d43cc89d3a7cb3a",
-      "title": "Dubai's Roads and Transport Authority (RTA) announces operating hours for all services during the 2027 New Year holiday, including Customer Happiness Centres, paid public parking, public buses, Dubai Metro and Dubai Tram, marine transport, and Service Provider Centres (vehicle testing).",
-      "source": "Dubai Media Office (RSS.app)",
-      "source_url": "https://x.com/DXBMediaOffice/status/2137905096973525387",
-      "published": "2026-12-29T13:34:00+00:00",
+      "id": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+      "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+      "published": "2026-12-29T21:16:47+00:00",
       "type": "incident",
-      "status": "confirmed",
+      "status": "unconfirmed",
       "location": {
-        "country": "UAE",
+        "country": "Palestine",
         "city": null,
-        "lat": 25.2048,
-        "lng": 55.2708
+        "lat": 31.5017,
+        "lng": 34.4668
       },
-      "credibility": 95,
-      "is_government": true,
+      "credibility": 90,
+      "is_government": false,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -25,18 +25,18 @@
       }
     },
     {
-      "id": "https://www.thenationalnews.com/news/uk/2026/12/29/syrian-mother-and-child-deportation-appeal-rejected-by-german-court/",
-      "title": "Syrian mother and child deportation appeal rejected by German court",
+      "id": "https://www.thenationalnews.com/news/mena/2026/12/29/iraqi-pm-meets-kataib-hezbollah-chief-in-bid-to-defuse-stand-off-with-government/",
+      "title": "Iraqi PM meets Kataib Hezbollah chief in bid to defuse stand-off with government",
       "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/uk/2026/12/29/syrian-mother-and-child-deportation-appeal-rejected-by-german-court/",
-      "published": "2026-12-29T13:23:32+00:00",
+      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/29/iraqi-pm-meets-kataib-hezbollah-chief-in-bid-to-defuse-stand-off-with-government/",
+      "published": "2026-12-29T20:57:43+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
-        "country": "Syria",
+        "country": "Iraq",
         "city": null,
-        "lat": 34.8021,
-        "lng": 38.9968
+        "lat": 33.2232,
+        "lng": 43.6793
       },
       "credibility": 85,
       "is_government": false,
@@ -47,11 +47,11 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1798543330",
-      "title": "Russian attacks kill three in Ukraine\u2019s Zaporizhzhia before prisoner swap",
+      "id": "https://www.aljazeera.com/?t=1798575409",
+      "title": "Why has Trump attacked Cuba now?",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss",
-      "published": "2026-12-29T13:11:16+00:00",
+      "source_url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
+      "published": "2026-12-29T20:42:46+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
@@ -69,15 +69,191 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1798545217",
-      "title": "Israeli former PM Bennett submits bill to designate Qatar as \u2018enemy state\u2019",
+      "id": "https://one.sightlinemg.com/defensenews/?p=89336",
+      "title": "DoD wants swarms of X-ray drones to detect nuclear bombs",
+      "source": "Defense News",
+      "source_url": "https://www.defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/",
+      "published": "2026-12-29T20:32:48+00:00",
+      "type": "explosion",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798570712",
+      "title": "Argentina raises price of \u2018golden passport\u2019 offering investors citizenship",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/29/israeli-former-pm-bennett-submits-bill-to-designate-qatar-as-enemy-state?traffic_source=rss",
-      "published": "2026-12-29T13:03:00+00:00",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
+      "published": "2026-12-29T20:10:37+00:00",
+      "type": "naval",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "381407df210b888226319026259b8da0",
+      "title": "\u062a\u0646\u0628\u064a\u0647 \u0632\u0627\u0644 \u0627\u0644\u062e\u0637\u0631 \u0639\u0646 \u0645\u0646\u0637\u0642\u0629 \u062c\u0627\u0632\u0627\u0646\u060c \u0644\u0633\u0644\u0627\u0645\u062a\u0643 \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u0641\u064a \u0627\u062a\u0628\u0627\u0639 \u062a\u0639\u0644\u064a\u0645\u0627\u062a #\u0627\u0644\u062f\u0641\u0627\u0639_\u0627\u0644\u0645\u062f\u0646\u064a \u0648\u062a\u062c\u0646\u0628 \u0627\u0644\u062a\u062c\u0645\u0647\u0631 \u0648\u0627\u0644\u062a\u0635\u0648\u064a\u0631 \u0646\u0647\u0627\u0626\u064a\u064b\u0627. \u0641\u064a \u062d\u0627\u0644\u0629 \u0627\u0644\u0637\u0648\u0627\u0631\u0626 \u0627\u062a\u0635\u0644 \u0628\u0627\u0644\u0631\u0642\u0645 (998). Alert: The danger has passed in Jazan Province. For your safety, continue following #CivilDefense instructions and avoid gathering and filming. In case of emergency, call (998).",
+      "source": "Saudi Civil Defense (RSS.app)",
+      "source_url": "https://x.com/SaudiDCD/status/2138003422263566407",
+      "published": "2026-12-29T20:05:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 100,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798574317",
+      "title": "\u2018Hands off Cuba\u2019: Protests continue over US air strikes",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss",
+      "published": "2026-12-29T20:01:36+00:00",
+      "type": "airstrike",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798560495",
+      "title": "MSF suspends South Sudan clinics after staff attacks",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
+      "published": "2026-12-29T20:01:23+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
-        "country": "Qatar",
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://breakingdefense.com/?p=102243",
+      "title": "When the Army\u2019s Next Generation C2 will go big: 2027 preview",
+      "source": "Breaking Defense",
+      "source_url": "https://breakingdefense.com/2026/12/when-the-armys-next-generation-c2-will-go-big-2027-preview/",
+      "published": "2026-12-29T20:00:00+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "cce6b89404606c90c56f4d728048e1b7",
+      "title": "\u062a\u0645 \u0625\u0637\u0644\u0627\u0642 \u0625\u0646\u0630\u0627\u0631 \u0645\u0646 \u0627\u0644\u0645\u0646\u0635\u0629 \u0627\u0644\u0648\u0637\u0646\u064a\u0629 \u0644\u0644\u0625\u0646\u0630\u0627\u0631 \u0627\u0644\u0645\u0628\u0643\u0631 \u0641\u064a \u062d\u0627\u0644\u0627\u062a \u0627\u0644\u0637\u0648\u0627\u0631\u0626 \u0641\u064a \u0645\u0646\u0637\u0642\u0629 \u062c\u0627\u0632\u0627\u0646 \u0644\u0644\u062a\u062d\u0630\u064a\u0631 \u0645\u0646 \u062e\u0637\u0631\u060c \u0627\u062a\u0628\u0639 \u0627\u0644\u0622\u062a\u064a: A warning has been issued by the National Early Warning Platform in Jazan Province to alert of a potential danger. Please follow the instructions below:",
+      "source": "Saudi Civil Defense (RSS.app)",
+      "source_url": "https://x.com/SaudiDCD/status/2138000387718422915",
+      "published": "2026-12-29T19:53:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 100,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798561556",
+      "title": "UN Security Council members spar over US strike on Cuba, international law",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+      "published": "2026-12-29T19:15:05+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798565286",
+      "title": "Israel joining UNICEF board despite killing over 20,000 children",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss",
+      "published": "2026-12-29T19:13:28+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
         "city": null,
         "lat": 31.0461,
         "lng": 34.8516
@@ -91,11 +267,11 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1798534406",
-      "title": "Avalanche kills four soldiers in Indian-administered Kashmir",
+      "id": "https://www.aljazeera.com/?t=1798570210",
+      "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/29/avalanche-kills-four-soldiers-in-indian-administered-kashmir?traffic_source=rss",
-      "published": "2026-12-29T13:01:13+00:00",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
+      "published": "2026-12-29T18:52:52+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
@@ -113,121 +289,11 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1798539533",
-      "title": "Lebanon\u2019s second airport brings optimism over potential economic boost",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/features/2026/12/29/lebanons-second-airport-brings-optimism-over-potential-economic-boost?traffic_source=rss",
-      "published": "2026-12-29T13:00:27+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Lebanon",
-        "city": null,
-        "lat": 33.8547,
-        "lng": 35.8623
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/29/iraq-pm-orders-pmfs-baghdad-belt-command-and-12th-brigade-to-split-from-iran-backed-nujaba-militia/",
-      "title": "Iraq PM moves to rein in second Iran-backed militia",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/29/iraq-pm-orders-pmfs-baghdad-belt-command-and-12th-brigade-to-split-from-iran-backed-nujaba-militia/",
-      "published": "2026-12-29T12:17:46+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798536696",
-      "title": "Why has Sudan\u2019s army accused Ethiopia of supporting rebel RSF?",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss",
-      "published": "2026-12-29T11:55:12+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "7563044ade27b5c4c79eadadf75692fe",
-      "title": "Mountain light and drone shows continue as part of the Hatta Festival, organised by Brand Dubai, the creative arm of the Government of Dubai Media Office, on the shores of Leem Lake under the #DubaiDestinations campaign. The festival features a total of 240 shows over 24 days and runs until 3 January 2027. #HattaWinter | #DubaiDestinations",
-      "source": "Dubai Media Office (RSS.app)",
-      "source_url": "https://x.com/DXBMediaOffice/status/2137879023581880449",
-      "published": "2026-12-29T11:50:00+00:00",
-      "type": "drone",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 25.2048,
-        "lng": 55.2708
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798537988",
-      "title": "In Miami, US strikes on Cuba draw mixed emotions",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions?traffic_source=rss",
-      "published": "2026-12-29T11:36:38+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "97f95975a5c95760c91bbe51e71c3351",
-      "title": "#Kuwait, represented by the Ministry of Electricity, Water and Renewable Energy, welcomes the fulfillment of the required ratification threshold for the World Water Organization (WWO) charter, paving the way for its entry into force  #KUNA",
+      "id": "207d51d4571abc1ec222db2935c361fb",
+      "title": "Kuwait\u2019s Cabinet transfers municipal projects to the Kuwait Investment Authority (KIA) and the Kuwait Direct Investment Promotion Authority (KDIPA) , reviews progress on education reform plan, condemns regional attacks, and notes GCC and World Government Summit invites.  #KUNA #KUWAIT #CABINET",
       "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2137872792225775956",
-      "published": "2026-12-29T11:26:00+00:00",
+      "source_url": "https://x.com/kuna_en/status/2137976426108240037",
+      "published": "2026-12-29T18:17:00+00:00",
       "type": "incident",
       "status": "confirmed",
       "location": {
@@ -245,18 +311,18 @@
       }
     },
     {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/29/lebanon-probes-beirut-blasts-as-doubts-grow-over-hezbollahs-shoe-factory-fire-account/",
-      "title": "Lebanon probes Beirut blasts as doubts grow over Hezbollah's shoe-factory fire account",
+      "id": "https://www.thenationalnews.com/news/us/2026/12/29/cuba-rejects-us-threats-and-has-absolutely-no-fear-of-them-un-ambassador-says/",
+      "title": "Cuba rejects US threats and has 'absolutely no fear of them', UN ambassador says",
       "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/29/lebanon-probes-beirut-blasts-as-doubts-grow-over-hezbollahs-shoe-factory-fire-account/",
-      "published": "2026-12-29T11:25:31+00:00",
-      "type": "explosion",
+      "source_url": "https://www.thenationalnews.com/news/us/2026/12/29/cuba-rejects-us-threats-and-has-absolutely-no-fear-of-them-un-ambassador-says/",
+      "published": "2026-12-29T18:04:32+00:00",
+      "type": "incident",
       "status": "unconfirmed",
       "location": {
-        "country": "Lebanon",
+        "country": null,
         "city": null,
-        "lat": 33.8938,
-        "lng": 35.5018
+        "lat": 29.0,
+        "lng": 48.0
       },
       "credibility": 85,
       "is_government": false,
@@ -267,11 +333,253 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1798543282",
-      "title": "Britain cannot support US strike on Cuba, Foreign Secretary says",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says?traffic_source=rss",
-      "published": "2026-12-29T11:23:03+00:00",
+      "id": "https://one.sightlinemg.com/defensenews/news/2026/12/29/trump-says-cuban-drones-had-a-lot-of-bite-experts-are-divided/",
+      "title": "Trump says Cuban drones \u2018had a lot of bite.\u2019 Experts are divided.",
+      "source": "Defense News",
+      "source_url": "https://www.defensenews.com/industry/techwatch/2026/12/29/trump-says-cuban-drones-had-a-lot-of-bite-experts-are-divided/",
+      "published": "2026-12-29T17:56:28+00:00",
+      "type": "drone",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/uae/2026/12/29/sheikh-mohammed-bin-rashid-visits-abu-dhabis-lulu-island/",
+      "title": "Lulu Island welcomes important visitor after opening to public",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/uae/2026/12/29/sheikh-mohammed-bin-rashid-visits-abu-dhabis-lulu-island/",
+      "published": "2026-12-29T17:51:22+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "0d5fc0b93a15133e6fcee0e88daad008",
+      "title": "Mansoor bin Mohammed: Today, we concluded the second edition of the World Sports Summit in Dubai, which saw more than 2,000 sporting stars, decision-makers and investors representing over 20 sports engage in 14 panel discussions on the future of global sport. The summit also saw the launch of the inaugural World Sports Cities Index, covering 50 cities worldwide, an important step towards strengthening the global sports ecosystem. In Dubai, we believe in the power of sport to unite people, create opportunities and inspire generations. Thank you to everyone who supported our vision and contributed to the summit\u2019s success. Together with our global partners, we will continue to shape a brighter",
+      "source": "Dubai Media Office (RSS.app)",
+      "source_url": "https://x.com/DXBMediaOffice/status/2137960686802399371",
+      "published": "2026-12-29T17:15:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 25.2048,
+        "lng": 55.2708
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "589577b31354ee6275c5af38b37bf328",
+      "title": "RT by @DXBMediaOffice: Today, we concluded the second edition of the World Sports Summit in Dubai, which saw more than 2,000 sporting stars, decision-makers and investors representing over 20 sports engage in 14 panel discussions on the future of global sport. The summit also saw the launch of the inaugural World Sports Cities Index, covering 50 cities worldwide, an important step towards strengthening the global sports ecosystem. In Dubai, we believe in the power of sport to unite people, create opportunities and inspire generations. Thank you to everyone who supported our vision and contributed to the summit\u2019s success. Together with our global partners, we will continue to shape a brighter",
+      "source": "Dubai Media Office (RSS.app)",
+      "source_url": "https://x.com/sheikhmansoor/status/2137959776013455401",
+      "published": "2026-12-29T17:11:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 25.2048,
+        "lng": 55.2708
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/mena/2026/12/29/israel-to-join-unicef-board-despite-grave-violations-against-children/",
+      "title": "Israel to join Unicef board despite 'grave violations' against children",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/29/israel-to-join-unicef-board-despite-grave-violations-against-children/",
+      "published": "2026-12-29T17:07:59+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.0461,
+        "lng": 34.8516
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/us/2026/12/29/pronunciation-of-words-nvidia-abdul-el-sayed/",
+      "title": "Abdul El-Sayed, Jensen Huang and Strait of Hormuz among most mispronounced names in 2026",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/us/2026/12/29/pronunciation-of-words-nvidia-abdul-el-sayed/",
+      "published": "2026-12-29T17:06:23+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 26.5,
+        "lng": 56.5
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://breakingdefense.com/?p=103182",
+      "title": "European navies expand drone fleets and autonomous units: 2027 preview",
+      "source": "Breaking Defense",
+      "source_url": "https://breakingdefense.com/2026/12/european-navies-expand-drone-fleets-and-autonomous-units-2027-preview/",
+      "published": "2026-12-29T17:00:00+00:00",
+      "type": "drone",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/mena/2026/12/29/iraq-sentences-15-more-isis-members-transferred-from-syria-to-life-in-jail/",
+      "title": "Iraq sentences 15 more ISIS members transferred from Syria to life in jail",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/29/iraq-sentences-15-more-isis-members-transferred-from-syria-to-life-in-jail/",
+      "published": "2026-12-29T16:58:51+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Syria",
+        "city": null,
+        "lat": 34.8021,
+        "lng": 38.9968
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "89bea5a32f57be3e261808bfa1033aad",
+      "title": "The Council of the Arab League adopts a resolution condemning recent Ethiopian attacks on #Sudan, while reiterating its absolute solidarity with #Sudan and its right to defend its sovereignty and territorial integrity  #KUNA",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2137948446002696680",
+      "published": "2026-12-29T16:26:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "efd9df850cfc9273698d5fb9dd5cb530",
+      "title": "Abu Dhabi Real Estate Centre (ADREC), an affiliate of the Department of Municipalities and Transport, and the Registrati...",
+      "source": "WAM News (RSS.app)",
+      "source_url": "https://www.instagram.com/p/DhieDCCt-E5",
+      "published": "2026-12-29T16:07:29+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 24.4539,
+        "lng": 54.3773
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "70ceedf7e664ad1a7d9de7cee5f24905",
+      "title": "Highlights from the final day of the World Sports Summit 2026 in Dubai.",
+      "source": "Dubai Media Office (RSS.app)",
+      "source_url": "https://x.com/DXBMediaOffice/status/2137940244179882089",
+      "published": "2026-12-29T15:54:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 25.2048,
+        "lng": 55.2708
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://one.sightlinemg.com/defensenews/?p=89323",
+      "title": "Bangladesh turns to China for fighter jets to modernize its Air Force",
+      "source": "Defense News",
+      "source_url": "https://www.defensenews.com/global/asia-pacific/2026/12/29/bangladesh-turns-to-china-for-fighter-jets-to-modernize-its-air-force/",
+      "published": "2026-12-29T15:30:53+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
@@ -289,18 +597,128 @@
       }
     },
     {
-      "id": "3b6520aa5a2f501d715ade699686ed9f",
-      "title": "Closures of Roads Leading to Burj Khalifa During Dubai\u2019s New Year\u2019s Eve Celebrations From 4:00 PM - Al Asayel St. - Sheikh Mohammed Bin Rashid Blvd. - Burj Khalifa St. - Financial Centre St. Lower Deck - Al Mustaqbal St. (between Financial Centre St. and Trade Centre St.) From 8:00 PM - Al Sukook St. From 9:00 PM - Financial Centre St. Upper Deck From 11:00 PM - Sheikh Zayed Rd. (between Al Meydan St. intersection and Trade Centre Interchange) #MyDubaiNewYear",
-      "source": "Dubai Media Office (RSS.app)",
-      "source_url": "https://x.com/DXBMediaOffice/status/2137853659690201405",
-      "published": "2026-12-29T10:10:00+00:00",
+      "id": "e1c4768e306ad4caf4bb88ecf0930295",
+      "title": "#Kuwait witnessed many local events throughout 2026 including a cabinet reshuffle and the military hostilities after attacks by Israeli occupation and the #US on Iran (A report about local events in Kuwait throughout 2026)  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2137930809377976731",
+      "published": "2026-12-29T15:16:00+00:00",
       "type": "incident",
       "status": "confirmed",
       "location": {
-        "country": "UAE",
+        "country": "Kuwait",
         "city": null,
-        "lat": 25.2048,
-        "lng": 55.2708
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "4e298f7bbdb1412d4aa7ae987f11f8be",
+      "title": "#Kuwait's Deputy Minister of Foreign Affairs Ambassador Hamad Al-Mashaan reiterates his country's full support for #Sudan's sovereignty, unity, independence and territorial integrity  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2137925644939895105",
+      "published": "2026-12-29T14:56:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://one.sightlinemg.com/defensenews/?p=89313",
+      "title": "The South China Sea cauldron threatens to boil over",
+      "source": "Defense News",
+      "source_url": "https://www.defensenews.com/opinion/2026/12/29/the-south-china-sea-cauldron-threatens-to-boil-over/",
+      "published": "2026-12-29T14:08:08+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "a1b2b46893dde5f24d3a7242746ea872",
+      "title": "#Saudi Arabia warns that it would continue to resolutely defend its security, citizens and residents on its territory, and repel missile and drone attacks targeting civilians, civilian objects and economic facilities and threatening maritime navigation and global energy supplies  #KUNA",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2137912946772603222",
+      "published": "2026-12-29T14:05:00+00:00",
+      "type": "missile",
+      "status": "confirmed",
+      "location": {
+        "country": "Saudi Arabia",
+        "city": null,
+        "lat": 23.8859,
+        "lng": 45.0792
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://breakingdefense.com/?p=103439",
+      "title": "Navy gears up to advance MUSV integration with rest of the fleet: 2027 preview",
+      "source": "Breaking Defense",
+      "source_url": "https://breakingdefense.com/2026/12/navy-gears-up-to-advance-musv-integration-with-rest-of-the-fleet-2027-preview/",
+      "published": "2026-12-29T14:00:00+00:00",
+      "type": "naval",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "15b3b28f8ad8bcb7a623103640532282",
+      "title": "Charg\u00e9 d'Affaires of the Afghan Embassy in #Kuwait Mawlawi Mohammad Shafiq Khateeb says #Kuwait enjoys an honorable charitable and humanitarian history and stands by the Afghan people under various difficult circumstances  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2137908790288699693",
+      "published": "2026-12-29T13:49:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
       },
       "credibility": 95,
       "is_government": true,
@@ -345,138 +763,6 @@
         "city": null,
         "lat": 31.5017,
         "lng": 34.4668
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "8903cf94b25fe4468b3ca9e5ea954215",
-      "title": "#Russia's Federal Security Service (FSB) arrests a Russian cybersecurity firm chief over alleged cooperation with #Ukraine's security service  #KUNA",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2137842387930026090",
-      "published": "2026-12-29T09:25:00+00:00",
-      "type": "cyber",
-      "status": "confirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "746f3a6ffeba7c709b02b5f5d1c6e99d",
-      "title": "Governor of #Yemen's Al-Mahra inaugurates a specialized clinic for retinal diseases, surgery & cataract treatment at Al-Ghaydah Central Hospital, with support & funding from #Kuwait Specialized Eye Center  #KUNA",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2137830134073696479",
-      "published": "2026-12-29T08:36:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 15.5527,
-        "lng": 48.5164
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "37fc5b47494d970ab7f484a91176ba1d",
-      "title": "#Kuwait's oil price up 98 cents to USD 74.61 pb",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2137829155764920667",
-      "published": "2026-12-29T08:32:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "cb9037ffcc5a2c1e981d869e49a1d28b",
-      "title": "Pres. #Putin blames Russian missile violating Finnish airspace on technical glitch  #KUNA #KUWAIT",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2137767557402599834",
-      "published": "2026-12-29T04:27:00+00:00",
-      "type": "missile",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "e9eaef4dd1ac628855b7a561f7f4b924",
-      "title": "#Canada, #Mexico, #Brazil oppose further military action against #Cuba  #KUNA #KUWAIT",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2137767333288407326",
-      "published": "2026-12-29T04:27:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "d43ce3f97138f8b05ac8d9e24592737c",
-      "title": "Saudi, Turkish, Syrian FMs discuss regional developments  #KUNA #KUWAIT",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2137726978039910420",
-      "published": "2026-12-29T01:46:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Saudi Arabia",
-        "city": null,
-        "lat": 34.8021,
-        "lng": 38.9968
       },
       "credibility": 95,
       "is_government": true,
@@ -773,28 +1059,6 @@
       }
     },
     {
-      "id": "https://one.sightlinemg.com/defensenews/news/2026/12/28/trump-hegseth-post-about-cuba-strikes/",
-      "title": "Trump, Hegseth post about Cuba strikes",
-      "source": "Defense News",
-      "source_url": "https://www.defensenews.com/video/2026/12/28/trump-hegseth-post-about-cuba-strikes/",
-      "published": "2026-12-28T14:49:02+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://breakingdefense.com/?p=104023",
       "title": "From congressional investigations to a new drone command: 2027 preview",
       "source": "Breaking Defense",
@@ -809,50 +1073,6 @@
         "lng": 48.0
       },
       "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://one.sightlinemg.com/defensenews/news/2026/12/28/blasts-heard-in-havana-as-us-strikes-cuba/",
-      "title": "Blasts heard in Havana as US strikes Cuba",
-      "source": "Defense News",
-      "source_url": "https://www.defensenews.com/video/2026/12/28/blasts-heard-in-havana-as-us-strikes-cuba/",
-      "published": "2026-12-28T13:44:43+00:00",
-      "type": "explosion",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://one.sightlinemg.com/defensenews/?p=89269",
-      "title": "Inside the Pringles-fueled weekend sprints feeding Europe\u2019s defense tech",
-      "source": "Defense News",
-      "source_url": "https://www.defensenews.com/global/europe/2026/12/28/inside-the-pringles-fueled-weekend-sprints-feeding-europes-defense-tech/",
-      "published": "2026-12-28T13:14:30+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -895,28 +1115,6 @@
         "city": null,
         "lat": 31.0461,
         "lng": 34.8516
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://one.sightlinemg.com/defensenews/?p=89260",
-      "title": "Trump says US hit military targets in Cuba",
-      "source": "Defense News",
-      "source_url": "https://www.defensenews.com/global/the-americas/2026/12/28/trump-says-us-hit-military-targets-in-cuba/",
-      "published": "2026-12-28T10:10:20+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
       },
       "credibility": 90,
       "is_government": false,
@@ -1115,50 +1313,6 @@
         "city": null,
         "lat": 33.8938,
         "lng": 35.5018
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo#0",
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "source": "BBC Middle East",
-      "source_url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T19:03:59+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 95,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-      "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-      "published": "2026-12-26T16:23:08+00:00",
-      "type": "drone",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 38.0962,
-        "lng": 46.2738
       },
       "credibility": 90,
       "is_government": false,
