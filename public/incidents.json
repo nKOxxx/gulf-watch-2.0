@@ -1,23 +1,419 @@
 {
-  "generated_at": "2026-12-29T04:43:01.892520+00:00",
-  "total_incidents": 52,
+  "generated_at": "2026-12-29T13:43:01.399343+00:00",
+  "total_incidents": 53,
   "incidents": [
     {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/28/live-iran-war-trump-total-control-hormuz/",
-      "title": "Iran war latest: Trump says Tehran is in its \u2018final period\u2019",
+      "id": "cffd32ca6d710e9a0d43cc89d3a7cb3a",
+      "title": "Dubai's Roads and Transport Authority (RTA) announces operating hours for all services during the 2027 New Year holiday, including Customer Happiness Centres, paid public parking, public buses, Dubai Metro and Dubai Tram, marine transport, and Service Provider Centres (vehicle testing).",
+      "source": "Dubai Media Office (RSS.app)",
+      "source_url": "https://x.com/DXBMediaOffice/status/2137905096973525387",
+      "published": "2026-12-29T13:34:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 25.2048,
+        "lng": 55.2708
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/uk/2026/12/29/syrian-mother-and-child-deportation-appeal-rejected-by-german-court/",
+      "title": "Syrian mother and child deportation appeal rejected by German court",
       "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/28/live-iran-war-trump-total-control-hormuz/",
-      "published": "2026-12-29T04:40:51+00:00",
+      "source_url": "https://www.thenationalnews.com/news/uk/2026/12/29/syrian-mother-and-child-deportation-appeal-rejected-by-german-court/",
+      "published": "2026-12-29T13:23:32+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Syria",
+        "city": null,
+        "lat": 34.8021,
+        "lng": 38.9968
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798543330",
+      "title": "Russian attacks kill three in Ukraine\u2019s Zaporizhzhia before prisoner swap",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss",
+      "published": "2026-12-29T13:11:16+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798545217",
+      "title": "Israeli former PM Bennett submits bill to designate Qatar as \u2018enemy state\u2019",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/israeli-former-pm-bennett-submits-bill-to-designate-qatar-as-enemy-state?traffic_source=rss",
+      "published": "2026-12-29T13:03:00+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Qatar",
+        "city": null,
+        "lat": 31.0461,
+        "lng": 34.8516
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798534406",
+      "title": "Avalanche kills four soldiers in Indian-administered Kashmir",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/avalanche-kills-four-soldiers-in-indian-administered-kashmir?traffic_source=rss",
+      "published": "2026-12-29T13:01:13+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798539533",
+      "title": "Lebanon\u2019s second airport brings optimism over potential economic boost",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/features/2026/12/29/lebanons-second-airport-brings-optimism-over-potential-economic-boost?traffic_source=rss",
+      "published": "2026-12-29T13:00:27+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Lebanon",
+        "city": null,
+        "lat": 33.8547,
+        "lng": 35.8623
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/mena/2026/12/29/iraq-pm-orders-pmfs-baghdad-belt-command-and-12th-brigade-to-split-from-iran-backed-nujaba-militia/",
+      "title": "Iraq PM moves to rein in second Iran-backed militia",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/29/iraq-pm-orders-pmfs-baghdad-belt-command-and-12th-brigade-to-split-from-iran-backed-nujaba-militia/",
+      "published": "2026-12-29T12:17:46+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
         "country": "Iran",
         "city": null,
-        "lat": 35.6892,
-        "lng": 51.389
+        "lat": 32.4279,
+        "lng": 53.688
       },
       "credibility": 85,
       "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798536696",
+      "title": "Why has Sudan\u2019s army accused Ethiopia of supporting rebel RSF?",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss",
+      "published": "2026-12-29T11:55:12+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "7563044ade27b5c4c79eadadf75692fe",
+      "title": "Mountain light and drone shows continue as part of the Hatta Festival, organised by Brand Dubai, the creative arm of the Government of Dubai Media Office, on the shores of Leem Lake under the #DubaiDestinations campaign. The festival features a total of 240 shows over 24 days and runs until 3 January 2027. #HattaWinter | #DubaiDestinations",
+      "source": "Dubai Media Office (RSS.app)",
+      "source_url": "https://x.com/DXBMediaOffice/status/2137879023581880449",
+      "published": "2026-12-29T11:50:00+00:00",
+      "type": "drone",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 25.2048,
+        "lng": 55.2708
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798537988",
+      "title": "In Miami, US strikes on Cuba draw mixed emotions",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions?traffic_source=rss",
+      "published": "2026-12-29T11:36:38+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "97f95975a5c95760c91bbe51e71c3351",
+      "title": "#Kuwait, represented by the Ministry of Electricity, Water and Renewable Energy, welcomes the fulfillment of the required ratification threshold for the World Water Organization (WWO) charter, paving the way for its entry into force  #KUNA",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2137872792225775956",
+      "published": "2026-12-29T11:26:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/mena/2026/12/29/lebanon-probes-beirut-blasts-as-doubts-grow-over-hezbollahs-shoe-factory-fire-account/",
+      "title": "Lebanon probes Beirut blasts as doubts grow over Hezbollah's shoe-factory fire account",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/29/lebanon-probes-beirut-blasts-as-doubts-grow-over-hezbollahs-shoe-factory-fire-account/",
+      "published": "2026-12-29T11:25:31+00:00",
+      "type": "explosion",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Lebanon",
+        "city": null,
+        "lat": 33.8938,
+        "lng": 35.5018
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798543282",
+      "title": "Britain cannot support US strike on Cuba, Foreign Secretary says",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says?traffic_source=rss",
+      "published": "2026-12-29T11:23:03+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "3b6520aa5a2f501d715ade699686ed9f",
+      "title": "Closures of Roads Leading to Burj Khalifa During Dubai\u2019s New Year\u2019s Eve Celebrations From 4:00 PM - Al Asayel St. - Sheikh Mohammed Bin Rashid Blvd. - Burj Khalifa St. - Financial Centre St. Lower Deck - Al Mustaqbal St. (between Financial Centre St. and Trade Centre St.) From 8:00 PM - Al Sukook St. From 9:00 PM - Financial Centre St. Upper Deck From 11:00 PM - Sheikh Zayed Rd. (between Al Meydan St. intersection and Trade Centre Interchange) #MyDubaiNewYear",
+      "source": "Dubai Media Office (RSS.app)",
+      "source_url": "https://x.com/DXBMediaOffice/status/2137853659690201405",
+      "published": "2026-12-29T10:10:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 25.2048,
+        "lng": 55.2708
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "eb039626feebaadd94f1527e0c47cf6c",
+      "title": "British journalist Simon Tisdall says Trump is seeking to expand US power in the Western Hemisphere and advance American commercial interests, while diverting attention from his failure in Iran.",
+      "source": "Mehr News (RSS.app)",
+      "source_url": "https://x.com/MehrnewsCom/status/2137850495775498618",
+      "published": "2026-12-29T09:57:00+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Lebanon",
+        "city": null,
+        "lat": 33.5631,
+        "lng": 35.3689
+      },
+      "credibility": 70,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "5040ca1ee03ffc8d8bc348de535b5172",
+      "title": ". Five UAE humanitarian aid convoys comprising 43 trucks entered the Gaza Strip through the Rafah crossing this week as ...",
+      "source": "WAM News (RSS.app)",
+      "source_url": "https://www.instagram.com/p/Dhhvo-KIhxB",
+      "published": "2026-12-29T09:29:54+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Palestine",
+        "city": null,
+        "lat": 31.5017,
+        "lng": 34.4668
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "8903cf94b25fe4468b3ca9e5ea954215",
+      "title": "#Russia's Federal Security Service (FSB) arrests a Russian cybersecurity firm chief over alleged cooperation with #Ukraine's security service  #KUNA",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2137842387930026090",
+      "published": "2026-12-29T09:25:00+00:00",
+      "type": "cyber",
+      "status": "confirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "746f3a6ffeba7c709b02b5f5d1c6e99d",
+      "title": "Governor of #Yemen's Al-Mahra inaugurates a specialized clinic for retinal diseases, surgery & cataract treatment at Al-Ghaydah Central Hospital, with support & funding from #Kuwait Specialized Eye Center  #KUNA",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2137830134073696479",
+      "published": "2026-12-29T08:36:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 15.5527,
+        "lng": 48.5164
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "37fc5b47494d970ab7f484a91176ba1d",
+      "title": "#Kuwait's oil price up 98 cents to USD 74.61 pb",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2137829155764920667",
+      "published": "2026-12-29T08:32:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -69,160 +465,6 @@
       }
     },
     {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/29/fight-to-disarm-irans-proxies-nears-climax-across-middle-east/",
-      "title": "Iran's proxies face year of reckoning as disarmament push gathers pace",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/29/fight-to-disarm-irans-proxies-nears-climax-across-middle-east/",
-      "published": "2026-12-29T04:00:00+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/opinion/comment/2026/12/29/robots-that-go-into-danger-zones-first-are-a-more-pertinent-engineering-challenge/",
-      "title": "Robots that go into danger zones first are a more pertinent engineering challenge",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/opinion/comment/2026/12/29/robots-that-go-into-danger-zones-first-are-a-more-pertinent-engineering-challenge/",
-      "published": "2026-12-29T04:00:00+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/29/egyptian-and-syrian-foreign-ministers-meet-in-damascus-as-ties-warm/",
-      "title": "Egyptian and Syrian foreign ministers meet in Damascus as ties warm",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/29/egyptian-and-syrian-foreign-ministers-meet-in-damascus-as-ties-warm/",
-      "published": "2026-12-29T03:59:12+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Syria",
-        "city": null,
-        "lat": 33.5138,
-        "lng": 36.2765
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/opinion/editorial/2026/12/29/dubais-world-sports-summit-puts-global-unity-centre-stage/",
-      "title": "Dubai\u2019s World Sports Summit puts global unity centre stage",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/opinion/editorial/2026/12/29/dubais-world-sports-summit-puts-global-unity-centre-stage/",
-      "published": "2026-12-29T03:00:00+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 25.2048,
-        "lng": 55.2708
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798503703",
-      "title": "Asia\u2019s stock markets climb, shrugging off US strikes on Cuba",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
-      "published": "2026-12-29T02:30:44+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798509241",
-      "title": "Eastern Libya\u2019s new military commander Saddam Haftar takes oath",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss",
-      "published": "2026-12-29T01:57:06+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798499694",
-      "title": "What does the US stand to gain from attacking Cuba?",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss",
-      "published": "2026-12-29T01:54:56+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "d43ce3f97138f8b05ac8d9e24592737c",
       "title": "Saudi, Turkish, Syrian FMs discuss regional developments  #KUNA #KUWAIT",
       "source": "KUNA Kuwait (RSS.app)",
@@ -238,94 +480,6 @@
       },
       "credibility": 95,
       "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "7cd6c7a521e6e0020fe31da68340af6a",
-      "title": "#Yemeni_Army neutralize 872 Houthi militants  #KUNA #KUWAIT",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2137726810544640389",
-      "published": "2026-12-29T01:46:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 15.5527,
-        "lng": 48.5164
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "a0d707aafc38206f207cd48b95f776ec",
-      "title": "#US_forces destroy Iranian sea drone attempting to lay mines in #Strait_of_Hormuz  #KUNA #KUWAIT",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2137726621003952563",
-      "published": "2026-12-29T01:45:00+00:00",
-      "type": "drone",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798462734",
-      "title": "Morocco\u2019s Israel ties face public opposition over Gaza war",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
-      "published": "2026-12-29T00:11:14+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Palestine",
-        "city": null,
-        "lat": 31.5017,
-        "lng": 34.4668
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798502803",
-      "title": "Why did the US attack Cuba?",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss",
-      "published": "2026-12-29T00:09:28+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -443,28 +597,6 @@
       }
     },
     {
-      "id": "68f2ad25a98850a5b1e460ca7c2e45ab",
-      "title": "The Kuwait Teachers Society (KTS) and the Arab Centre for Educational Research for the Gulf States inked a cooperation protocol to strengthen research partnerships, exchange expertise and develop teachers' professional and research skills.  #KUNA #KUWAIT",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2137615161389175141",
-      "published": "2026-12-28T18:22:00+00:00",
-      "type": "naval",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://breakingdefense.com/?p=104452",
       "title": "F-35 fighters and small diameter bombs: Here\u2019s how the US says it struck a weapons facility in Cuba",
       "source": "Breaking Defense",
@@ -531,50 +663,6 @@
       }
     },
     {
-      "id": "e03671a8fc9f3eb9bd45df91c731d35b",
-      "title": "Dubai ranks fourth worldwide for the number of major international sporting events hosted, according to the inaugural World Sports Cities Index released by the World Sports Summit. The emirate hosts major championships and events spanning 13 sports and is home to 10 major international sports organisations, including the global headquarters of the International Cricket Council, reflecting its growing role in the global sports sector. @DubaiSC I @WSS",
-      "source": "Dubai Media Office (RSS.app)",
-      "source_url": "https://x.com/DXBMediaOffice/status/2137598304070533159",
-      "published": "2026-12-28T17:15:00+00:00",
-      "type": "naval",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 25.2048,
-        "lng": 55.2708
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "fc9bd548fb69c351c83de8a9e860c172",
-      "title": "The World Sports Summit, organised annually in Dubai by the Dubai Sports Council, announces the results of the inaugural \u2018World Sports Cities Index\u2019 report. The results were unveiled on the opening day of the Summit at Madinat Jumeirah in Dubai. The British capital, London, topped the overall Index, followed by Budapest in second place, Paris in third, Doha in fourth and Melbourne in fifth.  @DubaiSC I @WSS",
-      "source": "Dubai Media Office (RSS.app)",
-      "source_url": "https://x.com/DXBMediaOffice/status/2137594881912791240",
-      "published": "2026-12-28T17:01:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 25.2048,
-        "lng": 55.2708
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://breakingdefense.com/?p=103525",
       "title": "Middle East conflicts, potential F-35 deals, and defense expos: 2027 preview",
       "source": "Breaking Defense",
@@ -590,28 +678,6 @@
       },
       "credibility": 85,
       "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "637a61a93ae040992b92f8725a222171",
-      "title": "Highlights from the first day of the World Sports Summit 2026, organised by the Dubai Sports Council at Madinat Jumeirah in Dubai, bringing together prominent leaders, decision-makers and sports stars from around the world to discuss key transformations shaping the sports sector and explore its future. @DubaiSC I @WSS",
-      "source": "Dubai Media Office (RSS.app)",
-      "source_url": "https://x.com/DXBMediaOffice/status/2137588181692543097",
-      "published": "2026-12-28T16:35:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 25.2048,
-        "lng": 55.2708
-      },
-      "credibility": 95,
-      "is_government": true,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -677,28 +743,6 @@
         "lng": 55.2708
       },
       "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "c368957313e347c45cc414a5d713ea18",
-      "title": "Dubai welcomes 2027 with 42 fireworks displays Key locations 1. Burj Khalifa 2. Dubai Frame \u2013 Zabeel Park 3. Dubai Festival City 4. Global Village 5. Palm Jumeirah 6. Bluewaters and JBR 7. Madinat Jumeirah and the surrounding Burj Al Arab area 8. One&Only Royal Mirage 9. Kite Beach 10. Four Seasons Resort 11. J1 Beach \u2013 La Mer 12. Bvlgari Resort Dubai 13. Nikki Beach Resort & Spa 14. Jebel Ali Beach 15. Dubai Parks and Resorts 16. Dubai International Stadium \u2013 Dubai Sports City 17. Address Montgomerie Dubai 18. Trump International Golf Club Dubai 19. Arabian Ranches 20. Town Square \u2013 Nshama 21. Bab Al Shams Desert Resort 22. Al Marmoom Oasis 23. Hatta \u2013 Near the Hatta Sign #MyDubaiNewYear",
-      "source": "Dubai Media Office (RSS.app)",
-      "source_url": "https://x.com/DXBMediaOffice/status/2137561777328066819",
-      "published": "2026-12-28T14:50:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 25.2048,
-        "lng": 55.2708
-      },
-      "credibility": 95,
       "is_government": true,
       "casualties": {
         "total": 0,
@@ -1115,28 +1159,6 @@
         "city": null,
         "lat": 38.0962,
         "lng": 46.2738
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.theguardian.com/commentisfree/2026/dec/26/dreamed-escaping-gaza-study-uk-potential-young-palestinians",
-      "title": "I dreamed of escaping Gaza to study in the UK. Now my success will show the potential of young Palestinians | Hassan Abo Qamar",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/commentisfree/2026/dec/26/dreamed-escaping-gaza-study-uk-potential-young-palestinians",
-      "published": "2026-12-26T07:00:16+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Palestine",
-        "city": null,
-        "lat": 31.5017,
-        "lng": 34.4668
       },
       "credibility": 90,
       "is_government": false,
