@@ -1,7 +1,293 @@
 {
-  "generated_at": "2026-12-30T23:46:51.345606+00:00",
-  "total_incidents": 52,
+  "generated_at": "2026-12-31T06:51:24.138599+00:00",
+  "total_incidents": 49,
   "incidents": [
+    {
+      "id": "https://www.aljazeera.com/?t=1798698138",
+      "title": "Brazil\u2019s president dismisses US claims about Cuba\u2019s drone programme",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss",
+      "published": "2026-12-31T06:24:18+00:00",
+      "type": "drone",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/gulf/2026/12/31/iraq-pm-welcomes-iran-backed-groups-pledge-to-surrender-weapons-to-state/",
+      "title": "Iraq PM welcomes Iran-backed groups\u2019 pledge to surrender weapons to state",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/gulf/2026/12/31/iraq-pm-welcomes-iran-backed-groups-pledge-to-surrender-weapons-to-state/",
+      "published": "2026-12-31T06:04:35+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/31/israel-strikes-hezbollah-weapons-shipment-flydubai-co-pilot-faces-trial-and-uae-welcomes-2027/",
+      "title": "Israel strikes Hezbollah weapons shipment, flydubai co-pilot faces trial and UAE welcomes 2027",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/31/israel-strikes-hezbollah-weapons-shipment-flydubai-co-pilot-faces-trial-and-uae-welcomes-2027/",
+      "published": "2026-12-31T05:32:52+00:00",
+      "type": "naval",
+      "status": "unconfirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 25.2048,
+        "lng": 55.2708
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.theguardian.com/world/2026/dec/31/trump-iran-us-president-timeline",
+      "title": "\u201851 years\u2019 of US-Iran tension: why Trump\u2019s timeline has shifted",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/31/trump-iran-us-president-timeline",
+      "published": "2026-12-31T05:00:40+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/us/2026/12/31/from-gaza-to-mexico-palestinians-build-new-lives-after-fleeing-war/",
+      "title": "From Gaza to Mexico: Palestinians build new lives after fleeing war",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/us/2026/12/31/from-gaza-to-mexico-palestinians-build-new-lives-after-fleeing-war/",
+      "published": "2026-12-31T05:00:00+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Palestine",
+        "city": null,
+        "lat": 31.5017,
+        "lng": 34.4668
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/gulf/2026/12/31/iran-holds-funerals-for-two-scientists-it-claims-israel-assassinated/",
+      "title": "Iran holds funerals for two scientists it claims Israel assassinated",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/gulf/2026/12/31/iran-holds-funerals-for-two-scientists-it-claims-israel-assassinated/",
+      "published": "2026-12-31T04:55:00+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798646706",
+      "title": "Starting from nothing: How displaced Yemenis are rebuilding their lives",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives?traffic_source=rss",
+      "published": "2026-12-31T04:28:35+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 15.5527,
+        "lng": 48.5164
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "f5d8688cd8a28c63a295666ae9836fae",
+      "title": "US Treasury sanctions over 319 Iran-linked targets since August  #KUNA",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2138479586266497242",
+      "published": "2026-12-31T03:37:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798685769",
+      "title": "Israeli president condemns racist attacks against Arab minority",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
+      "published": "2026-12-31T03:05:58+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.0461,
+        "lng": 34.8516
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798672148",
+      "title": "Guterres praises UNIFIL mission in Lebanon as peacekeepers\u2019 mandate ends",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
+      "published": "2026-12-31T03:03:33+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Lebanon",
+        "city": null,
+        "lat": 33.8547,
+        "lng": 35.8623
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+      "title": "Trump reportedly mulling new attacks on Iran",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+      "published": "2026-12-31T02:29:02+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.defensenews.com/news/2026/12/30/us-strike-on-cuba-gives-russia-justification-for-war-in-ukraine-former-us-ambassador-says/",
+      "title": "US strike on Cuba gives Russia justification for war in Ukraine, former US ambassador says",
+      "source": "Defense News",
+      "source_url": "https://www.defensenews.com/global/2026/12/30/us-strike-on-cuba-gives-russia-justification-for-war-in-ukraine-former-us-ambassador-says/",
+      "published": "2026-12-31T01:47:56+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "cc23986f3867899d728462860ec65daf",
+      "title": "The Coalition to Support Legitimacy in Yemen announced that the air defense forces had intercepted and destroyed a ballistic missile launched by the terrorist Houthi militia toward the Riyadh Region.  #KUNA",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2138438381570785391",
+      "published": "2026-12-31T00:53:00+00:00",
+      "type": "missile",
+      "status": "confirmed",
+      "location": {
+        "country": "Saudi Arabia",
+        "city": null,
+        "lat": 24.7136,
+        "lng": 46.6753
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
     {
       "id": "3e6f0afc64718afedfc139b97bfd15a8",
       "title": "\u062a\u0646\u0628\u064a\u0647 \u0632\u0627\u0644 \u0627\u0644\u062e\u0637\u0631 \u0639\u0646 \u0645\u062f\u064a\u0646\u0629 \u0627\u0644\u0631\u064a\u0627\u0636\u060c \u0644\u0633\u0644\u0627\u0645\u062a\u0643 \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u0641\u064a \u0627\u062a\u0628\u0627\u0639 \u062a\u0639\u0644\u064a\u0645\u0627\u062a #\u0627\u0644\u062f\u0641\u0627\u0639_\u0627\u0644\u0645\u062f\u0646\u064a \u0648\u062a\u062c\u0646\u0628 \u0627\u0644\u062a\u062c\u0645\u0647\u0631 \u0648\u0627\u0644\u062a\u0635\u0648\u064a\u0631 \u0646\u0647\u0627\u0626\u064a\u064b\u0627. \u0641\u064a \u062d\u0627\u0644\u0629 \u0627\u0644\u0637\u0648\u0627\u0631\u0626 \u0627\u062a\u0635\u0644 \u0628\u0627\u0644\u0631\u0642\u0645 (911). Alert: The danger has passed in Riyadh City. For your safety, continue following #CivilDefense instructions and avoid gathering and filming. In case of emergency, call (911).",
@@ -40,28 +326,6 @@
       },
       "credibility": 100,
       "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798654043",
-      "title": "How are Cubans reacting to the US attack on Havana?",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
-      "published": "2026-12-30T22:42:02+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -157,28 +421,6 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1798665344",
-      "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
-      "published": "2026-12-30T21:48:32+00:00",
-      "type": "drone",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "ef1c28e49e3f616bf6096143ae822ab8",
       "title": "#Yemeni government condemns Houthi missile strike on #Taiz  #KUNA #KUWAIT",
       "source": "KUNA Kuwait (RSS.app)",
@@ -216,116 +458,6 @@
       },
       "credibility": 95,
       "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798659947",
-      "title": "\u2018A sad, sick joke\u2019: Schumer picks pro-Israel Fetterman for top Senate panel",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
-      "published": "2026-12-30T21:02:50+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798662395",
-      "title": "Will the US strike on Cuba bolster China\u2019s claim on Taiwan?",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
-      "published": "2026-12-30T21:00:10+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798658522",
-      "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
-      "published": "2026-12-30T20:55:39+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798654361",
-      "title": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss",
-      "published": "2026-12-30T20:41:40+00:00",
-      "type": "drone",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798657302",
-      "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
-      "published": "2026-12-30T20:40:36+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Lebanon",
-        "city": null,
-        "lat": 34.4346,
-        "lng": 35.8362
-      },
-      "credibility": 90,
-      "is_government": false,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -411,28 +543,6 @@
         "city": null,
         "lat": 29.0,
         "lng": 48.0
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/30/gianni-infantino-urged-to-step-in-over-anti-arab-football-chants-in-israel/",
-      "title": "Gianni Infantino urged to step in over anti-Arab football chants in Israel",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/30/gianni-infantino-urged-to-step-in-over-anti-arab-football-chants-in-israel/",
-      "published": "2026-12-30T17:43:50+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
       },
       "credibility": 85,
       "is_government": false,
@@ -531,28 +641,6 @@
       }
     },
     {
-      "id": "https://www.thenationalnews.com/business/energy/2026/12/30/russian-lng-exports-rise-125-in-2026-days-before-eu-ban/",
-      "title": "Russian LNG exports rise 12.5% in 2026 days before EU ban",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/business/energy/2026/12/30/russian-lng-exports-rise-125-in-2026-days-before-eu-ban/",
-      "published": "2026-12-30T16:06:20+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "dedcfda94e57ed1879aaf117b486446a",
       "title": "Lieutenant General Abdullah Khalifa Al Marri, Commander-in-Chief of Dubai Police, and Lieutenant General Expert Rashid Thani Al Matrooshi, Commander-in-Chief of Dubai Civil Defence, inspect the Joint Operations Room and review security arrangements, operational readiness and field coordination to ensure safe and enjoyable 2027 New Year celebrations across Dubai. #MyDubaiNewYear @DubaiPoliceHQ I @DCDDubai",
       "source": "Dubai Media Office (RSS.app)",
@@ -568,94 +656,6 @@
       },
       "credibility": 95,
       "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/30/israel-strikes-hezbollah-weapons-shipment-in-rare-attack-on-north-lebanon/",
-      "title": "Israel strikes 'Hezbollah weapons shipment' in rare attack on north Lebanon",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/30/israel-strikes-hezbollah-weapons-shipment-in-rare-attack-on-north-lebanon/",
-      "published": "2026-12-30T15:16:55+00:00",
-      "type": "naval",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/2026/12/30/france-facing-unprecedented-wave-of-cyber-attacks-says-prime-minister/",
-      "title": "France facing 'unprecedented wave of cyber attacks', says Prime Minister",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/2026/12/30/france-facing-unprecedented-wave-of-cyber-attacks-says-prime-minister/",
-      "published": "2026-12-30T14:59:08+00:00",
-      "type": "cyber",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/opinion/comment/2026/12/30/as-lebanons-government-looks-to-exercise-its-authority-the-time-to-support-it-is-now/",
-      "title": "As Lebanon's government looks to exercise its authority, the time to support it is now",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/opinion/comment/2026/12/30/as-lebanons-government-looks-to-exercise-its-authority-the-time-to-support-it-is-now/",
-      "published": "2026-12-30T14:45:00+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Lebanon",
-        "city": null,
-        "lat": 33.8547,
-        "lng": 35.8623
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/2026/12/30/israels-benjamin-netanyahu-denies-he-briefed-donald-trump-on-threat-from-cuba/",
-      "title": "Israel's Benjamin Netanyahu denies he briefed Donald Trump on threat from Cuba",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/2026/12/30/israels-benjamin-netanyahu-denies-he-briefed-donald-trump-on-threat-from-cuba/",
-      "published": "2026-12-30T14:44:11+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 85,
-      "is_government": false,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -1015,28 +1015,6 @@
       }
     },
     {
-      "id": "https://one.sightlinemg.com/defensenews/news/2026/12/28/polymarket-bets-placed-before-us-strikes-on-cuba-report-says/",
-      "title": "Polymarket bets placed before US strikes on Cuba, report says",
-      "source": "Defense News",
-      "source_url": "https://www.defensenews.com/pentagon/2026/12/28/polymarket-bets-placed-before-us-strikes-on-cuba-report-says/",
-      "published": "2026-12-28T21:12:53+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://breakingdefense.com/?p=103038",
       "title": "Army leadership changes, autonomous warfare and the XM30: 2027 preview",
       "source": "Breaking Defense",
@@ -1093,50 +1071,6 @@
         "city": null,
         "lat": 32.4279,
         "lng": 53.688
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
-      "title": "Israeli court upholds detention of Palestinian peace activist without trial",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
-      "published": "2026-12-28T13:02:52+00:00",
-      "type": "raid",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
-      "title": "Monday briefing: \u2018It doesn\u2019t feel like a ceasefire\u2019 \u2013 the reality of daily life in Gaza",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
-      "published": "2026-12-28T06:40:12+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Palestine",
-        "city": null,
-        "lat": 31.5017,
-        "lng": 34.4668
       },
       "credibility": 90,
       "is_government": false,
