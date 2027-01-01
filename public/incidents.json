@@ -1,14 +1,14 @@
 {
-  "generated_at": "2027-01-01T02:53:16.393829+00:00",
+  "generated_at": "2027-01-01T11:27:03.464759+00:00",
   "total_incidents": 44,
   "incidents": [
     {
-      "id": "https://www.thenationalnews.com/podcasts/trending-middle-east/2027/01/01/iran-responds-to-war-threats-al-zaidi-welcomes-militias-pledge-and-dubai-economy-rebounds/",
-      "title": "Iran responds to war threats, Al Zaidi welcomes militias' pledge and Dubai economy rebounds",
+      "id": "https://www.thenationalnews.com/news/uae/2027/01/01/indian-consulate-in-dubai-focuses-on-safety-of-sailors-after-tanker-attack-in-strait-of-hormuz/",
+      "title": "Indian consulate in Dubai focuses on safety of sailors after tanker attack in Strait of Hormuz",
       "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/podcasts/trending-middle-east/2027/01/01/iran-responds-to-war-threats-al-zaidi-welcomes-militias-pledge-and-dubai-economy-rebounds/",
-      "published": "2027-01-01T01:55:00+00:00",
-      "type": "incident",
+      "source_url": "https://www.thenationalnews.com/news/uae/2027/01/01/indian-consulate-in-dubai-focuses-on-safety-of-sailors-after-tanker-attack-in-strait-of-hormuz/",
+      "published": "2027-01-01T11:16:27+00:00",
+      "type": "ground",
       "status": "unconfirmed",
       "location": {
         "country": "UAE",
@@ -25,11 +25,55 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1798764020",
-      "title": "Trump announces 15 percent tariff on copper imports to US",
+      "id": "https://www.thenationalnews.com/news/mena/2027/01/01/thousands-in-istanbul-march-for-palestine-on-first-day-of-new-year/",
+      "title": "Thousands in Istanbul march for Palestine on first day of new year",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2027/01/01/thousands-in-istanbul-march-for-palestine-on-first-day-of-new-year/",
+      "published": "2027-01-01T10:57:14+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 31.9522,
+        "lng": 35.2332
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/mena/2027/01/01/israeli-strikes-kill-at-least-15-people-in-gaza-on-new-years-day/",
+      "title": "Israeli strikes kill at least 15 people in Gaza on New Year's Day",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2027/01/01/israeli-strikes-kill-at-least-15-people-in-gaza-on-new-years-day/",
+      "published": "2027-01-01T10:45:36+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Palestine",
+        "city": null,
+        "lat": 31.5017,
+        "lng": 34.4668
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798793914",
+      "title": "Ukraine reports six civilians killed during new year truce with Russia",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
-      "published": "2027-01-01T01:41:26+00:00",
+      "source_url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+      "published": "2027-01-01T10:43:59+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
@@ -47,11 +91,33 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1798732698",
-      "title": "Betting on the Cuba strike: What we know",
+      "id": "2fdc2e24d4542a093b9869e3edfd2d10",
+      "title": "RTA announces that 2.75 million passengers used public transport, shared mobility services, and taxis during New Year's Eve 2027 celebrations. #MyDubaiNewYear",
+      "source": "Dubai Media Office (RSS.app)",
+      "source_url": "https://x.com/DXBMediaOffice/status/2138948176501674122",
+      "published": "2027-01-01T10:39:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 25.2048,
+        "lng": 55.2708
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798783183",
+      "title": "Cuba ready for \u2018serious\u2019 US talks after attack: What do Havana, Trump want?",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
-      "published": "2027-01-01T00:58:06+00:00",
+      "source_url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
+      "published": "2027-01-01T10:37:01+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
@@ -69,18 +135,18 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1798756197",
-      "title": "Iranian foreign minister says Tehran \u2018ready for war\u2019 as US mulls next steps",
+      "id": "https://www.aljazeera.com/?t=1798791329",
+      "title": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
-      "published": "2027-01-01T00:16:17+00:00",
+      "source_url": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss",
+      "published": "2027-01-01T10:31:00+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
-        "country": "Iran",
+        "country": null,
         "city": null,
-        "lat": 35.6892,
-        "lng": 51.389
+        "lat": 29.0,
+        "lng": 48.0
       },
       "credibility": 90,
       "is_government": false,
@@ -91,11 +157,143 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1798755446",
-      "title": "Iran war live: Trump says \u2018nothing imminent\u2019 on Iran as US weighs options",
+      "id": "306b18a9c4692d5085dd4c9545c832cd",
+      "title": "#Kuwait's oil price up USD 1.45 to USD 72.66 pb",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2138939652622942475",
+      "published": "2027-01-01T10:05:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/business/economy/2027/01/01/kuwaits-zain-group-launches-syria-operations-with-800m-investment-plan/",
+      "title": "Kuwait\u2019s Zain Group launches Syria operations with $800m investment plan",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/business/economy/2027/01/01/kuwaits-zain-group-launches-syria-operations-with-800m-investment-plan/",
+      "published": "2027-01-01T09:20:20+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 34.8021,
+        "lng": 38.9968
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "4fa3bf3d9dcc4d0bacd0b42c1015bd4f",
+      "title": "The events of 2026 entrenched a climate of global uncertainty, amid escalating military confrontations & security tensions, shifting alliances & power balances, electoral changes & domestic protests that reshaped the political landscape in several influential capitals (Report)  #KUNA #Kuwait",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2138926619217539492",
+      "published": "2027-01-01T09:13:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798786052",
+      "title": "\u2018Snow graves\u2019: Families mourn relatives killed in deadly Kashmir avalanche",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
-      "published": "2027-01-01T00:00:00+00:00",
+      "source_url": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss",
+      "published": "2027-01-01T08:43:39+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798788515",
+      "title": "Israeli attacks in Gaza kill 15, including two children",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+      "published": "2027-01-01T08:36:29+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Palestine",
+        "city": null,
+        "lat": 31.5017,
+        "lng": 34.4668
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798790701",
+      "title": "From Havana: Cuba on edge amid fears of another US attack",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
+      "published": "2027-01-01T08:12:45+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798783783",
+      "title": "Iran to host foreign ministers of five nations for regional security talks",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
+      "published": "2027-01-01T08:07:19+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
@@ -113,43 +311,21 @@
       }
     },
     {
-      "id": "d9cf03be4ca8b6135039853ca39218fa",
-      "title": "The Saudi-led Coalition forces shoot down Houthi missile on way to #Riyadh  #KUNA #KUWAIT",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2138758200979534032",
-      "published": "2026-12-31T22:04:00+00:00",
-      "type": "missile",
-      "status": "confirmed",
-      "location": {
-        "country": "Saudi Arabia",
-        "city": null,
-        "lat": 24.7136,
-        "lng": 46.6753
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "2dcc061547748b8603aaa32fbfad033d",
-      "title": "Two Palestinians martyred in Israeli occupation attacks on #Gaza_Strip  #KUNA #KUWAIT",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2138738632219312456",
-      "published": "2026-12-31T20:46:00+00:00",
+      "id": "https://www.thenationalnews.com/news/mena/2027/01/01/nothing-imminent-trump-coy-about-renewed-strikes-on-misbehaving-iran/",
+      "title": "'Nothing imminent': Trump coy about renewed strikes on 'misbehaving' Iran",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2027/01/01/nothing-imminent-trump-coy-about-renewed-strikes-on-misbehaving-iran/",
+      "published": "2027-01-01T07:52:16+00:00",
       "type": "incident",
-      "status": "confirmed",
+      "status": "unconfirmed",
       "location": {
-        "country": "Palestine",
+        "country": "Iran",
         "city": null,
-        "lat": 31.5017,
-        "lng": 34.4668
+        "lat": 32.4279,
+        "lng": 53.688
       },
-      "credibility": 95,
-      "is_government": true,
+      "credibility": 85,
+      "is_government": false,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -172,94 +348,6 @@
       },
       "credibility": 85,
       "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "dfe99d005edecfc4ee742ef416f84a18",
-      "title": "#Yemeni_Army neutralize 498 Houthi militants  #KUNA #KUWAIT",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2138722673660174638",
-      "published": "2026-12-31T19:43:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 15.5527,
-        "lng": 48.5164
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "9ec2f7788972cfd519b63dbc7856ef58",
-      "title": "#Kuwait_Interior _Ministry to test warning sirens Mon.  #KUNA #KUWAIT",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2138721631539175744",
-      "published": "2026-12-31T19:39:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "065d4b96eeb9630582e09d62d5fde631",
-      "title": "#US seizes USD 475 mln. digital currency assets linked to #Iran  #KUNA #KUWAIT",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2138721323115282479",
-      "published": "2026-12-31T19:37:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "b3e3c0337e1ab3cbd353a132565f305a",
-      "title": "Dozens of people killed in security operations in #Pakistan  #KUNA #KUWAIT",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2138700678109249775",
-      "published": "2026-12-31T18:15:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
-      },
-      "credibility": 95,
-      "is_government": true,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -575,28 +663,6 @@
       }
     },
     {
-      "id": "afce129b079daa4159b7c0ca079e170f",
-      "title": "\u062a\u0645 \u0625\u0637\u0644\u0627\u0642 \u0625\u0646\u0630\u0627\u0631 \u0645\u0646 \u0627\u0644\u0645\u0646\u0635\u0629 \u0627\u0644\u0648\u0637\u0646\u064a\u0629 \u0644\u0644\u0625\u0646\u0630\u0627\u0631 \u0627\u0644\u0645\u0628\u0643\u0631 \u0641\u064a \u062d\u0627\u0644\u0627\u062a \u0627\u0644\u0637\u0648\u0627\u0631\u0626 \u0641\u064a \u0645\u062f\u064a\u0646\u0629 \u0627\u0644\u0631\u064a\u0627\u0636 \u0644\u0644\u062a\u062d\u0630\u064a\u0631 \u0645\u0646 \u062e\u0637\u0631\u060c \u0627\u062a\u0628\u0639 \u0627\u0644\u0622\u062a\u064a: A warning has been issued by the National Early Warning Platform in Riyadh City to alert of a potential danger. Please follow the instructions below:",
-      "source": "Saudi Civil Defense (RSS.app)",
-      "source_url": "https://x.com/SaudiDCD/status/2138410476543373757",
-      "published": "2026-12-30T23:02:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Saudi Arabia",
-        "city": null,
-        "lat": 24.7136,
-        "lng": 46.6753
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
       "title": "Yemen\u2019s Houthis claim attacks on Saudi ports, airport and power station",
       "source": "The Guardian",
@@ -773,28 +839,6 @@
       }
     },
     {
-      "id": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
-      "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
-      "published": "2026-12-30T14:36:14+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.7683,
-        "lng": 35.2137
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://breakingdefense.com/?p=103466",
       "title": "A critical year for Air Force pilot training: 2027 preview",
       "source": "Breaking Defense",
@@ -861,28 +905,6 @@
       }
     },
     {
-      "id": "5a93c01c7b8852df863fb517602a251e",
-      "title": ". Dubai International Airport (DXB) is expected to handle 7.2 million passengers in January 2027, including more than th...",
-      "source": "WAM News (RSS.app)",
-      "source_url": "https://www.instagram.com/p/DhkkHSloHlu",
-      "published": "2026-12-30T11:39:09+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 25.2048,
-        "lng": 55.2708
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://one.sightlinemg.com/defensenews/?p=89336",
       "title": "DoD wants swarms of X-ray drones to detect nuclear bombs",
       "source": "Defense News",
@@ -941,28 +963,6 @@
         "lng": 48.0
       },
       "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "eb039626feebaadd94f1527e0c47cf6c",
-      "title": "British journalist Simon Tisdall says Trump is seeking to expand US power in the Western Hemisphere and advance American commercial interests, while diverting attention from his failure in Iran.",
-      "source": "Mehr News (RSS.app)",
-      "source_url": "https://x.com/MehrnewsCom/status/2137850495775498618",
-      "published": "2026-12-29T09:57:00+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Lebanon",
-        "city": null,
-        "lat": 33.5631,
-        "lng": 35.3689
-      },
-      "credibility": 70,
       "is_government": false,
       "casualties": {
         "total": 0,
