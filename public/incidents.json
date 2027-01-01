@@ -1,14 +1,36 @@
 {
-  "generated_at": "2026-12-31T21:57:37.545818+00:00",
-  "total_incidents": 48,
+  "generated_at": "2027-01-01T02:53:16.393829+00:00",
+  "total_incidents": 44,
   "incidents": [
     {
-      "id": "https://www.aljazeera.com/?t=1798750179",
-      "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+      "id": "https://www.thenationalnews.com/podcasts/trending-middle-east/2027/01/01/iran-responds-to-war-threats-al-zaidi-welcomes-militias-pledge-and-dubai-economy-rebounds/",
+      "title": "Iran responds to war threats, Al Zaidi welcomes militias' pledge and Dubai economy rebounds",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/podcasts/trending-middle-east/2027/01/01/iran-responds-to-war-threats-al-zaidi-welcomes-militias-pledge-and-dubai-economy-rebounds/",
+      "published": "2027-01-01T01:55:00+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 25.2048,
+        "lng": 55.2708
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798764020",
+      "title": "Trump announces 15 percent tariff on copper imports to US",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
-      "published": "2026-12-31T21:17:56+00:00",
-      "type": "drone",
+      "source_url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+      "published": "2027-01-01T01:41:26+00:00",
+      "type": "incident",
       "status": "unconfirmed",
       "location": {
         "country": null,
@@ -25,11 +47,11 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1798746168",
-      "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+      "id": "https://www.aljazeera.com/?t=1798732698",
+      "title": "Betting on the Cuba strike: What we know",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
-      "published": "2026-12-31T20:46:16+00:00",
+      "source_url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
+      "published": "2027-01-01T00:58:06+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
@@ -40,6 +62,72 @@
       },
       "credibility": 90,
       "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798756197",
+      "title": "Iranian foreign minister says Tehran \u2018ready for war\u2019 as US mulls next steps",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+      "published": "2027-01-01T00:16:17+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 35.6892,
+        "lng": 51.389
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798755446",
+      "title": "Iran war live: Trump says \u2018nothing imminent\u2019 on Iran as US weighs options",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+      "published": "2027-01-01T00:00:00+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "d9cf03be4ca8b6135039853ca39218fa",
+      "title": "The Saudi-led Coalition forces shoot down Houthi missile on way to #Riyadh  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2138758200979534032",
+      "published": "2026-12-31T22:04:00+00:00",
+      "type": "missile",
+      "status": "confirmed",
+      "location": {
+        "country": "Saudi Arabia",
+        "city": null,
+        "lat": 24.7136,
+        "lng": 46.6753
+      },
+      "credibility": 95,
+      "is_government": true,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -62,50 +150,6 @@
       },
       "credibility": 95,
       "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798740746",
-      "title": "Colombian president warns of \u2018intensified offensive\u2019 after new drone attack",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
-      "published": "2026-12-31T20:34:16+00:00",
-      "type": "drone",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798748507",
-      "title": "Gurez avalanche in Kashmir region reported days after it struck",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
-      "published": "2026-12-31T20:28:53+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -201,56 +245,12 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1798738584",
-      "title": "\u2018Nothing changed\u2019 in Israeli violations of Palestinian rights in 2026: UN",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
-      "published": "2026-12-31T19:25:01+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "b3e3c0337e1ab3cbd353a132565f305a",
       "title": "Dozens of people killed in security operations in #Pakistan  #KUNA #KUWAIT",
       "source": "KUNA Kuwait (RSS.app)",
       "source_url": "https://x.com/kuna_en/status/2138700678109249775",
       "published": "2026-12-31T18:15:00+00:00",
       "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "0185a119994ede56ec365f85a24615f4",
-      "title": "#Coalition forces erase 26 naval mines planted by Houthis  #KUNA #KUWAIT",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2138700252462960812",
-      "published": "2026-12-31T18:14:00+00:00",
-      "type": "naval",
       "status": "confirmed",
       "location": {
         "country": "Kuwait",
@@ -311,28 +311,6 @@
       }
     },
     {
-      "id": "https://www.thenationalnews.com/news/uae/2026/12/31/uae-lottery-website-to-be-offline-for-weeks-over-security-issue/",
-      "title": "UAE Lottery website to be offline for weeks over security issue",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/uae/2026/12/31/uae-lottery-website-to-be-offline-for-weeks-over-security-issue/",
-      "published": "2026-12-31T16:00:23+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 23.4241,
-        "lng": 53.8478
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://www.theguardian.com/commentisfree/2026/dec/31/gaza-children-education-britain-sure-start-gordon-brown",
       "title": "Gaza\u2019s children have lost more than any child should \u2013 but what can we do? I say we give them an education | Gordon Brown",
       "source": "The Guardian",
@@ -347,72 +325,6 @@
         "lng": 34.4668
       },
       "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/us/2026/12/31/us-eastern-med-gateway-israel/",
-      "title": "Trump signs bill to strengthen ties with Greece, Cyprus, Israel and Egypt",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/us/2026/12/31/us-eastern-med-gateway-israel/",
-      "published": "2026-12-31T15:49:29+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/31/saudi-led-coalition-says-houthis-have-positioned-naval-mines-in-red-sea/",
-      "title": "Saudi-led coalition says Houthis have positioned naval mines in Red Sea",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/31/saudi-led-coalition-says-houthis-have-positioned-naval-mines-in-red-sea/",
-      "published": "2026-12-31T15:21:28+00:00",
-      "type": "naval",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Saudi Arabia",
-        "city": null,
-        "lat": 20.0,
-        "lng": 38.0
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/31/tehran-says-armed-forces-locked-and-loaded-as-trump-weighs-more-strikes/",
-      "title": "Tehran says armed forces \u2018locked and loaded\u2019 as Trump weighs more strikes",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/31/tehran-says-armed-forces-locked-and-loaded-as-trump-weighs-more-strikes/",
-      "published": "2026-12-31T15:21:24+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 35.6892,
-        "lng": 51.389
-      },
-      "credibility": 85,
       "is_government": false,
       "casualties": {
         "total": 0,
