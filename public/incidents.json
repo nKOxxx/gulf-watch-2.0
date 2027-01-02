@@ -1,14 +1,234 @@
 {
-  "generated_at": "2027-01-02T07:52:19.016343+00:00",
-  "total_incidents": 105,
+  "generated_at": "2027-01-02T15:30:18.729668+00:00",
+  "total_incidents": 98,
   "incidents": [
     {
-      "id": "803b0f215bec857d9338426d35d62c29",
-      "title": "\u062a\u0646\u0628\u064a\u0647 \u0632\u0627\u0644 \u0627\u0644\u062e\u0637\u0631 \u0639\u0646 \u0645\u062d\u0627\u0641\u0638\u0629 \u0627\u0644\u062e\u0631\u062c\u060c \u0644\u0633\u0644\u0627\u0645\u062a\u0643 \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u0641\u064a \u0627\u062a\u0628\u0627\u0639 \u062a\u0639\u0644\u064a\u0645\u0627\u062a #\u0627\u0644\u062f\u0641\u0627\u0639_\u0627\u0644\u0645\u062f\u0646\u064a \u0648\u062a\u062c\u0646\u0628 \u0627\u0644\u062a\u062c\u0645\u0647\u0631 \u0648\u0627\u0644\u062a\u0635\u0648\u064a\u0631 \u0646\u0647\u0627\u0626\u064a\u064b\u0627. \u0641\u064a \u062d\u0627\u0644\u0629 \u0627\u0644\u0637\u0648\u0627\u0631\u0626 \u0627\u062a\u0635\u0644 \u0628\u0627\u0644\u0631\u0642\u0645 (911). Alert: The danger has passed in Al Kharj Governorate. For your safety, continue following #CivilDefense instructions and avoid gathering and filming. In case of emergency, call (911).",
-      "source": "Saudi Civil Defense (RSS.app)",
-      "source_url": "https://x.com/SaudiDCD/status/2139268019113128266",
-      "published": "2027-01-02T07:50:00+00:00",
+      "id": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "title": "Trump rails against Tehran, Democrats and former presidents after US-Israel strikes on Iran \u2013 live",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "published": "2027-01-02T15:28:41+00:00",
       "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 35.6892,
+        "lng": 51.389
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/mena/2027/01/02/iranian-missiles-trigger-alerts-in-cyprus-as-eu-leaders-urge-restraint/",
+      "title": "Iranian missiles trigger alerts in Cyprus as EU leaders urge restraint",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2027/01/02/iranian-missiles-trigger-alerts-in-cyprus-as-eu-leaders-urge-restraint/",
+      "published": "2027-01-02T15:08:28+00:00",
+      "type": "missile",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+      "title": "UK does not support Iran strikes, says Burnham after urging Trump to consider \u2018alternatives\u2019",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+      "published": "2027-01-02T15:06:31+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.theguardian.com/world/2027/jan/02/eight-countries-hit-after-us-israel-strikes-on-iran",
+      "title": "Tehran retaliates: which countries have been targeted by Iran after US-Israel strikes?",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2027/jan/02/eight-countries-hit-after-us-israel-strikes-on-iran",
+      "published": "2027-01-02T14:56:23+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 35.6892,
+        "lng": 51.389
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798901077",
+      "title": "Eisenkot says joint US-Israel campaign against Iran was long planned",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-clip-eisenkot-us-israel-joint-campaign-iran-planned?traffic_source=rss",
+      "published": "2027-01-02T14:48:19+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798901090",
+      "title": "Israeli strike on vehicle in Gaza City kills two Palestinian",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-01-clip-palestinians-killed-in-gazacity?traffic_source=rss",
+      "published": "2027-01-02T14:48:11+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Palestine",
+        "city": null,
+        "lat": 31.5017,
+        "lng": 34.4668
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "9b0c446b25fe8d18057f31bab3decd84",
+      "title": "\u0631\u0635\u062f\u062a \u0645\u0646\u0638\u0648\u0645\u0629 \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a \u062a\u0647\u062f\u064a\u062f \u0635\u0627\u0631\u0648\u062e\u064a \u0639\u0644\u0649 \u0627\u0644\u062f\u0648\u0644\u0629\u060c \u064a\u0631\u062c\u0649 \u0627\u0644\u0628\u0642\u0627\u0621 \u0641\u064a \u0645\u0643\u0627\u0646 \u0622\u0645\u0646 \u0648\u0645\u062a\u0627\u0628\u0639\u0629 \u0627\u0644\u062a\u062d\u0630\u064a\u0631\u0627\u062a \u0648\u0627\u0644\u0645\u0633\u062a\u062c\u062f\u0627\u062a \u0645\u0646 \u0627\u0644\u0645\u0635\u0627\u062f\u0631 \u0627\u0644\u0631\u0633\u0645\u064a\u0629. UAE air defence systems detected a missile threat targeting the country. Please remain in a safe location and follow warnings and updates issued through official channels.",
+      "source": "UAE MOI (RSS.app)",
+      "source_url": "https://x.com/moiuae/status/2139373004522213761",
+      "published": "2027-01-02T14:47:00+00:00",
+      "type": "missile",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 23.4241,
+        "lng": 53.8478
+      },
+      "credibility": 100,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "af279c34fc7dead6f2d19b902452d2cc",
+      "title": "UAE air defence systems detected a missile threat targeting the county. Please remain in a safe location and follow warnings and updates issued through official channels.",
+      "source": "UAE NCEMA (RSS.app)",
+      "source_url": "https://x.com/NCEMAUAE/status/2139373107261686005",
+      "published": "2027-01-02T14:47:00+00:00",
+      "type": "missile",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 23.4241,
+        "lng": 53.8478
+      },
+      "credibility": 100,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "9b0c446b25fe8d18057f31bab3decd84",
+      "title": "\u0631\u0635\u062f\u062a \u0645\u0646\u0638\u0648\u0645\u0629 \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a \u062a\u0647\u062f\u064a\u062f \u0635\u0627\u0631\u0648\u062e\u064a \u0639\u0644\u0649 \u0627\u0644\u062f\u0648\u0644\u0629\u060c \u064a\u0631\u062c\u0649 \u0627\u0644\u0628\u0642\u0627\u0621 \u0641\u064a \u0645\u0643\u0627\u0646 \u0622\u0645\u0646 \u0648\u0645\u062a\u0627\u0628\u0639\u0629 \u0627\u0644\u062a\u062d\u0630\u064a\u0631\u0627\u062a \u0648\u0627\u0644\u0645\u0633\u062a\u062c\u062f\u0627\u062a \u0645\u0646 \u0627\u0644\u0645\u0635\u0627\u062f\u0631 \u0627\u0644\u0631\u0633\u0645\u064a\u0629. UAE air defence systems detected a missile threat targeting the country. Please remain in a safe location and follow warnings and updates issued through official channels.",
+      "source": "IDF (RSS.app)",
+      "source_url": "https://x.com/moiuae/status/2139373004522213761",
+      "published": "2027-01-02T14:47:00+00:00",
+      "type": "missile",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 23.4241,
+        "lng": 53.8478
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "178e987302bccc265bfd79c5c5eefcd1",
+      "title": "RT by @moiuae: \u0631\u0635\u062f\u062a \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a \u062a\u0647\u062f\u064a\u062f\u0627\u064b \u0635\u0627\u0631\u0648\u062e\u064a\u0627\u064b \u0639\u0644\u0649 \u0627\u0644\u062f\u0648\u0644\u0629\u060c \u0644\u0630\u0627 \u064a\u0631\u062c\u0649 \u0645\u0646 \u0627\u0644\u062c\u0645\u0647\u0648\u0631 \u062a\u0648\u062e\u064a \u0627\u0644\u062d\u064a\u0637\u0629 \u0648\u0627\u0644\u062d\u0630\u0631 \u0648\u0627\u0644\u0627\u0644\u062a\u0632\u0627\u0645 \u0628\u0627\u0644\u062a\u0648\u062c\u064a\u0647\u0627\u062a \u0648\u0627\u0644\u062a\u0639\u0644\u064a\u0645\u0627\u062a \u0627\u0644\u0635\u0627\u062f\u0631\u0629 \u0645\u0646 \u0627\u0644\u062c\u0647\u0627\u062a \u0627\u0644\u0631\u0633\u0645\u064a\u0629\u060c \u0648\u0645\u062a\u0627\u0628\u0639\u0629 \u0622\u062e\u0631 \u0627\u0644\u0645\u0633\u062a\u062c\u062f\u0627\u062a \u0639\u0628\u0631 \u0627\u0644\u0642\u0646\u0648\u0627\u062a \u0627\u0644\u0645\u0639\u062a\u0645\u062f\u0629. \u0648\u062a\u0648\u0636\u062d \u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u062f\u0641\u0627\u0639 \u0623\u0646\u0647 \u0641\u064a \u062d\u0627\u0644 \u0633\u0645\u0627\u0639 \u0623\u064a \u0623\u0635\u0648\u0627\u062a\u060c \u0641\u0625\u0646\u0647\u0627 \u0646\u0627\u062a\u062c\u0629 \u0639\u0646 \u0639\u0645\u0644\u064a\u0627\u062a \u062a\u0635\u062f\u064a \u0648\u0627\u0639\u062a\u0631\u0627\u0636 \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a. \u0648\u062a\u0624\u0643\u062f \u0627\u0644\u0648\u0632\u0627\u0631\u0629 \u0623\u0646\u0647\u0627 \u0639\u0644\u0649 \u0623\u0647\u0628\u0629 \u0627\u0644\u0627\u0633\u062a\u0639\u062f\u0627\u062f \u0648\u0627\u0644\u062c\u0627\u0647\u0632\u064a\u0629 \u0644\u0644\u062a\u0639\u0627\u0645\u0644 \u0645\u0639 \u0623\u064a \u062a\u0647\u062f\u064a\u062f \u0628\u0645\u0627 \u064a\u0636\u0645\u0646 \u062d\u0645\u0627\u064a\u0629 \u0633\u064a\u0627\u062f\u0629 \u0627\u0644\u062f\u0648\u0644\u0629 \u0648\u0623\u0645\u0646\u0647\u0627 \u0648\u0627\u0633\u062a\u0642\u0631\u0627\u0631\u0647\u0627. Air Defence Systems have detected a missile threat targeting the country, kindly be cautious and careful, and adhere to the directives and instructions issued by official authorities, and follow the updates through authorized channels. The Ministry of Defence clarifies t",
+      "source": "UAE MOI (RSS.app)",
+      "source_url": "https://x.com/modgovae/status/2139372716339908907",
+      "published": "2027-01-02T14:46:00+00:00",
+      "type": "missile",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 23.4241,
+        "lng": 53.8478
+      },
+      "credibility": 100,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "178e987302bccc265bfd79c5c5eefcd1",
+      "title": "\u0631\u0635\u062f\u062a \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a \u062a\u0647\u062f\u064a\u062f\u0627\u064b \u0635\u0627\u0631\u0648\u062e\u064a\u0627\u064b \u0639\u0644\u0649 \u0627\u0644\u062f\u0648\u0644\u0629\u060c \u0644\u0630\u0627 \u064a\u0631\u062c\u0649 \u0645\u0646 \u0627\u0644\u062c\u0645\u0647\u0648\u0631 \u062a\u0648\u062e\u064a \u0627\u0644\u062d\u064a\u0637\u0629 \u0648\u0627\u0644\u062d\u0630\u0631 \u0648\u0627\u0644\u0627\u0644\u062a\u0632\u0627\u0645 \u0628\u0627\u0644\u062a\u0648\u062c\u064a\u0647\u0627\u062a \u0648\u0627\u0644\u062a\u0639\u0644\u064a\u0645\u0627\u062a \u0627\u0644\u0635\u0627\u062f\u0631\u0629 \u0645\u0646 \u0627\u0644\u062c\u0647\u0627\u062a \u0627\u0644\u0631\u0633\u0645\u064a\u0629\u060c \u0648\u0645\u062a\u0627\u0628\u0639\u0629 \u0622\u062e\u0631 \u0627\u0644\u0645\u0633\u062a\u062c\u062f\u0627\u062a \u0639\u0628\u0631 \u0627\u0644\u0642\u0646\u0648\u0627\u062a \u0627\u0644\u0645\u0639\u062a\u0645\u062f\u0629. \u0648\u062a\u0648\u0636\u062d \u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u062f\u0641\u0627\u0639 \u0623\u0646\u0647 \u0641\u064a \u062d\u0627\u0644 \u0633\u0645\u0627\u0639 \u0623\u064a \u0623\u0635\u0648\u0627\u062a\u060c \u0641\u0625\u0646\u0647\u0627 \u0646\u0627\u062a\u062c\u0629 \u0639\u0646 \u0639\u0645\u0644\u064a\u0627\u062a \u062a\u0635\u062f\u064a \u0648\u0627\u0639\u062a\u0631\u0627\u0636 \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a. \u0648\u062a\u0624\u0643\u062f \u0627\u0644\u0648\u0632\u0627\u0631\u0629 \u0623\u0646\u0647\u0627 \u0639\u0644\u0649 \u0623\u0647\u0628\u0629 \u0627\u0644\u0627\u0633\u062a\u0639\u062f\u0627\u062f \u0648\u0627\u0644\u062c\u0627\u0647\u0632\u064a\u0629 \u0644\u0644\u062a\u0639\u0627\u0645\u0644 \u0645\u0639 \u0623\u064a \u062a\u0647\u062f\u064a\u062f \u0628\u0645\u0627 \u064a\u0636\u0645\u0646 \u062d\u0645\u0627\u064a\u0629 \u0633\u064a\u0627\u062f\u0629 \u0627\u0644\u062f\u0648\u0644\u0629 \u0648\u0623\u0645\u0646\u0647\u0627 \u0648\u0627\u0633\u062a\u0642\u0631\u0627\u0631\u0647\u0627. Air Defence Systems have detected a missile threat targeting the country, kindly be cautious and careful, and adhere to the directives and instructions issued by official authorities, and follow the updates through authorized channels. The Ministry of Defence clarifies that, if any sou",
+      "source": "UAE MOD (RSS.app)",
+      "source_url": "https://x.com/modgovae/status/2139372716339908907",
+      "published": "2027-01-02T14:46:00+00:00",
+      "type": "missile",
       "status": "confirmed",
       "location": {
         "country": null,
@@ -25,20 +245,20 @@
       }
     },
     {
-      "id": "1406ab95e30380c9d4a2a3c883d66da4",
-      "title": "\u062a\u0646\u0628\u064a\u0647 \u0632\u0627\u0644 \u0627\u0644\u062e\u0637\u0631 \u0639\u0646 \u0645\u062f\u064a\u0646\u0629 \u0627\u0644\u0631\u064a\u0627\u0636\u060c \u0644\u0633\u0644\u0627\u0645\u062a\u0643 \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u0641\u064a \u0627\u062a\u0628\u0627\u0639 \u062a\u0639\u0644\u064a\u0645\u0627\u062a #\u0627\u0644\u062f\u0641\u0627\u0639_\u0627\u0644\u0645\u062f\u0646\u064a \u0648\u062a\u062c\u0646\u0628 \u0627\u0644\u062a\u062c\u0645\u0647\u0631 \u0648\u0627\u0644\u062a\u0635\u0648\u064a\u0631 \u0646\u0647\u0627\u0626\u064a\u064b\u0627. \u0641\u064a \u062d\u0627\u0644\u0629 \u0627\u0644\u0637\u0648\u0627\u0631\u0626 \u0627\u062a\u0635\u0644 \u0628\u0627\u0644\u0631\u0642\u0645 (911). Alert: The danger has passed in Riyadh City. For your safety, continue following #CivilDefense instructions and avoid gathering and filming. In case of emergency, call (911).",
-      "source": "Saudi Civil Defense (RSS.app)",
-      "source_url": "https://x.com/SaudiDCD/status/2139267819061539036",
-      "published": "2027-01-02T07:49:00+00:00",
-      "type": "incident",
+      "id": "178e987302bccc265bfd79c5c5eefcd1",
+      "title": "RT by @moiuae: \u0631\u0635\u062f\u062a \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a \u062a\u0647\u062f\u064a\u062f\u0627\u064b \u0635\u0627\u0631\u0648\u062e\u064a\u0627\u064b \u0639\u0644\u0649 \u0627\u0644\u062f\u0648\u0644\u0629\u060c \u0644\u0630\u0627 \u064a\u0631\u062c\u0649 \u0645\u0646 \u0627\u0644\u062c\u0645\u0647\u0648\u0631 \u062a\u0648\u062e\u064a \u0627\u0644\u062d\u064a\u0637\u0629 \u0648\u0627\u0644\u062d\u0630\u0631 \u0648\u0627\u0644\u0627\u0644\u062a\u0632\u0627\u0645 \u0628\u0627\u0644\u062a\u0648\u062c\u064a\u0647\u0627\u062a \u0648\u0627\u0644\u062a\u0639\u0644\u064a\u0645\u0627\u062a \u0627\u0644\u0635\u0627\u062f\u0631\u0629 \u0645\u0646 \u0627\u0644\u062c\u0647\u0627\u062a \u0627\u0644\u0631\u0633\u0645\u064a\u0629\u060c \u0648\u0645\u062a\u0627\u0628\u0639\u0629 \u0622\u062e\u0631 \u0627\u0644\u0645\u0633\u062a\u062c\u062f\u0627\u062a \u0639\u0628\u0631 \u0627\u0644\u0642\u0646\u0648\u0627\u062a \u0627\u0644\u0645\u0639\u062a\u0645\u062f\u0629. \u0648\u062a\u0648\u0636\u062d \u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u062f\u0641\u0627\u0639 \u0623\u0646\u0647 \u0641\u064a \u062d\u0627\u0644 \u0633\u0645\u0627\u0639 \u0623\u064a \u0623\u0635\u0648\u0627\u062a\u060c \u0641\u0625\u0646\u0647\u0627 \u0646\u0627\u062a\u062c\u0629 \u0639\u0646 \u0639\u0645\u0644\u064a\u0627\u062a \u062a\u0635\u062f\u064a \u0648\u0627\u0639\u062a\u0631\u0627\u0636 \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a. \u0648\u062a\u0624\u0643\u062f \u0627\u0644\u0648\u0632\u0627\u0631\u0629 \u0623\u0646\u0647\u0627 \u0639\u0644\u0649 \u0623\u0647\u0628\u0629 \u0627\u0644\u0627\u0633\u062a\u0639\u062f\u0627\u062f \u0648\u0627\u0644\u062c\u0627\u0647\u0632\u064a\u0629 \u0644\u0644\u062a\u0639\u0627\u0645\u0644 \u0645\u0639 \u0623\u064a \u062a\u0647\u062f\u064a\u062f \u0628\u0645\u0627 \u064a\u0636\u0645\u0646 \u062d\u0645\u0627\u064a\u0629 \u0633\u064a\u0627\u062f\u0629 \u0627\u0644\u062f\u0648\u0644\u0629 \u0648\u0623\u0645\u0646\u0647\u0627 \u0648\u0627\u0633\u062a\u0642\u0631\u0627\u0631\u0647\u0627. Air Defence Systems have detected a missile threat targeting the country, kindly be cautious and careful, and adhere to the directives and instructions issued by official authorities, and follow the updates through authorized channels. The Ministry of Defence clarifies t",
+      "source": "IDF (RSS.app)",
+      "source_url": "https://x.com/modgovae/status/2139372716339908907",
+      "published": "2027-01-02T14:46:00+00:00",
+      "type": "missile",
       "status": "confirmed",
       "location": {
-        "country": "Saudi Arabia",
+        "country": "UAE",
         "city": null,
-        "lat": 24.7136,
-        "lng": 46.6753
+        "lat": 23.4241,
+        "lng": 53.8478
       },
-      "credibility": 100,
+      "credibility": 95,
       "is_government": true,
       "casualties": {
         "total": 0,
@@ -47,20 +267,20 @@
       }
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do#0",
-      "title": "What we know about US and Israel's latest strikes on Iran",
-      "source": "BBC Middle East",
-      "source_url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-02T07:48:16+00:00",
+      "id": "https://www.aljazeera.com/?t=1798898169",
+      "title": "Trump touts scale of Iran strikes during Mar-a-Lago press conference",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference?traffic_source=rss",
+      "published": "2027-01-02T14:43:40+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
-        "country": "Israel",
+        "country": "Iran",
         "city": null,
         "lat": 32.4279,
         "lng": 53.688
       },
-      "credibility": 95,
+      "credibility": 90,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -69,33 +289,11 @@
       }
     },
     {
-      "id": "2ff1965d002496501dfbc19b50032ee0",
-      "title": "One person injured in #AbuDhabi following air defense interception  #KUNA #Kuwait",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2139266212513145259",
-      "published": "2027-01-02T07:43:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 24.4539,
-        "lng": 54.3773
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-      "title": "Middle East crisis live: Iran\u2019s supreme leader Mojtaba Khamenei reportedly targeted; US deploys \u2018mother of all bombs\u2019 in attacks",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-      "published": "2027-01-02T07:41:02+00:00",
+      "id": "https://one.sightlinemg.com/defensenews/news/2027/01/02/us-drops-mother-of-all-bombs-on-target-in-iran-2/",
+      "title": "US drops \u2018Mother of All Bombs\u2019 on target in Iran",
+      "source": "Defense News",
+      "source_url": "https://www.defensenews.com/video/2027/01/02/us-drops-mother-of-all-bombs-on-target-in-iran-2/",
+      "published": "2027-01-02T14:43:40+00:00",
       "type": "explosion",
       "status": "unconfirmed",
       "location": {
@@ -113,18 +311,1206 @@
       }
     },
     {
-      "id": "cefd50a980320e006fb78325f5ed6ab5",
-      "title": "One Dead & two Injured in #Dubai following air defense interception  #KUNA #Kuwait",
+      "id": "https://www.theguardian.com/world/2027/jan/02/middle-east-flights-cancelled-attacks-iran-us-israel",
+      "title": "Scores of Middle East flights cancelled after renewal of attacks on Iran by US and Israel",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2027/jan/02/middle-east-flights-cancelled-attacks-iran-us-israel",
+      "published": "2027-01-02T14:38:38+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798900459",
+      "title": "Iraq\u2019s US embassy targeted in Iranian drone attacks",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iraqs-us-embassy-targeted-in-iranian-drone-attacks?traffic_source=rss",
+      "published": "2027-01-02T14:35:18+00:00",
+      "type": "drone",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798899897",
+      "title": "Jerusalem Daily: Israel kills people in Gaza and Iran",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/jerusalem-daily-israel-kills-people-in-gaza-and-iran?traffic_source=rss",
+      "published": "2027-01-02T14:29:26+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.7683,
+        "lng": 35.2137
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798898265",
+      "title": "US-Israeli strikes hit Karbala religious site, killing 11 worshippers",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-karbala-religious-site-killing-11-worshippers?traffic_source=rss",
+      "published": "2027-01-02T14:25:09+00:00",
+      "type": "naval",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.0461,
+        "lng": 34.8516
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798895543",
+      "title": "Turkiye tells Iran ready to help restart diplomacy after US-Israeli strikes",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes?traffic_source=rss",
+      "published": "2027-01-02T14:25:03+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "021196dac426a4571d9b640118d36afa",
+      "title": "#Kuwait Minister of Foreign Affairs Sheikh Jarrah Jaber Al-Ahmad Al-Sabah receives a phone call from High Representative of the European Union for Foreign Affairs and Security Policy and Vice-President of the European Commission Kaja Kallas  #KUNA #KUWAIT",
       "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2139265410277032177",
-      "published": "2027-01-02T07:39:00+00:00",
+      "source_url": "https://x.com/kuna_en/status/2139367590975655973",
+      "published": "2027-01-02T14:25:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/gulf/2027/01/02/twelve-killed-in-riyadh-as-gulf-again-caught-in-crossfire-of-war/",
+      "title": "Twelve killed in Riyadh as Gulf again caught in crossfire of war",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/gulf/2027/01/02/twelve-killed-in-riyadh-as-gulf-again-caught-in-crossfire-of-war/",
+      "published": "2027-01-02T14:20:24+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Saudi Arabia",
+        "city": null,
+        "lat": 24.7136,
+        "lng": 46.6753
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do#0",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "source": "BBC Middle East",
+      "source_url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-02T14:05:09+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 95,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.theguardian.com/world/video/2027/jan/02/us-israeli-strikes-provoke-iranian-missile-attack-on-israel-video",
+      "title": "US-Israeli strikes provoke Iranian missile attack on Israel - video",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/video/2027/jan/02/us-israeli-strikes-provoke-iranian-missile-attack-on-israel-video",
+      "published": "2027-01-02T14:04:35+00:00",
+      "type": "missile",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798892090",
+      "title": "US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks?traffic_source=rss",
+      "published": "2027-01-02T14:03:11+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Saudi Arabia",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798894385",
+      "title": "An old enemy and new war: Israel returns to its decades old fight with Iran",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2027/1/2/an-old-enemy-and-new-war-israel-returns-to-its-decades-old-fight-with-iran?traffic_source=rss",
+      "published": "2027-01-02T14:01:19+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "22bf5b97c8a6da8fe919b1d98561c4e5",
+      "title": "#Kuwait Army Geral Staff says Kuwaiti air defenses are currently intercepting hostile missile attacks following the heinous Iranian aggression  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2139358010795286796",
+      "published": "2027-01-02T13:47:00+00:00",
+      "type": "missile",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "92be9878c48c29606688f7dca490af4c",
+      "title": "#Kuwait Minister of Foreign Affairs Sheikh Jarrah Jaber Al-Ahmad Al-Sabah receives a phone call from his Egyptian counterpart Dr. Badr Abdelatty, condemning the heinous Iranian aggression that targeted #Kuwait and several sisterly countries  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2139356284088352987",
+      "published": "2027-01-02T13:41:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "99faa7097612b75f2e9cb15899f2e168",
+      "title": "#Kuwait Minister of Foreign Affairs Sheikh Jarrah Jaber Al-Ahmad Al-Sabah receives a phone call from his Bahraini counterpart Dr. Abdullatif Al-Zayani, condemning the heinous Iranian aggression that targeted #Kuwait, #Bahrain and sisterly countries  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2139354054861914398",
+      "published": "2027-01-02T13:32:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "43b212fe98e2aca4239b57b72fa0b27e",
+      "title": "\u062a\u0646\u0628\u064a\u0647 \u0632\u0627\u0644 \u0627\u0644\u062e\u0637\u0631 \u0639\u0646 \u0645\u062d\u0627\u0641\u0638\u0629 \u0627\u0644\u0639\u062f\u064a\u062f\u060c \u0644\u0633\u0644\u0627\u0645\u062a\u0643 \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u0641\u064a \u0627\u062a\u0628\u0627\u0639 \u062a\u0639\u0644\u064a\u0645\u0627\u062a #\u0627\u0644\u062f\u0641\u0627\u0639_\u0627\u0644\u0645\u062f\u0646\u064a \u0648\u062a\u062c\u0646\u0628 \u0627\u0644\u062a\u062c\u0645\u0647\u0631 \u0648\u0627\u0644\u062a\u0635\u0648\u064a\u0631 \u0646\u0647\u0627\u0626\u064a\u064b\u0627. \u0641\u064a \u062d\u0627\u0644\u0629 \u0627\u0644\u0637\u0648\u0627\u0631\u0626 \u0627\u062a\u0635\u0644 \u0628\u0627\u0644\u0631\u0642\u0645 (911). Alert: The danger has passed in Al Udayd Governorate. For your safety, continue following #CivilDefense instructions and avoid gathering and filming. In case of emergency, call (911).",
+      "source": "Saudi Civil Defense (RSS.app)",
+      "source_url": "https://x.com/SaudiDCD/status/2139351529605812431",
+      "published": "2027-01-02T13:22:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 100,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "f77f40763c6a923dd550601907d096d8",
+      "title": "\u062a\u0646\u0628\u064a\u0647 \u0632\u0627\u0644 \u0627\u0644\u062e\u0637\u0631 \u0639\u0646 \u0645\u062d\u0627\u0641\u0638\u0629 \u0631\u0623\u0633 \u062a\u0646\u0648\u0631\u0629\u060c \u0644\u0633\u0644\u0627\u0645\u062a\u0643 \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u0641\u064a \u0627\u062a\u0628\u0627\u0639 \u062a\u0639\u0644\u064a\u0645\u0627\u062a #\u0627\u0644\u062f\u0641\u0627\u0639_\u0627\u0644\u0645\u062f\u0646\u064a \u0648\u062a\u062c\u0646\u0628 \u0627\u0644\u062a\u062c\u0645\u0647\u0631 \u0648\u0627\u0644\u062a\u0635\u0648\u064a\u0631 \u0646\u0647\u0627\u0626\u064a\u064b\u0627. \u0641\u064a \u062d\u0627\u0644\u0629 \u0627\u0644\u0637\u0648\u0627\u0631\u0626 \u0627\u062a\u0635\u0644 \u0628\u0627\u0644\u0631\u0642\u0645 (911). Alert: The danger has passed in Ras Tanura Governorate. For your safety, continue following #CivilDefense instructions and avoid gathering and filming. In case of emergency, call (911).",
+      "source": "Saudi Civil Defense (RSS.app)",
+      "source_url": "https://x.com/SaudiDCD/status/2139351347778462197",
+      "published": "2027-01-02T13:21:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 100,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "f0e647d5eb8a321cdba26e96e3f4ed2c",
+      "title": "In a phone call, #Kuwait Minister of Foreign Affairs Sheikh Jarrah Jaber Al-Ahmad Al-Sabah and his Saudi counterpart Prince Faisal bin Farhan condemn the heinous Iranian aggression that targeted #Kuwait, #Saudi Arabia and sisterly nations  #KUNA #KUWAIT",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2139351312118566922",
+      "published": "2027-01-02T13:21:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Saudi Arabia",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "baa27d2ec6814a48da21945d577c9b63",
+      "title": "\u062a\u0646\u0628\u064a\u0647 \u0632\u0627\u0644 \u0627\u0644\u062e\u0637\u0631 \u0639\u0646 \u0645\u062d\u0627\u0641\u0638\u0629 \u0627\u0644\u062e\u0628\u0631\u060c \u0644\u0633\u0644\u0627\u0645\u062a\u0643 \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u0641\u064a \u0627\u062a\u0628\u0627\u0639 \u062a\u0639\u0644\u064a\u0645\u0627\u062a #\u0627\u0644\u062f\u0641\u0627\u0639_\u0627\u0644\u0645\u062f\u0646\u064a \u0648\u062a\u062c\u0646\u0628 \u0627\u0644\u062a\u062c\u0645\u0647\u0631 \u0648\u0627\u0644\u062a\u0635\u0648\u064a\u0631 \u0646\u0647\u0627\u0626\u064a\u064b\u0627. \u0641\u064a \u062d\u0627\u0644\u0629 \u0627\u0644\u0637\u0648\u0627\u0631\u0626 \u0627\u062a\u0635\u0644 \u0628\u0627\u0644\u0631\u0642\u0645 (911). Alert: The danger has passed in Al Khobar Governorate. For your safety, continue following #CivilDefense instructions and avoid gathering and filming. In case of emergency, call (911).",
+      "source": "Saudi Civil Defense (RSS.app)",
+      "source_url": "https://x.com/SaudiDCD/status/2139351185249206503",
+      "published": "2027-01-02T13:20:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Saudi Arabia",
+        "city": null,
+        "lat": 26.2172,
+        "lng": 50.1971
+      },
+      "credibility": 100,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "7c1c350097d9fb7c4f6de439299240a6",
+      "title": "\u062a\u0646\u0628\u064a\u0647 \u0632\u0627\u0644 \u0627\u0644\u062e\u0637\u0631 \u0639\u0646 \u0645\u062f\u064a\u0646\u0629 \u0627\u0644\u062f\u0645\u0627\u0645\u060c \u0644\u0633\u0644\u0627\u0645\u062a\u0643 \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u0641\u064a \u0627\u062a\u0628\u0627\u0639 \u062a\u0639\u0644\u064a\u0645\u0627\u062a #\u0627\u0644\u062f\u0641\u0627\u0639_\u0627\u0644\u0645\u062f\u0646\u064a \u0648\u062a\u062c\u0646\u0628 \u0627\u0644\u062a\u062c\u0645\u0647\u0631 \u0648\u0627\u0644\u062a\u0635\u0648\u064a\u0631 \u0646\u0647\u0627\u0626\u064a\u064b\u0627. \u0641\u064a \u062d\u0627\u0644\u0629 \u0627\u0644\u0637\u0648\u0627\u0631\u0626 \u0627\u062a\u0635\u0644 \u0628\u0627\u0644\u0631\u0642\u0645 (911). Alert: The danger has passed in Dammam City. For your safety, continue following #CivilDefense instructions and avoid gathering and filming. In case of emergency, call (911).",
+      "source": "Saudi Civil Defense (RSS.app)",
+      "source_url": "https://x.com/SaudiDCD/status/2139351062414766366",
+      "published": "2027-01-02T13:20:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Saudi Arabia",
+        "city": null,
+        "lat": 26.3927,
+        "lng": 50.0916
+      },
+      "credibility": 100,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.theguardian.com/us-news/2027/jan/02/white-house-intelligence-release-trump-attack-iran",
+      "title": "White House intelligence release offers little to back Trump justification for Iran attack",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/us-news/2027/jan/02/white-house-intelligence-release-trump-attack-iran",
+      "published": "2027-01-02T13:15:23+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "f35cca51c9772b03cc758af4a189aa37",
+      "title": "#Pakistan strongly condemns the Iranian attack on the State of #Kuwait and other brotherly countries and expresses solidarity with all these brotherly countries  #KUNA",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2139347858637701356",
+      "published": "2027-01-02T13:07:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "c06b254e618ef72072f3c9ac2a13cd44",
+      "title": "\u062a\u0645 \u0625\u0637\u0644\u0627\u0642 \u0625\u0646\u0630\u0627\u0631 \u0645\u0646 \u0627\u0644\u0645\u0646\u0635\u0629 \u0627\u0644\u0648\u0637\u0646\u064a\u0629 \u0644\u0644\u0625\u0646\u0630\u0627\u0631 \u0627\u0644\u0645\u0628\u0643\u0631 \u0641\u064a \u062d\u0627\u0644\u0627\u062a \u0627\u0644\u0637\u0648\u0627\u0631\u0626 \u0641\u064a \u0645\u062d\u0627\u0641\u0638\u0629 \u0627\u0644\u0639\u062f\u064a\u062f \u0644\u0644\u062a\u062d\u0630\u064a\u0631 \u0645\u0646 \u062e\u0637\u0631\u060c \u0627\u062a\u0628\u0639 \u0627\u0644\u0622\u062a\u064a: A warning has been issued by the National Early Warning Platform in Al Udayd Governorate to alert of a potential danger. Please follow the instructions below:",
+      "source": "Saudi Civil Defense (RSS.app)",
+      "source_url": "https://x.com/SaudiDCD/status/2139347605809414445",
+      "published": "2027-01-02T13:06:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 100,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "0b95823255bcb53e2bfee9de11de2fa9",
+      "title": "\u062a\u0645 \u0625\u0637\u0644\u0627\u0642 \u0625\u0646\u0630\u0627\u0631 \u0645\u0646 \u0627\u0644\u0645\u0646\u0635\u0629 \u0627\u0644\u0648\u0637\u0646\u064a\u0629 \u0644\u0644\u0625\u0646\u0630\u0627\u0631 \u0627\u0644\u0645\u0628\u0643\u0631 \u0641\u064a \u062d\u0627\u0644\u0627\u062a \u0627\u0644\u0637\u0648\u0627\u0631\u0626 \u0641\u064a \u0645\u062d\u0627\u0641\u0638\u0629 \u0631\u0623\u0633 \u062a\u0646\u0648\u0631\u0629 \u0644\u0644\u062a\u062d\u0630\u064a\u0631 \u0645\u0646 \u062e\u0637\u0631\u060c \u0627\u062a\u0628\u0639 \u0627\u0644\u0622\u062a\u064a: A warning has been issued by the National Early Warning Platform in Ras Tanura Governorate to alert of a potential danger. Please follow the instructions below:",
+      "source": "Saudi Civil Defense (RSS.app)",
+      "source_url": "https://x.com/SaudiDCD/status/2139347475811172458",
+      "published": "2027-01-02T13:06:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 100,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "45bf38679e17d827cece33f5cef5178a",
+      "title": "\u062a\u0645 \u0625\u0637\u0644\u0627\u0642 \u0625\u0646\u0630\u0627\u0631 \u0645\u0646 \u0627\u0644\u0645\u0646\u0635\u0629 \u0627\u0644\u0648\u0637\u0646\u064a\u0629 \u0644\u0644\u0625\u0646\u0630\u0627\u0631 \u0627\u0644\u0645\u0628\u0643\u0631 \u0641\u064a \u062d\u0627\u0644\u0627\u062a \u0627\u0644\u0637\u0648\u0627\u0631\u0626 \u0641\u064a \u0645\u062d\u0627\u0641\u0638\u0629 \u0627\u0644\u062e\u0628\u0631 \u0644\u0644\u062a\u062d\u0630\u064a\u0631 \u0645\u0646 \u062e\u0637\u0631\u060c \u0627\u062a\u0628\u0639 \u0627\u0644\u0622\u062a\u064a: A warning has been issued by the National Early Warning Platform in Al Khobar Governorate to alert of a potential danger. Please follow the instructions below:",
+      "source": "Saudi Civil Defense (RSS.app)",
+      "source_url": "https://x.com/SaudiDCD/status/2139347253802213841",
+      "published": "2027-01-02T13:05:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Saudi Arabia",
+        "city": null,
+        "lat": 26.2172,
+        "lng": 50.1971
+      },
+      "credibility": 100,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "55014f52e1a27920fd43b803964f22ad",
+      "title": "\u062a\u0645 \u0625\u0637\u0644\u0627\u0642 \u0625\u0646\u0630\u0627\u0631 \u0645\u0646 \u0627\u0644\u0645\u0646\u0635\u0629 \u0627\u0644\u0648\u0637\u0646\u064a\u0629 \u0644\u0644\u0625\u0646\u0630\u0627\u0631 \u0627\u0644\u0645\u0628\u0643\u0631 \u0641\u064a \u062d\u0627\u0644\u0627\u062a \u0627\u0644\u0637\u0648\u0627\u0631\u0626 \u0641\u064a \u0645\u062f\u064a\u0646\u0629 \u0627\u0644\u062f\u0645\u0627\u0645 \u0644\u0644\u062a\u062d\u0630\u064a\u0631 \u0645\u0646 \u062e\u0637\u0631\u060c \u0627\u062a\u0628\u0639 \u0627\u0644\u0622\u062a\u064a: A warning has been issued by the National Early Warning Platform in Dammam City to warn of a danger, follow the instructions below :",
+      "source": "Saudi Civil Defense (RSS.app)",
+      "source_url": "https://x.com/SaudiDCD/status/2139347054237209015",
+      "published": "2027-01-02T13:04:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Saudi Arabia",
+        "city": null,
+        "lat": 26.3927,
+        "lng": 50.0916
+      },
+      "credibility": 100,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "106cfb4a7078601263ea4e7ed77ff3af",
+      "title": "\u0631\u0635\u062f\u062a \u0645\u0646\u0638\u0648\u0645\u0629 \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a \u062a\u0647\u062f\u064a\u062f \u0635\u0627\u0631\u0648\u062e\u064a \u0639\u0644\u0649 \u0627\u0644\u062f\u0648\u0644\u0629\u060c \u064a\u0631\u062c\u0649 \u0627\u0644\u0628\u0642\u0627\u0621 \u0641\u064a \u0645\u0643\u0627\u0646 \u0622\u0645\u0646 \u0648\u0645\u062a\u0627\u0628\u0639\u0629 \u0627\u0644\u062a\u062d\u0630\u064a\u0631\u0627\u062a \u0648\u0627\u0644\u0645\u0633\u062a\u062c\u062f\u0627\u062a \u0645\u0646 \u0627\u0644\u0645\u0635\u0627\u062f\u0631 \u0627\u0644\u0631\u0633\u0645\u064a\u0629. UAE air defence systems detected a missile threat targeting the country. Please remain in a safe location and follow warnings and updates issued through official channels.",
+      "source": "UAE MOI (RSS.app)",
+      "source_url": "https://x.com/moiuae/status/2139346644374053067",
+      "published": "2027-01-02T13:02:00+00:00",
+      "type": "missile",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 23.4241,
+        "lng": 53.8478
+      },
+      "credibility": 100,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "9968aad51686ba27b59bd610a7106401",
+      "title": "RT by @moiuae: \u0631\u0635\u062f\u062a \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a \u062a\u0647\u062f\u064a\u062f\u0627\u064b \u0635\u0627\u0631\u0648\u062e\u064a\u0627\u064b \u0639\u0644\u0649 \u0627\u0644\u062f\u0648\u0644\u0629\u060c \u0644\u0630\u0627 \u064a\u0631\u062c\u0649 \u0645\u0646 \u0627\u0644\u062c\u0645\u0647\u0648\u0631 \u062a\u0648\u062e\u064a \u0627\u0644\u062d\u064a\u0637\u0629 \u0648\u0627\u0644\u062d\u0630\u0631 \u0648\u0627\u0644\u0627\u0644\u062a\u0632\u0627\u0645 \u0628\u0627\u0644\u062a\u0648\u062c\u064a\u0647\u0627\u062a \u0648\u0627\u0644\u062a\u0639\u0644\u064a\u0645\u0627\u062a \u0627\u0644\u0635\u0627\u062f\u0631\u0629 \u0645\u0646 \u0627\u0644\u062c\u0647\u0627\u062a \u0627\u0644\u0631\u0633\u0645\u064a\u0629\u060c \u0648\u0645\u062a\u0627\u0628\u0639\u0629 \u0622\u062e\u0631 \u0627\u0644\u0645\u0633\u062a\u062c\u062f\u0627\u062a \u0639\u0628\u0631 \u0627\u0644\u0642\u0646\u0648\u0627\u062a \u0627\u0644\u0645\u0639\u062a\u0645\u062f\u0629. \u0648\u062a\u0648\u0636\u062d \u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u062f\u0641\u0627\u0639 \u0623\u0646\u0647 \u0641\u064a \u062d\u0627\u0644 \u0633\u0645\u0627\u0639 \u0623\u064a \u0623\u0635\u0648\u0627\u062a\u060c \u0641\u0625\u0646\u0647\u0627 \u0646\u0627\u062a\u062c\u0629 \u0639\u0646 \u0639\u0645\u0644\u064a\u0627\u062a \u062a\u0635\u062f\u064a \u0648\u0627\u0639\u062a\u0631\u0627\u0636 \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a. \u0648\u062a\u0624\u0643\u062f \u0627\u0644\u0648\u0632\u0627\u0631\u0629 \u0623\u0646\u0647\u0627 \u0639\u0644\u0649 \u0623\u0647\u0628\u0629 \u0627\u0644\u0627\u0633\u062a\u0639\u062f\u0627\u062f \u0648\u0627\u0644\u062c\u0627\u0647\u0632\u064a\u0629 \u0644\u0644\u062a\u0639\u0627\u0645\u0644 \u0645\u0639 \u0623\u064a \u062a\u0647\u062f\u064a\u062f \u0628\u0645\u0627 \u064a\u0636\u0645\u0646 \u062d\u0645\u0627\u064a\u0629 \u0633\u064a\u0627\u062f\u0629 \u0627\u0644\u062f\u0648\u0644\u0629 \u0648\u0623\u0645\u0646\u0647\u0627 \u0648\u0627\u0633\u062a\u0642\u0631\u0627\u0631\u0647\u0627. Air Defence Systems have detected a missile threat targeting the country, kindly be cautious and careful, and adhere to the directives and instructions issued by official authorities, and follow the updates through authorized channels. The Ministry of Defence clarifies t",
+      "source": "UAE MOI (RSS.app)",
+      "source_url": "https://x.com/modgovae/status/2139346487502946808",
+      "published": "2027-01-02T13:02:00+00:00",
+      "type": "missile",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 23.4241,
+        "lng": 53.8478
+      },
+      "credibility": 100,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "9968aad51686ba27b59bd610a7106401",
+      "title": "\u0631\u0635\u062f\u062a \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a \u062a\u0647\u062f\u064a\u062f\u0627\u064b \u0635\u0627\u0631\u0648\u062e\u064a\u0627\u064b \u0639\u0644\u0649 \u0627\u0644\u062f\u0648\u0644\u0629\u060c \u0644\u0630\u0627 \u064a\u0631\u062c\u0649 \u0645\u0646 \u0627\u0644\u062c\u0645\u0647\u0648\u0631 \u062a\u0648\u062e\u064a \u0627\u0644\u062d\u064a\u0637\u0629 \u0648\u0627\u0644\u062d\u0630\u0631 \u0648\u0627\u0644\u0627\u0644\u062a\u0632\u0627\u0645 \u0628\u0627\u0644\u062a\u0648\u062c\u064a\u0647\u0627\u062a \u0648\u0627\u0644\u062a\u0639\u0644\u064a\u0645\u0627\u062a \u0627\u0644\u0635\u0627\u062f\u0631\u0629 \u0645\u0646 \u0627\u0644\u062c\u0647\u0627\u062a \u0627\u0644\u0631\u0633\u0645\u064a\u0629\u060c \u0648\u0645\u062a\u0627\u0628\u0639\u0629 \u0622\u062e\u0631 \u0627\u0644\u0645\u0633\u062a\u062c\u062f\u0627\u062a \u0639\u0628\u0631 \u0627\u0644\u0642\u0646\u0648\u0627\u062a \u0627\u0644\u0645\u0639\u062a\u0645\u062f\u0629. \u0648\u062a\u0648\u0636\u062d \u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u062f\u0641\u0627\u0639 \u0623\u0646\u0647 \u0641\u064a \u062d\u0627\u0644 \u0633\u0645\u0627\u0639 \u0623\u064a \u0623\u0635\u0648\u0627\u062a\u060c \u0641\u0625\u0646\u0647\u0627 \u0646\u0627\u062a\u062c\u0629 \u0639\u0646 \u0639\u0645\u0644\u064a\u0627\u062a \u062a\u0635\u062f\u064a \u0648\u0627\u0639\u062a\u0631\u0627\u0636 \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a. \u0648\u062a\u0624\u0643\u062f \u0627\u0644\u0648\u0632\u0627\u0631\u0629 \u0623\u0646\u0647\u0627 \u0639\u0644\u0649 \u0623\u0647\u0628\u0629 \u0627\u0644\u0627\u0633\u062a\u0639\u062f\u0627\u062f \u0648\u0627\u0644\u062c\u0627\u0647\u0632\u064a\u0629 \u0644\u0644\u062a\u0639\u0627\u0645\u0644 \u0645\u0639 \u0623\u064a \u062a\u0647\u062f\u064a\u062f \u0628\u0645\u0627 \u064a\u0636\u0645\u0646 \u062d\u0645\u0627\u064a\u0629 \u0633\u064a\u0627\u062f\u0629 \u0627\u0644\u062f\u0648\u0644\u0629 \u0648\u0623\u0645\u0646\u0647\u0627 \u0648\u0627\u0633\u062a\u0642\u0631\u0627\u0631\u0647\u0627. Air Defence Systems have detected a missile threat targeting the country, kindly be cautious and careful, and adhere to the directives and instructions issued by official authorities, and follow the updates through authorized channels. The Ministry of Defence clarifies that, if any sou",
+      "source": "UAE MOD (RSS.app)",
+      "source_url": "https://x.com/modgovae/status/2139346487502946808",
+      "published": "2027-01-02T13:02:00+00:00",
+      "type": "missile",
+      "status": "confirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 100,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "106cfb4a7078601263ea4e7ed77ff3af",
+      "title": "\u0631\u0635\u062f\u062a \u0645\u0646\u0638\u0648\u0645\u0629 \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a \u062a\u0647\u062f\u064a\u062f \u0635\u0627\u0631\u0648\u062e\u064a \u0639\u0644\u0649 \u0627\u0644\u062f\u0648\u0644\u0629\u060c \u064a\u0631\u062c\u0649 \u0627\u0644\u0628\u0642\u0627\u0621 \u0641\u064a \u0645\u0643\u0627\u0646 \u0622\u0645\u0646 \u0648\u0645\u062a\u0627\u0628\u0639\u0629 \u0627\u0644\u062a\u062d\u0630\u064a\u0631\u0627\u062a \u0648\u0627\u0644\u0645\u0633\u062a\u062c\u062f\u0627\u062a \u0645\u0646 \u0627\u0644\u0645\u0635\u0627\u062f\u0631 \u0627\u0644\u0631\u0633\u0645\u064a\u0629. UAE air defence systems detected a missile threat targeting the country. Please remain in a safe location and follow warnings and updates issued through official channels.",
+      "source": "IDF (RSS.app)",
+      "source_url": "https://x.com/moiuae/status/2139346644374053067",
+      "published": "2027-01-02T13:02:00+00:00",
+      "type": "missile",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 23.4241,
+        "lng": 53.8478
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "9968aad51686ba27b59bd610a7106401",
+      "title": "RT by @moiuae: \u0631\u0635\u062f\u062a \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a \u062a\u0647\u062f\u064a\u062f\u0627\u064b \u0635\u0627\u0631\u0648\u062e\u064a\u0627\u064b \u0639\u0644\u0649 \u0627\u0644\u062f\u0648\u0644\u0629\u060c \u0644\u0630\u0627 \u064a\u0631\u062c\u0649 \u0645\u0646 \u0627\u0644\u062c\u0645\u0647\u0648\u0631 \u062a\u0648\u062e\u064a \u0627\u0644\u062d\u064a\u0637\u0629 \u0648\u0627\u0644\u062d\u0630\u0631 \u0648\u0627\u0644\u0627\u0644\u062a\u0632\u0627\u0645 \u0628\u0627\u0644\u062a\u0648\u062c\u064a\u0647\u0627\u062a \u0648\u0627\u0644\u062a\u0639\u0644\u064a\u0645\u0627\u062a \u0627\u0644\u0635\u0627\u062f\u0631\u0629 \u0645\u0646 \u0627\u0644\u062c\u0647\u0627\u062a \u0627\u0644\u0631\u0633\u0645\u064a\u0629\u060c \u0648\u0645\u062a\u0627\u0628\u0639\u0629 \u0622\u062e\u0631 \u0627\u0644\u0645\u0633\u062a\u062c\u062f\u0627\u062a \u0639\u0628\u0631 \u0627\u0644\u0642\u0646\u0648\u0627\u062a \u0627\u0644\u0645\u0639\u062a\u0645\u062f\u0629. \u0648\u062a\u0648\u0636\u062d \u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u062f\u0641\u0627\u0639 \u0623\u0646\u0647 \u0641\u064a \u062d\u0627\u0644 \u0633\u0645\u0627\u0639 \u0623\u064a \u0623\u0635\u0648\u0627\u062a\u060c \u0641\u0625\u0646\u0647\u0627 \u0646\u0627\u062a\u062c\u0629 \u0639\u0646 \u0639\u0645\u0644\u064a\u0627\u062a \u062a\u0635\u062f\u064a \u0648\u0627\u0639\u062a\u0631\u0627\u0636 \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a. \u0648\u062a\u0624\u0643\u062f \u0627\u0644\u0648\u0632\u0627\u0631\u0629 \u0623\u0646\u0647\u0627 \u0639\u0644\u0649 \u0623\u0647\u0628\u0629 \u0627\u0644\u0627\u0633\u062a\u0639\u062f\u0627\u062f \u0648\u0627\u0644\u062c\u0627\u0647\u0632\u064a\u0629 \u0644\u0644\u062a\u0639\u0627\u0645\u0644 \u0645\u0639 \u0623\u064a \u062a\u0647\u062f\u064a\u062f \u0628\u0645\u0627 \u064a\u0636\u0645\u0646 \u062d\u0645\u0627\u064a\u0629 \u0633\u064a\u0627\u062f\u0629 \u0627\u0644\u062f\u0648\u0644\u0629 \u0648\u0623\u0645\u0646\u0647\u0627 \u0648\u0627\u0633\u062a\u0642\u0631\u0627\u0631\u0647\u0627. Air Defence Systems have detected a missile threat targeting the country, kindly be cautious and careful, and adhere to the directives and instructions issued by official authorities, and follow the updates through authorized channels. The Ministry of Defence clarifies t",
+      "source": "IDF (RSS.app)",
+      "source_url": "https://x.com/modgovae/status/2139346487502946808",
+      "published": "2027-01-02T13:02:00+00:00",
+      "type": "missile",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 23.4241,
+        "lng": 53.8478
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "4e2cc57d342f7b95f6bbd4d4346d71eb",
+      "title": "UAE air defence systems detected a missile threat targeting the county. Please remain in a safe location and follow warnings and updates issued through official channels.",
+      "source": "UAE NCEMA (RSS.app)",
+      "source_url": "https://x.com/NCEMAUAE/status/2139346324474708464",
+      "published": "2027-01-02T13:01:00+00:00",
+      "type": "missile",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 23.4241,
+        "lng": 53.8478
+      },
+      "credibility": 100,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "cee531413f0ee71e7b49f116ea9b756b",
+      "title": "#US Embassy in #Riyadh comes under Iran drone attack  #KUNA #Kuwait",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2139342300673163320",
+      "published": "2027-01-02T12:45:00+00:00",
+      "type": "drone",
+      "status": "confirmed",
+      "location": {
+        "country": "Saudi Arabia",
+        "city": null,
+        "lat": 24.7136,
+        "lng": 46.6753
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o#0",
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "source": "BBC Middle East",
+      "source_url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-02T12:43:59+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 95,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "d0fb393cbc4d54c511bc362460f788ef",
+      "title": "#Kuwait Health Ministry: Nine cases resulting from the heinous Iranian aggression involve individuals of two nationalities, Arab & Asian, in addition to one case of a Gulf nationality, this includes three fatalities all of a single Arab nationality, one at the scene of the incident, another upon arrival at the hospital, and the third during surgical intervention, while injuries included one critical case  #KUNA",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2139341645799661981",
+      "published": "2027-01-02T12:42:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.theguardian.com/world/2027/jan/02/us-israel-airstrikes-missile-attacks-iran-donald-trump",
+      "title": "US-Israeli airstrikes provoke missile attacks by Iran on multiple targets",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2027/jan/02/us-israel-airstrikes-missile-attacks-iran-donald-trump",
+      "published": "2027-01-02T12:26:24+00:00",
+      "type": "missile",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/business/energy/2027/01/02/dana-gas-suspends-production-in-iraqs-kurdistan-region/",
+      "title": "Dana Gas suspends production in Iraq\u2019s Kurdistan region amid renewed Iran war",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/business/energy/2027/01/02/dana-gas-suspends-production-in-iraqs-kurdistan-region/",
+      "published": "2027-01-02T12:21:33+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "e359b19645459d27e13a33e9ce9ed058",
+      "title": ". UAE Attorney-General: Filming, sharing footage of attacks, interceptions threaten national security, lives, vital faci...",
+      "source": "WAM News (RSS.app)",
+      "source_url": "https://www.instagram.com/p/DhsWAA9N_cs",
+      "published": "2027-01-02T12:09:35+00:00",
       "type": "incident",
       "status": "confirmed",
       "location": {
         "country": "UAE",
         "city": null,
-        "lat": 25.2048,
-        "lng": 55.2708
+        "lat": 23.4241,
+        "lng": 53.8478
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "8fd3616a2913237856d4d962204b9e31",
+      "title": ". The United Arab Emirates has condemned in the strongest terms the unprovoked Iranian aggression targeting the State of...",
+      "source": "WAM News (RSS.app)",
+      "source_url": "https://www.instagram.com/p/DhsV62FNnfF",
+      "published": "2027-01-02T12:08:53+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.theguardian.com/world/2027/jan/02/trump-renewed-attack-iran-top-brass-huge-gamble",
+      "title": "Why Trump\u2019s renewed attack on Iran\u2019s leadership is a huge gamble",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2027/jan/02/trump-renewed-attack-iran-top-brass-huge-gamble",
+      "published": "2027-01-02T12:00:49+00:00",
+      "type": "naval",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.theguardian.com/us-news/2027/jan/02/adam-hamawy-democrat-congress",
+      "title": "Democrat who treated wounded children in Gaza seeks answers on US weapons to Israel",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/us-news/2027/jan/02/adam-hamawy-democrat-congress",
+      "published": "2027-01-02T12:00:48+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Palestine",
+        "city": null,
+        "lat": 31.5017,
+        "lng": 34.4668
+      },
+      "credibility": 90,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/podcasts/trending-middle-east/2027/01/02/iran-war-resumes-after-us-and-israel-launch-new-bombing-campaign/",
+      "title": "Iran war resumes after US and Israel launch new bombing campaign",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/podcasts/trending-middle-east/2027/01/02/iran-war-resumes-after-us-and-israel-launch-new-bombing-campaign/",
+      "published": "2027-01-02T10:33:22+00:00",
+      "type": "airstrike",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "e46c1b7199af7748e18433e3aac2ab65",
+      "title": "\u0631\u0635\u062f\u062a \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a \u062a\u0647\u062f\u064a\u062f\u0627\u064b \u0635\u0627\u0631\u0648\u062e\u064a\u0627\u064b \u0639\u0644\u0649 \u0627\u0644\u062f\u0648\u0644\u0629\u060c \u0644\u0630\u0627 \u064a\u0631\u062c\u0649 \u0645\u0646 \u0627\u0644\u062c\u0645\u0647\u0648\u0631 \u062a\u0648\u062e\u064a \u0627\u0644\u062d\u064a\u0637\u0629 \u0648\u0627\u0644\u062d\u0630\u0631 \u0648\u0627\u0644\u0627\u0644\u062a\u0632\u0627\u0645 \u0628\u0627\u0644\u062a\u0648\u062c\u064a\u0647\u0627\u062a \u0648\u0627\u0644\u062a\u0639\u0644\u064a\u0645\u0627\u062a \u0627\u0644\u0635\u0627\u062f\u0631\u0629 \u0645\u0646 \u0627\u0644\u062c\u0647\u0627\u062a \u0627\u0644\u0631\u0633\u0645\u064a\u0629\u060c \u0648\u0645\u062a\u0627\u0628\u0639\u0629 \u0622\u062e\u0631 \u0627\u0644\u0645\u0633\u062a\u062c\u062f\u0627\u062a \u0639\u0628\u0631 \u0627\u0644\u0642\u0646\u0648\u0627\u062a \u0627\u0644\u0645\u0639\u062a\u0645\u062f\u0629. \u0648\u062a\u0648\u0636\u062d \u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u062f\u0641\u0627\u0639 \u0623\u0646\u0647 \u0641\u064a \u062d\u0627\u0644 \u0633\u0645\u0627\u0639 \u0623\u064a \u0623\u0635\u0648\u0627\u062a\u060c \u0641\u0625\u0646\u0647\u0627 \u0646\u0627\u062a\u062c\u0629 \u0639\u0646 \u0639\u0645\u0644\u064a\u0627\u062a \u062a\u0635\u062f\u064a \u0648\u0627\u0639\u062a\u0631\u0627\u0636 \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a. \u0648\u062a\u0624\u0643\u062f \u0627\u0644\u0648\u0632\u0627\u0631\u0629 \u0623\u0646\u0647\u0627 \u0639\u0644\u0649 \u0623\u0647\u0628\u0629 \u0627\u0644\u0627\u0633\u062a\u0639\u062f\u0627\u062f \u0648\u0627\u0644\u062c\u0627\u0647\u0632\u064a\u0629 \u0644\u0644\u062a\u0639\u0627\u0645\u0644 \u0645\u0639 \u0623\u064a \u062a\u0647\u062f\u064a\u062f \u0628\u0645\u0627 \u064a\u0636\u0645\u0646 \u062d\u0645\u0627\u064a\u0629 \u0633\u064a\u0627\u062f\u0629 \u0627\u0644\u062f\u0648\u0644\u0629 \u0648\u0623\u0645\u0646\u0647\u0627 \u0648\u0627\u0633\u062a\u0642\u0631\u0627\u0631\u0647\u0627. Air Defence Systems have detected a missile threat targeting the country, kindly be cautious and careful, and adhere to the directives and instructions issued by official authorities, and follow the updates through authorized channels. The Ministry of Defence clarifies that, if any sou",
+      "source": "UAE MOD (RSS.app)",
+      "source_url": "https://x.com/modgovae/status/2139306007616442820",
+      "published": "2027-01-02T10:21:00+00:00",
+      "type": "missile",
+      "status": "confirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 100,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "90d9d25847122f126476ba8f121b9417",
+      "title": "UAE air defence systems detected a missile threat targeting the county. Please remain in a safe location and follow warnings and updates issued through official channels.",
+      "source": "UAE NCEMA (RSS.app)",
+      "source_url": "https://x.com/NCEMAUAE/status/2139305897897922838",
+      "published": "2027-01-02T10:20:00+00:00",
+      "type": "missile",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 23.4241,
+        "lng": 53.8478
+      },
+      "credibility": 100,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "3f66dfb89d899b39fbd3d2a272a75d8c",
+      "title": ". Abu Dhabi authorities have responded to an incident in a farm at Al Samha, following the successful interception of dr...",
+      "source": "WAM News (RSS.app)",
+      "source_url": "https://www.instagram.com/p/DhsITJcoeDJ",
+      "published": "2027-01-02T10:10:06+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 24.4539,
+        "lng": 54.3773
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "068cf3bd717b3994a29a54f93ae514a6",
+      "title": ". Iran\u2019s nuclear regulatory \u200bbody has officially notified the International Atomic Energy Agency (IAEA) of aerial and mi...",
+      "source": "WAM News (RSS.app)",
+      "source_url": "https://www.instagram.com/p/DhsHMeHIBmg",
+      "published": "2027-01-02T10:00:19+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "a53dedc31a7f559e5aea722ce1d3e1e6",
+      "title": ". The United Arab Emirates has strongly condemned the unprovoked Iranian aggression against the country, involving balli...",
+      "source": "WAM News (RSS.app)",
+      "source_url": "https://www.instagram.com/p/DhsG_FNIzfL",
+      "published": "2027-01-02T09:58:32+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "8c8bce42b5ca255adc91251ab82ebf2b",
+      "title": "RT by @CivilDefenceAD: Abu Dhabi authorities have responded to an incident in a farm at Al Samha, following the successful interception of drones by air defence systems. The incident resulted in an indian national sustaining a minor injury. The public is advised to obtain information from official sources only and to avoid spreading rumours or unverified information.",
+      "source": "Abu Dhabi Civil Defence (RSS.app)",
+      "source_url": "https://x.com/ADMediaOffice/status/2139299861774422425",
+      "published": "2027-01-02T09:56:00+00:00",
+      "type": "drone",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 24.4539,
+        "lng": 54.3773
+      },
+      "credibility": 100,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/uae/2027/01/02/gargash-condemns-renewed-iranian-attacks-on-uae-and-gulf-neighbours/",
+      "title": "UAE condemns renewed Iranian attacks on country and Gulf neighbours",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/uae/2027/01/02/gargash-condemns-renewed-iranian-attacks-on-uae-and-gulf-neighbours/",
+      "published": "2027-01-02T09:36:47+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/mena/2027/01/02/panicked-residents-clog-roads-out-of-southern-lebanon-and-beirut-after-fresh-us-israeli-attacks-on-iran/",
+      "title": "Panicked residents clog roads out of southern Lebanon and Beirut after US-Israeli attacks on Iran",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2027/01/02/panicked-residents-clog-roads-out-of-southern-lebanon-and-beirut-after-fresh-us-israeli-attacks-on-iran/",
+      "published": "2027-01-02T09:09:27+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Lebanon",
+        "city": null,
+        "lat": 33.8938,
+        "lng": 35.5018
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/mena/2027/01/02/iraq-hit-by-wave-of-deadly-attacks-as-iran-war-resumes/",
+      "title": "At least 42 killed and 165 injured in wave of attacks across Iraq",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2027/01/02/iraq-hit-by-wave-of-deadly-attacks-as-iran-war-resumes/",
+      "published": "2027-01-02T09:07:10+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iraq",
+        "city": null,
+        "lat": 33.2232,
+        "lng": 43.6793
+      },
+      "credibility": 85,
+      "is_government": false,
+      "casualties": {
+        "total": 207,
+        "military": 0,
+        "civilian": 207
+      }
+    },
+    {
+      "id": "a2527b3a7428d474aa0d407ecac2e2d0",
+      "title": "\u0631\u0635\u062f\u062a \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a \u062a\u0647\u062f\u064a\u062f\u0627\u064b \u0635\u0627\u0631\u0648\u062e\u064a\u0627\u064b \u0639\u0644\u0649 \u0627\u0644\u062f\u0648\u0644\u0629\u060c \u0644\u0630\u0627 \u064a\u0631\u062c\u0649 \u0645\u0646 \u0627\u0644\u062c\u0645\u0647\u0648\u0631 \u062a\u0648\u062e\u064a \u0627\u0644\u062d\u064a\u0637\u0629 \u0648\u0627\u0644\u062d\u0630\u0631 \u0648\u0627\u0644\u0627\u0644\u062a\u0632\u0627\u0645 \u0628\u0627\u0644\u062a\u0648\u062c\u064a\u0647\u0627\u062a \u0648\u0627\u0644\u062a\u0639\u0644\u064a\u0645\u0627\u062a \u0627\u0644\u0635\u0627\u062f\u0631\u0629 \u0645\u0646 \u0627\u0644\u062c\u0647\u0627\u062a \u0627\u0644\u0631\u0633\u0645\u064a\u0629\u060c \u0648\u0645\u062a\u0627\u0628\u0639\u0629 \u0622\u062e\u0631 \u0627\u0644\u0645\u0633\u062a\u062c\u062f\u0627\u062a \u0639\u0628\u0631 \u0627\u0644\u0642\u0646\u0648\u0627\u062a \u0627\u0644\u0645\u0639\u062a\u0645\u062f\u0629. \u0648\u062a\u0648\u0636\u062d \u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u062f\u0641\u0627\u0639 \u0623\u0646\u0647 \u0641\u064a \u062d\u0627\u0644 \u0633\u0645\u0627\u0639 \u0623\u064a \u0623\u0635\u0648\u0627\u062a\u060c \u0641\u0625\u0646\u0647\u0627 \u0646\u0627\u062a\u062c\u0629 \u0639\u0646 \u0639\u0645\u0644\u064a\u0627\u062a \u062a\u0635\u062f\u064a \u0648\u0627\u0639\u062a\u0631\u0627\u0636 \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a. \u0648\u062a\u0624\u0643\u062f \u0627\u0644\u0648\u0632\u0627\u0631\u0629 \u0623\u0646\u0647\u0627 \u0639\u0644\u0649 \u0623\u0647\u0628\u0629 \u0627\u0644\u0627\u0633\u062a\u0639\u062f\u0627\u062f \u0648\u0627\u0644\u062c\u0627\u0647\u0632\u064a\u0629 \u0644\u0644\u062a\u0639\u0627\u0645\u0644 \u0645\u0639 \u0623\u064a \u062a\u0647\u062f\u064a\u062f \u0628\u0645\u0627 \u064a\u0636\u0645\u0646 \u062d\u0645\u0627\u064a\u0629 \u0633\u064a\u0627\u062f\u0629 \u0627\u0644\u062f\u0648\u0644\u0629 \u0648\u0623\u0645\u0646\u0647\u0627 \u0648\u0627\u0633\u062a\u0642\u0631\u0627\u0631\u0647\u0627. Air Defence Systems have detected a missile threat targeting the country, kindly be cautious and careful, and adhere to the directives and instructions issued by official authorities, and follow the updates through authorized channels. The Ministry of Defence clarifies that, if any sou",
+      "source": "UAE MOD (RSS.app)",
+      "source_url": "https://x.com/modgovae/status/2139287371405463833",
+      "published": "2027-01-02T09:07:00+00:00",
+      "type": "missile",
+      "status": "confirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 100,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "51fb4e0ea50a734dc6179e1d2142f8ab",
+      "title": "UAE air defence systems detected a missile threat targeting the county. Please remain in a safe location and follow warnings and updates issued through official channels.",
+      "source": "UAE NCEMA (RSS.app)",
+      "source_url": "https://x.com/NCEMAUAE/status/2139287264534708392",
+      "published": "2027-01-02T09:06:00+00:00",
+      "type": "missile",
+      "status": "confirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 23.4241,
+        "lng": 53.8478
+      },
+      "credibility": 100,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "69d5334b10cc7d41a018886ff4c73e6b",
+      "title": "Authorities confirm that the incident caused by debris from an interception that fell on a building in the Nad Al Sheba area resulted in one Indian national being killed and 12 others injured, comprising Indian, Nepalese and Pakistani nationals. The incident was handled in accordance with the highest safety standards, and the injured received the necessary medical care.",
+      "source": "Dubai Media Office (RSS.app)",
+      "source_url": "https://x.com/DXBMediaOffice/status/2139272434956296517",
+      "published": "2027-01-02T08:07:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "df6b994c1256e3e1c3f8af5c87bcb727",
+      "title": ". Ministry of Interior urges the public to refrain from taking or sharing photos or videos of interception operations, i...",
+      "source": "WAM News (RSS.app)",
+      "source_url": "https://www.instagram.com/p/Dhr5wlcoN1d",
+      "published": "2027-01-02T08:02:52+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
+      },
+      "credibility": 95,
+      "is_government": true,
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "88e5594a6a1f271f8e8cdefb26cc1892",
+      "title": ". Jasem Mohamed Albudaiwi, Secretary-General of the Gulf Cooperation Council (GCC), condemned and denounced in the stron...",
+      "source": "WAM News (RSS.app)",
+      "source_url": "https://www.instagram.com/p/Dhr4wDcIxZQ",
+      "published": "2027-01-02T07:54:08+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0
       },
       "credibility": 95,
       "is_government": true,
@@ -157,94 +1543,6 @@
       }
     },
     {
-      "id": "1be3a3fb026419e5d3b5bbb5cfaf5f50",
-      "title": "\u062a\u0645 \u0625\u0637\u0644\u0627\u0642 \u0625\u0646\u0630\u0627\u0631 \u0645\u0646 \u0627\u0644\u0645\u0646\u0635\u0629 \u0627\u0644\u0648\u0637\u0646\u064a\u0629 \u0644\u0644\u0625\u0646\u0630\u0627\u0631 \u0627\u0644\u0645\u0628\u0643\u0631 \u0641\u064a \u062d\u0627\u0644\u0627\u062a \u0627\u0644\u0637\u0648\u0627\u0631\u0626 \u0641\u064a \u0645\u062d\u0627\u0641\u0638\u0629 \u0627\u0644\u062e\u0631\u062c \u0644\u0644\u062a\u062d\u0630\u064a\u0631 \u0645\u0646 \u062e\u0637\u0631\u060c \u0627\u062a\u0628\u0639 \u0627\u0644\u0622\u062a\u064a: A warning has been issued by the National Early Warning Platform in Al Kharj Governorate to alert of a potential danger. Please follow the instructions below:",
-      "source": "Saudi Civil Defense (RSS.app)",
-      "source_url": "https://x.com/SaudiDCD/status/2139264213625491765",
-      "published": "2027-01-02T07:35:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "adaf835165b73d4254b34022a8c595fc",
-      "title": "\u062a\u0645 \u0625\u0637\u0644\u0627\u0642 \u0625\u0646\u0630\u0627\u0631 \u0645\u0646 \u0627\u0644\u0645\u0646\u0635\u0629 \u0627\u0644\u0648\u0637\u0646\u064a\u0629 \u0644\u0644\u0625\u0646\u0630\u0627\u0631 \u0627\u0644\u0645\u0628\u0643\u0631 \u0641\u064a \u062d\u0627\u0644\u0627\u062a \u0627\u0644\u0637\u0648\u0627\u0631\u0626 \u0641\u064a \u0645\u062f\u064a\u0646\u0629 \u0627\u0644\u0631\u064a\u0627\u0636 \u0644\u0644\u062a\u062d\u0630\u064a\u0631 \u0645\u0646 \u062e\u0637\u0631\u060c \u0627\u062a\u0628\u0639 \u0627\u0644\u0622\u062a\u064a: A warning has been issued by the National Early Warning Platform in Riyadh City to alert of a potential danger. Please follow the instructions below:",
-      "source": "Saudi Civil Defense (RSS.app)",
-      "source_url": "https://x.com/SaudiDCD/status/2139263999225336282",
-      "published": "2027-01-02T07:34:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Saudi Arabia",
-        "city": null,
-        "lat": 24.7136,
-        "lng": 46.6753
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "9d20d000263cff13864bb8540af4c0e4",
-      "title": "#Bahrain condemns Iranian attacks targeting its territory as well as the #UAE, #Saudi Arabia, #Qatar & #Kuwait  #KUNA",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2139263802805825976",
-      "published": "2027-01-02T07:33:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o#0",
-      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-      "source": "BBC Middle East",
-      "source_url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-02T07:31:51+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 95,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "71f31d5d69cedd6d511f771d5e98d3ba",
       "title": "Operation True Alliance MDA Spokesperson: Following the missile alerts that sounded in the Jerusalem area in recent minutes: MDA EMTs and paramedics are on scene treating a male in his 70s in moderate condition, suffering from burns. Further updates to follow.",
       "source": "Magen David Adom (RSS.app)",
@@ -257,28 +1555,6 @@
         "city": null,
         "lat": 31.7683,
         "lng": 35.2137
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "aa85f8fcbb975293e8bfbf4f72b1a27b",
-      "title": "#Saudia Airlines temporarily cancels flights to & from #Kuwait, #AbuDhabi, #Dubai, #Doha & #Bahrain amid ongoing regional developments until Sunday  #KUNA",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2139261548417700304",
-      "published": "2027-01-02T07:24:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 25.2048,
-        "lng": 55.2708
       },
       "credibility": 95,
       "is_government": true,
@@ -303,50 +1579,6 @@
         "lng": 53.688
       },
       "credibility": 95,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "24d9b3c96a08a92c62e8980574458652",
-      "title": "\u062a\u0646\u0628\u064a\u0647 \u0632\u0627\u0644 \u0627\u0644\u062e\u0637\u0631 \u0639\u0646 \u0645\u062d\u0627\u0641\u0638\u0629 \u0628\u0642\u064a\u0642\u060c \u0644\u0633\u0644\u0627\u0645\u062a\u0643 \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u0641\u064a \u0627\u062a\u0628\u0627\u0639 \u062a\u0639\u0644\u064a\u0645\u0627\u062a #\u0627\u0644\u062f\u0641\u0627\u0639_\u0627\u0644\u0645\u062f\u0646\u064a \u0648\u062a\u062c\u0646\u0628 \u0627\u0644\u062a\u062c\u0645\u0647\u0631 \u0648\u0627\u0644\u062a\u0635\u0648\u064a\u0631 \u0646\u0647\u0627\u0626\u064a\u064b\u0627. \u0641\u064a \u062d\u0627\u0644\u0629 \u0627\u0644\u0637\u0648\u0627\u0631\u0626 \u0627\u062a\u0635\u0644 \u0628\u0627\u0644\u0631\u0642\u0645 (911). Alert: The danger has passed in Buqayq Governorate. For your safety, continue following #CivilDefense instructions and avoid gathering and filming. In case of emergency, call (911).",
-      "source": "Saudi Civil Defense (RSS.app)",
-      "source_url": "https://x.com/SaudiDCD/status/2139252719068004711",
-      "published": "2027-01-02T06:49:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
-      "title": "Burnham urged Trump to consider \u2018alternatives\u2019 to Iran attacks in call",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
-      "published": "2027-01-02T06:48:47+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 90,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -399,94 +1631,6 @@
       }
     },
     {
-      "id": "d1ce6537692bf3cb6205191548e7593a",
-      "title": "\u062a\u0645 \u0625\u0637\u0644\u0627\u0642 \u0625\u0646\u0630\u0627\u0631 \u0645\u0646 \u0627\u0644\u0645\u0646\u0635\u0629 \u0627\u0644\u0648\u0637\u0646\u064a\u0629 \u0644\u0644\u0625\u0646\u0630\u0627\u0631 \u0627\u0644\u0645\u0628\u0643\u0631 \u0641\u064a \u062d\u0627\u0644\u0627\u062a \u0627\u0644\u0637\u0648\u0627\u0631\u0626 \u0641\u064a \u0645\u062d\u0627\u0641\u0638\u0629 \u0628\u0642\u064a\u0642 \u0644\u0644\u062a\u062d\u0630\u064a\u0631 \u0645\u0646 \u062e\u0637\u0631\u060c \u0627\u062a\u0628\u0639 \u0627\u0644\u0622\u062a\u064a: A warning has been issued by the National Early Warning Platform in Buqayq Governorate to alert of a potential danger. Please follow the instructions below:",
-      "source": "Saudi Civil Defense (RSS.app)",
-      "source_url": "https://x.com/SaudiDCD/status/2139251303591403532",
-      "published": "2027-01-02T06:43:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "477767e304f8827724784789d9f0b643",
-      "title": "\u0631\u0635\u062f\u062a \u0645\u0646\u0638\u0648\u0645\u0629 \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a \u062a\u0647\u062f\u064a\u062f \u0635\u0627\u0631\u0648\u062e\u064a \u0639\u0644\u0649 \u0627\u0644\u062f\u0648\u0644\u0629\u060c \u064a\u0631\u062c\u0649 \u0627\u0644\u0628\u0642\u0627\u0621 \u0641\u064a \u0645\u0643\u0627\u0646 \u0622\u0645\u0646 \u0648\u0645\u062a\u0627\u0628\u0639\u0629 \u0627\u0644\u062a\u062d\u0630\u064a\u0631\u0627\u062a \u0648\u0627\u0644\u0645\u0633\u062a\u062c\u062f\u0627\u062a \u0645\u0646 \u0627\u0644\u0645\u0635\u0627\u062f\u0631 \u0627\u0644\u0631\u0633\u0645\u064a\u0629. UAE air defence systems detected a missile threat targeting the country. Please remain in a safe location and follow warnings and updates issued through official channels.",
-      "source": "UAE MOI (RSS.app)",
-      "source_url": "https://x.com/moiuae/status/2139248220291371045",
-      "published": "2027-01-02T06:31:00+00:00",
-      "type": "missile",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 23.4241,
-        "lng": 53.8478
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "477767e304f8827724784789d9f0b643",
-      "title": "\u0631\u0635\u062f\u062a \u0645\u0646\u0638\u0648\u0645\u0629 \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a \u062a\u0647\u062f\u064a\u062f \u0635\u0627\u0631\u0648\u062e\u064a \u0639\u0644\u0649 \u0627\u0644\u062f\u0648\u0644\u0629\u060c \u064a\u0631\u062c\u0649 \u0627\u0644\u0628\u0642\u0627\u0621 \u0641\u064a \u0645\u0643\u0627\u0646 \u0622\u0645\u0646 \u0648\u0645\u062a\u0627\u0628\u0639\u0629 \u0627\u0644\u062a\u062d\u0630\u064a\u0631\u0627\u062a \u0648\u0627\u0644\u0645\u0633\u062a\u062c\u062f\u0627\u062a \u0645\u0646 \u0627\u0644\u0645\u0635\u0627\u062f\u0631 \u0627\u0644\u0631\u0633\u0645\u064a\u0629. UAE air defence systems detected a missile threat targeting the country. Please remain in a safe location and follow warnings and updates issued through official channels.",
-      "source": "IDF (RSS.app)",
-      "source_url": "https://x.com/moiuae/status/2139248220291371045",
-      "published": "2027-01-02T06:31:00+00:00",
-      "type": "missile",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 23.4241,
-        "lng": 53.8478
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "12ef9c9365184c2237ce2a0b68ca21d2",
-      "title": "RT by @moiuae: \u0631\u0635\u062f\u062a \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a \u062a\u0647\u062f\u064a\u062f\u0627\u064b \u0635\u0627\u0631\u0648\u062e\u064a\u0627\u064b \u0639\u0644\u0649 \u0627\u0644\u062f\u0648\u0644\u0629\u060c \u0644\u0630\u0627 \u064a\u0631\u062c\u0649 \u0645\u0646 \u0627\u0644\u062c\u0645\u0647\u0648\u0631 \u062a\u0648\u062e\u064a \u0627\u0644\u062d\u064a\u0637\u0629 \u0648\u0627\u0644\u062d\u0630\u0631 \u0648\u0627\u0644\u0627\u0644\u062a\u0632\u0627\u0645 \u0628\u0627\u0644\u062a\u0648\u062c\u064a\u0647\u0627\u062a \u0648\u0627\u0644\u062a\u0639\u0644\u064a\u0645\u0627\u062a \u0627\u0644\u0635\u0627\u062f\u0631\u0629 \u0645\u0646 \u0627\u0644\u062c\u0647\u0627\u062a \u0627\u0644\u0631\u0633\u0645\u064a\u0629\u060c \u0648\u0645\u062a\u0627\u0628\u0639\u0629 \u0622\u062e\u0631 \u0627\u0644\u0645\u0633\u062a\u062c\u062f\u0627\u062a \u0639\u0628\u0631 \u0627\u0644\u0642\u0646\u0648\u0627\u062a \u0627\u0644\u0645\u0639\u062a\u0645\u062f\u0629. \u0648\u062a\u0648\u0636\u062d \u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u062f\u0641\u0627\u0639 \u0623\u0646\u0647 \u0641\u064a \u062d\u0627\u0644 \u0633\u0645\u0627\u0639 \u0623\u064a \u0623\u0635\u0648\u0627\u062a\u060c \u0641\u0625\u0646\u0647\u0627 \u0646\u0627\u062a\u062c\u0629 \u0639\u0646 \u0639\u0645\u0644\u064a\u0627\u062a \u062a\u0635\u062f\u064a \u0648\u0627\u0639\u062a\u0631\u0627\u0636 \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a. \u0648\u062a\u0624\u0643\u062f \u0627\u0644\u0648\u0632\u0627\u0631\u0629 \u0623\u0646\u0647\u0627 \u0639\u0644\u0649 \u0623\u0647\u0628\u0629 \u0627\u0644\u0627\u0633\u062a\u0639\u062f\u0627\u062f \u0648\u0627\u0644\u062c\u0627\u0647\u0632\u064a\u0629 \u0644\u0644\u062a\u0639\u0627\u0645\u0644 \u0645\u0639 \u0623\u064a \u062a\u0647\u062f\u064a\u062f \u0628\u0645\u0627 \u064a\u0636\u0645\u0646 \u062d\u0645\u0627\u064a\u0629 \u0633\u064a\u0627\u062f\u0629 \u0627\u0644\u062f\u0648\u0644\u0629 \u0648\u0623\u0645\u0646\u0647\u0627 \u0648\u0627\u0633\u062a\u0642\u0631\u0627\u0631\u0647\u0627. Air Defence Systems have detected a missile threat targeting the country, kindly be cautious and careful, and adhere to the directives and instructions issued by official authorities, and follow the updates through authorized channels. The Ministry of Defence clarifies t",
-      "source": "UAE MOI (RSS.app)",
-      "source_url": "https://x.com/modgovae/status/2139247875079143463",
-      "published": "2027-01-02T06:30:00+00:00",
-      "type": "missile",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 23.4241,
-        "lng": 53.8478
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "12ef9c9365184c2237ce2a0b68ca21d2",
       "title": "\u0631\u0635\u062f\u062a \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a \u062a\u0647\u062f\u064a\u062f\u0627\u064b \u0635\u0627\u0631\u0648\u062e\u064a\u0627\u064b \u0639\u0644\u0649 \u0627\u0644\u062f\u0648\u0644\u0629\u060c \u0644\u0630\u0627 \u064a\u0631\u062c\u0649 \u0645\u0646 \u0627\u0644\u062c\u0645\u0647\u0648\u0631 \u062a\u0648\u062e\u064a \u0627\u0644\u062d\u064a\u0637\u0629 \u0648\u0627\u0644\u062d\u0630\u0631 \u0648\u0627\u0644\u0627\u0644\u062a\u0632\u0627\u0645 \u0628\u0627\u0644\u062a\u0648\u062c\u064a\u0647\u0627\u062a \u0648\u0627\u0644\u062a\u0639\u0644\u064a\u0645\u0627\u062a \u0627\u0644\u0635\u0627\u062f\u0631\u0629 \u0645\u0646 \u0627\u0644\u062c\u0647\u0627\u062a \u0627\u0644\u0631\u0633\u0645\u064a\u0629\u060c \u0648\u0645\u062a\u0627\u0628\u0639\u0629 \u0622\u062e\u0631 \u0627\u0644\u0645\u0633\u062a\u062c\u062f\u0627\u062a \u0639\u0628\u0631 \u0627\u0644\u0642\u0646\u0648\u0627\u062a \u0627\u0644\u0645\u0639\u062a\u0645\u062f\u0629. \u0648\u062a\u0648\u0636\u062d \u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u062f\u0641\u0627\u0639 \u0623\u0646\u0647 \u0641\u064a \u062d\u0627\u0644 \u0633\u0645\u0627\u0639 \u0623\u064a \u0623\u0635\u0648\u0627\u062a\u060c \u0641\u0625\u0646\u0647\u0627 \u0646\u0627\u062a\u062c\u0629 \u0639\u0646 \u0639\u0645\u0644\u064a\u0627\u062a \u062a\u0635\u062f\u064a \u0648\u0627\u0639\u062a\u0631\u0627\u0636 \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a. \u0648\u062a\u0624\u0643\u062f \u0627\u0644\u0648\u0632\u0627\u0631\u0629 \u0623\u0646\u0647\u0627 \u0639\u0644\u0649 \u0623\u0647\u0628\u0629 \u0627\u0644\u0627\u0633\u062a\u0639\u062f\u0627\u062f \u0648\u0627\u0644\u062c\u0627\u0647\u0632\u064a\u0629 \u0644\u0644\u062a\u0639\u0627\u0645\u0644 \u0645\u0639 \u0623\u064a \u062a\u0647\u062f\u064a\u062f \u0628\u0645\u0627 \u064a\u0636\u0645\u0646 \u062d\u0645\u0627\u064a\u0629 \u0633\u064a\u0627\u062f\u0629 \u0627\u0644\u062f\u0648\u0644\u0629 \u0648\u0623\u0645\u0646\u0647\u0627 \u0648\u0627\u0633\u062a\u0642\u0631\u0627\u0631\u0647\u0627. Air Defence Systems have detected a missile threat targeting the country, kindly be cautious and careful, and adhere to the directives and instructions issued by official authorities, and follow the updates through authorized channels. The Ministry of Defence clarifies that, if any sou",
       "source": "UAE MOD (RSS.app)",
@@ -501,28 +1645,6 @@
         "lng": 48.0
       },
       "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "12ef9c9365184c2237ce2a0b68ca21d2",
-      "title": "RT by @moiuae: \u0631\u0635\u062f\u062a \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a \u062a\u0647\u062f\u064a\u062f\u0627\u064b \u0635\u0627\u0631\u0648\u062e\u064a\u0627\u064b \u0639\u0644\u0649 \u0627\u0644\u062f\u0648\u0644\u0629\u060c \u0644\u0630\u0627 \u064a\u0631\u062c\u0649 \u0645\u0646 \u0627\u0644\u062c\u0645\u0647\u0648\u0631 \u062a\u0648\u062e\u064a \u0627\u0644\u062d\u064a\u0637\u0629 \u0648\u0627\u0644\u062d\u0630\u0631 \u0648\u0627\u0644\u0627\u0644\u062a\u0632\u0627\u0645 \u0628\u0627\u0644\u062a\u0648\u062c\u064a\u0647\u0627\u062a \u0648\u0627\u0644\u062a\u0639\u0644\u064a\u0645\u0627\u062a \u0627\u0644\u0635\u0627\u062f\u0631\u0629 \u0645\u0646 \u0627\u0644\u062c\u0647\u0627\u062a \u0627\u0644\u0631\u0633\u0645\u064a\u0629\u060c \u0648\u0645\u062a\u0627\u0628\u0639\u0629 \u0622\u062e\u0631 \u0627\u0644\u0645\u0633\u062a\u062c\u062f\u0627\u062a \u0639\u0628\u0631 \u0627\u0644\u0642\u0646\u0648\u0627\u062a \u0627\u0644\u0645\u0639\u062a\u0645\u062f\u0629. \u0648\u062a\u0648\u0636\u062d \u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u062f\u0641\u0627\u0639 \u0623\u0646\u0647 \u0641\u064a \u062d\u0627\u0644 \u0633\u0645\u0627\u0639 \u0623\u064a \u0623\u0635\u0648\u0627\u062a\u060c \u0641\u0625\u0646\u0647\u0627 \u0646\u0627\u062a\u062c\u0629 \u0639\u0646 \u0639\u0645\u0644\u064a\u0627\u062a \u062a\u0635\u062f\u064a \u0648\u0627\u0639\u062a\u0631\u0627\u0636 \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a. \u0648\u062a\u0624\u0643\u062f \u0627\u0644\u0648\u0632\u0627\u0631\u0629 \u0623\u0646\u0647\u0627 \u0639\u0644\u0649 \u0623\u0647\u0628\u0629 \u0627\u0644\u0627\u0633\u062a\u0639\u062f\u0627\u062f \u0648\u0627\u0644\u062c\u0627\u0647\u0632\u064a\u0629 \u0644\u0644\u062a\u0639\u0627\u0645\u0644 \u0645\u0639 \u0623\u064a \u062a\u0647\u062f\u064a\u062f \u0628\u0645\u0627 \u064a\u0636\u0645\u0646 \u062d\u0645\u0627\u064a\u0629 \u0633\u064a\u0627\u062f\u0629 \u0627\u0644\u062f\u0648\u0644\u0629 \u0648\u0623\u0645\u0646\u0647\u0627 \u0648\u0627\u0633\u062a\u0642\u0631\u0627\u0631\u0647\u0627. Air Defence Systems have detected a missile threat targeting the country, kindly be cautious and careful, and adhere to the directives and instructions issued by official authorities, and follow the updates through authorized channels. The Ministry of Defence clarifies t",
-      "source": "IDF (RSS.app)",
-      "source_url": "https://x.com/modgovae/status/2139247875079143463",
-      "published": "2027-01-02T06:30:00+00:00",
-      "type": "missile",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 23.4241,
-        "lng": 53.8478
-      },
-      "credibility": 95,
       "is_government": true,
       "casualties": {
         "total": 0,
@@ -553,75 +1675,9 @@
       }
     },
     {
-      "id": "b9c6cd082bf5d51e57c5a716232303d4",
-      "title": "UAE air defence systems detected a missile threat targeting the county. Please remain in a safe location and follow warnings and updates issued through official channels.",
-      "source": "UAE NCEMA (RSS.app)",
-      "source_url": "https://x.com/NCEMAUAE/status/2139247726873518468",
-      "published": "2027-01-02T06:29:00+00:00",
-      "type": "missile",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 23.4241,
-        "lng": 53.8478
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "c36d2b26ce2412689c7f08db9995fccb",
-      "title": ". Ministry of Defence: Air Defence Systems have detected a missile threat targeting the country, kindly be cautious and ...",
-      "source": "WAM News (RSS.app)",
-      "source_url": "https://www.instagram.com/p/DhrtxjXIff9",
-      "published": "2027-01-02T06:18:13+00:00",
-      "type": "missile",
-      "status": "confirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/uae/2027/01/02/uae-warns-public-against-sharing-images-of-missile-interceptions-and-falling-debris/",
-      "title": "UAE warns public against sharing images of missile interceptions and falling debris",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/uae/2027/01/02/uae-warns-public-against-sharing-images-of-missile-interceptions-and-falling-debris/",
-      "published": "2027-01-02T06:17:14+00:00",
-      "type": "missile",
-      "status": "unconfirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 23.4241,
-        "lng": 53.8478
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "357bd18c87af76b4f70761b9158438f0",
-      "title": "RT by @moiuae: Abu Dhabi authorities have responded to an incident caused by falling debris on a company-owned administrative building in the Sweihan area, following the successful interception by air defence systems. The incident resulted in minor material damage, and one minor injury to a Nepali national. The public is advised to obtain information from official sources only and to avoid spreading rumours or unverified information.",
-      "source": "UAE MOI (RSS.app)",
+      "title": "RT by @CivilDefenceAD: Abu Dhabi authorities have responded to an incident caused by falling debris on a company-owned administrative building in the Sweihan area, following the successful interception by air defence systems. The incident resulted in minor material damage, and one minor injury to a Nepali national. The public is advised to obtain information from official sources only and to avoid spreading rumours or unverified information.",
+      "source": "Abu Dhabi Civil Defence (RSS.app)",
       "source_url": "https://x.com/ADMediaOffice/status/2139242897581162708",
       "published": "2027-01-02T06:10:00+00:00",
       "type": "incident",
@@ -633,28 +1689,6 @@
         "lng": 54.3773
       },
       "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "357bd18c87af76b4f70761b9158438f0",
-      "title": "RT by @moiuae: Abu Dhabi authorities have responded to an incident caused by falling debris on a company-owned administrative building in the Sweihan area, following the successful interception by air defence systems. The incident resulted in minor material damage, and one minor injury to a Nepali national. The public is advised to obtain information from official sources only and to avoid spreading rumours or unverified information.",
-      "source": "IDF (RSS.app)",
-      "source_url": "https://x.com/ADMediaOffice/status/2139242897581162708",
-      "published": "2027-01-02T06:10:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 24.4539,
-        "lng": 54.3773
-      },
-      "credibility": 95,
       "is_government": true,
       "casualties": {
         "total": 0,
@@ -685,226 +1719,6 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1798864736",
-      "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
-      "published": "2027-01-02T06:01:19+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2027/01/02/rare-deployment-of-mother-of-all-bombs-in-iran/",
-      "title": "US drops rarely used 'mother of all bombs' on Iran",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2027/01/02/rare-deployment-of-mother-of-all-bombs-in-iran/",
-      "published": "2027-01-02T05:48:04+00:00",
-      "type": "explosion",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "92b1a27ee2a10800710e2ab3f81204fc",
-      "title": "\u062a\u0647\u064a\u0628 \u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u062f\u0627\u062e\u0644\u064a\u0629 \u0628\u0627\u0644\u062c\u0645\u0647\u0648\u0631 \u0627\u0644\u0643\u0631\u064a\u0645 \u0639\u062f\u0645 \u062a\u0635\u0648\u064a\u0631 \u0623\u0648 \u062a\u062f\u0627\u0648\u0644 \u0635\u0648\u0631 \u0648\u0645\u0642\u0627\u0637\u0639 \u0641\u064a\u062f\u064a\u0648 \u062a\u0648\u062b\u0642 \u0639\u0645\u0644\u064a\u0627\u062a \u0648\u0645\u0648\u0627\u0642\u0639 \u0627\u0644\u0627\u0639\u062a\u0631\u0627\u0636 \u0623\u0648 \u0627\u0644\u0627\u0636\u0631\u0627\u0631 \u0627\u0644\u0646\u0627\u062a\u062c\u0629 \u0639\u0646 \u0633\u0642\u0648\u0637 \u0645\u0642\u0630\u0648\u0641\u0627\u062a \u0623\u0648 \u0634\u0638\u0627\u064a\u0627\u060c \u0645\u0624\u0643\u062f\u0629 \u0623\u0646 \u0646\u0634\u0631 \u0647\u0630\u0647 \u0627\u0644\u0645\u0648\u0627\u062f \u0623\u0648 \u062a\u062f\u0627\u0648\u0644 \u0645\u0639\u0644\u0648\u0645\u0627\u062a \u063a\u064a\u0631 \u062f\u0642\u064a\u0642\u0629 \u064a\u0639\u0631\u0636 \u0645\u0631\u062a\u0643\u0628\u064a\u0647\u0627 \u0644\u0644\u0645\u0633\u0627\u0621\u0644\u0629 \u0627\u0644\u0642\u0627\u0646\u0648\u0646\u064a\u0629. \u0648\u062a\u062f\u0639\u0648 \u0627\u0644\u0648\u0632\u0627\u0631\u0629 \u0625\u0644\u0649 \u0627\u0633\u062a\u0642\u0627\u0621 \u0627\u0644\u0645\u0639\u0644\u0648\u0645\u0627\u062a \u0645\u0646 \u0627\u0644\u0645\u0635\u0627\u062f\u0631 \u0627\u0644\u0631\u0633\u0645\u064a\u0629\u060c \u0648\u0627\u0644\u0625\u0628\u0644\u0627\u063a \u0639\u0646 \u0623\u064a \u0634\u0638\u0627\u064a\u0627 \u0639\u0628\u0631 \u0627\u0644\u0642\u0646\u0648\u0627\u062a \u0627\u0644\u0645\u0639\u062a\u0645\u062f\u0629. The Ministry of Interior urges the public to refrain from taking or sharing photos or videos of interception operations, interception sites, or damage caused by falling projectiles or debris. Anyone who shares such material or circulates inaccurate information may be held legally accountable. The Ministry urges the public to rely on official sources for information and",
-      "source": "UAE MOI (RSS.app)",
-      "source_url": "https://x.com/moiuae/status/2139237385384960328",
-      "published": "2027-01-02T05:48:00+00:00",
-      "type": "missile",
-      "status": "confirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "92b1a27ee2a10800710e2ab3f81204fc",
-      "title": "\u062a\u0647\u064a\u0628 \u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u062f\u0627\u062e\u0644\u064a\u0629 \u0628\u0627\u0644\u062c\u0645\u0647\u0648\u0631 \u0627\u0644\u0643\u0631\u064a\u0645 \u0639\u062f\u0645 \u062a\u0635\u0648\u064a\u0631 \u0623\u0648 \u062a\u062f\u0627\u0648\u0644 \u0635\u0648\u0631 \u0648\u0645\u0642\u0627\u0637\u0639 \u0641\u064a\u062f\u064a\u0648 \u062a\u0648\u062b\u0642 \u0639\u0645\u0644\u064a\u0627\u062a \u0648\u0645\u0648\u0627\u0642\u0639 \u0627\u0644\u0627\u0639\u062a\u0631\u0627\u0636 \u0623\u0648 \u0627\u0644\u0627\u0636\u0631\u0627\u0631 \u0627\u0644\u0646\u0627\u062a\u062c\u0629 \u0639\u0646 \u0633\u0642\u0648\u0637 \u0645\u0642\u0630\u0648\u0641\u0627\u062a \u0623\u0648 \u0634\u0638\u0627\u064a\u0627\u060c \u0645\u0624\u0643\u062f\u0629 \u0623\u0646 \u0646\u0634\u0631 \u0647\u0630\u0647 \u0627\u0644\u0645\u0648\u0627\u062f \u0623\u0648 \u062a\u062f\u0627\u0648\u0644 \u0645\u0639\u0644\u0648\u0645\u0627\u062a \u063a\u064a\u0631 \u062f\u0642\u064a\u0642\u0629 \u064a\u0639\u0631\u0636 \u0645\u0631\u062a\u0643\u0628\u064a\u0647\u0627 \u0644\u0644\u0645\u0633\u0627\u0621\u0644\u0629 \u0627\u0644\u0642\u0627\u0646\u0648\u0646\u064a\u0629. \u0648\u062a\u062f\u0639\u0648 \u0627\u0644\u0648\u0632\u0627\u0631\u0629 \u0625\u0644\u0649 \u0627\u0633\u062a\u0642\u0627\u0621 \u0627\u0644\u0645\u0639\u0644\u0648\u0645\u0627\u062a \u0645\u0646 \u0627\u0644\u0645\u0635\u0627\u062f\u0631 \u0627\u0644\u0631\u0633\u0645\u064a\u0629\u060c \u0648\u0627\u0644\u0625\u0628\u0644\u0627\u063a \u0639\u0646 \u0623\u064a \u0634\u0638\u0627\u064a\u0627 \u0639\u0628\u0631 \u0627\u0644\u0642\u0646\u0648\u0627\u062a \u0627\u0644\u0645\u0639\u062a\u0645\u062f\u0629. The Ministry of Interior urges the public to refrain from taking or sharing photos or videos of interception operations, interception sites, or damage caused by falling projectiles or debris. Anyone who shares such material or circulates inaccurate information may be held legally accountable. The Ministry urges the public to rely on official sources for information and",
-      "source": "IDF (RSS.app)",
-      "source_url": "https://x.com/moiuae/status/2139237385384960328",
-      "published": "2027-01-02T05:48:00+00:00",
-      "type": "missile",
-      "status": "confirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798868768",
-      "title": "Why did Trump attack Iran now?",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
-      "published": "2027-01-02T05:47:36+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "b475084ce1c9904f4a2e2481c8d959ed",
-      "title": ". Authorities in Dubai responded to an incident caused by debris from an air defence interception, which fell on a build...",
-      "source": "WAM News (RSS.app)",
-      "source_url": "https://www.instagram.com/p/Dhrp5E9oIBT",
-      "published": "2027-01-02T05:44:11+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 25.2048,
-        "lng": 55.2708
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/uae/2027/01/02/one-killed-and-two-injured-in-dubai-after-intercepted-debris-hits-building/",
-      "title": "One killed and three injured in the UAE after interception debris falls on buildings",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/uae/2027/01/02/one-killed-and-two-injured-in-dubai-after-intercepted-debris-hits-building/",
-      "published": "2027-01-02T05:38:22+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 23.4241,
-        "lng": 53.8478
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "dd6062d84b93e9ca1b7077a1cee8f0d3",
-      "title": "UAE air defence systems detected a missile threat targeting the county. Please remain in a safe location and follow warnings and updates issued through official channels.",
-      "source": "UAE NCEMA (RSS.app)",
-      "source_url": "https://x.com/NCEMAUAE/status/2139228493519167651",
-      "published": "2027-01-02T05:13:00+00:00",
-      "type": "missile",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 23.4241,
-        "lng": 53.8478
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "654a3440eb1ae6d1bff53f406976d986",
-      "title": "\u0631\u0635\u062f\u062a \u0645\u0646\u0638\u0648\u0645\u0629 \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a \u062a\u0647\u062f\u064a\u062f \u0635\u0627\u0631\u0648\u062e\u064a \u0639\u0644\u0649 \u0627\u0644\u062f\u0648\u0644\u0629\u060c \u064a\u0631\u062c\u0649 \u0627\u0644\u0628\u0642\u0627\u0621 \u0641\u064a \u0645\u0643\u0627\u0646 \u0622\u0645\u0646 \u0648\u0645\u062a\u0627\u0628\u0639\u0629 \u0627\u0644\u062a\u062d\u0630\u064a\u0631\u0627\u062a \u0648\u0627\u0644\u0645\u0633\u062a\u062c\u062f\u0627\u062a \u0645\u0646 \u0627\u0644\u0645\u0635\u0627\u062f\u0631 \u0627\u0644\u0631\u0633\u0645\u064a\u0629. UAE air defence systems detected a missile threat targeting the country. Please remain in a safe location and follow warnings and updates issued through official channels.",
-      "source": "UAE MOI (RSS.app)",
-      "source_url": "https://x.com/moiuae/status/2139228411860320306",
-      "published": "2027-01-02T05:12:00+00:00",
-      "type": "missile",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 23.4241,
-        "lng": 53.8478
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "4722d07d9766bea2242b4f32df6c4b68",
-      "title": "RT by @moiuae: \u0631\u0635\u062f\u062a \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a \u062a\u0647\u062f\u064a\u062f\u0627\u064b \u0635\u0627\u0631\u0648\u062e\u064a\u0627\u064b \u0639\u0644\u0649 \u0627\u0644\u062f\u0648\u0644\u0629\u060c \u0644\u0630\u0627 \u064a\u0631\u062c\u0649 \u0645\u0646 \u0627\u0644\u062c\u0645\u0647\u0648\u0631 \u062a\u0648\u062e\u064a \u0627\u0644\u062d\u064a\u0637\u0629 \u0648\u0627\u0644\u062d\u0630\u0631 \u0648\u0627\u0644\u0627\u0644\u062a\u0632\u0627\u0645 \u0628\u0627\u0644\u062a\u0648\u062c\u064a\u0647\u0627\u062a \u0648\u0627\u0644\u062a\u0639\u0644\u064a\u0645\u0627\u062a \u0627\u0644\u0635\u0627\u062f\u0631\u0629 \u0645\u0646 \u0627\u0644\u062c\u0647\u0627\u062a \u0627\u0644\u0631\u0633\u0645\u064a\u0629\u060c \u0648\u0645\u062a\u0627\u0628\u0639\u0629 \u0622\u062e\u0631 \u0627\u0644\u0645\u0633\u062a\u062c\u062f\u0627\u062a \u0639\u0628\u0631 \u0627\u0644\u0642\u0646\u0648\u0627\u062a \u0627\u0644\u0645\u0639\u062a\u0645\u062f\u0629. \u0648\u062a\u0648\u0636\u062d \u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u062f\u0641\u0627\u0639 \u0623\u0646\u0647 \u0641\u064a \u062d\u0627\u0644 \u0633\u0645\u0627\u0639 \u0623\u064a \u0623\u0635\u0648\u0627\u062a\u060c \u0641\u0625\u0646\u0647\u0627 \u0646\u0627\u062a\u062c\u0629 \u0639\u0646 \u0639\u0645\u0644\u064a\u0627\u062a \u062a\u0635\u062f\u064a \u0648\u0627\u0639\u062a\u0631\u0627\u0636 \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a. \u0648\u062a\u0624\u0643\u062f \u0627\u0644\u0648\u0632\u0627\u0631\u0629 \u0623\u0646\u0647\u0627 \u0639\u0644\u0649 \u0623\u0647\u0628\u0629 \u0627\u0644\u0627\u0633\u062a\u0639\u062f\u0627\u062f \u0648\u0627\u0644\u062c\u0627\u0647\u0632\u064a\u0629 \u0644\u0644\u062a\u0639\u0627\u0645\u0644 \u0645\u0639 \u0623\u064a \u062a\u0647\u062f\u064a\u062f \u0628\u0645\u0627 \u064a\u0636\u0645\u0646 \u062d\u0645\u0627\u064a\u0629 \u0633\u064a\u0627\u062f\u0629 \u0627\u0644\u062f\u0648\u0644\u0629 \u0648\u0623\u0645\u0646\u0647\u0627 \u0648\u0627\u0633\u062a\u0642\u0631\u0627\u0631\u0647\u0627. Air Defence Systems have detected a missile threat targeting the country, kindly be cautious and careful, and adhere to the directives and instructions issued by official authorities, and follow the updates through authorized channels. The Ministry of Defence clarifies t",
-      "source": "UAE MOI (RSS.app)",
-      "source_url": "https://x.com/modgovae/status/2139228197569102283",
-      "published": "2027-01-02T05:12:00+00:00",
-      "type": "missile",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 23.4241,
-        "lng": 53.8478
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "4722d07d9766bea2242b4f32df6c4b68",
       "title": "\u0631\u0635\u062f\u062a \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a \u062a\u0647\u062f\u064a\u062f\u0627\u064b \u0635\u0627\u0631\u0648\u062e\u064a\u0627\u064b \u0639\u0644\u0649 \u0627\u0644\u062f\u0648\u0644\u0629\u060c \u0644\u0630\u0627 \u064a\u0631\u062c\u0649 \u0645\u0646 \u0627\u0644\u062c\u0645\u0647\u0648\u0631 \u062a\u0648\u062e\u064a \u0627\u0644\u062d\u064a\u0637\u0629 \u0648\u0627\u0644\u062d\u0630\u0631 \u0648\u0627\u0644\u0627\u0644\u062a\u0632\u0627\u0645 \u0628\u0627\u0644\u062a\u0648\u062c\u064a\u0647\u0627\u062a \u0648\u0627\u0644\u062a\u0639\u0644\u064a\u0645\u0627\u062a \u0627\u0644\u0635\u0627\u062f\u0631\u0629 \u0645\u0646 \u0627\u0644\u062c\u0647\u0627\u062a \u0627\u0644\u0631\u0633\u0645\u064a\u0629\u060c \u0648\u0645\u062a\u0627\u0628\u0639\u0629 \u0622\u062e\u0631 \u0627\u0644\u0645\u0633\u062a\u062c\u062f\u0627\u062a \u0639\u0628\u0631 \u0627\u0644\u0642\u0646\u0648\u0627\u062a \u0627\u0644\u0645\u0639\u062a\u0645\u062f\u0629. \u0648\u062a\u0648\u0636\u062d \u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u062f\u0641\u0627\u0639 \u0623\u0646\u0647 \u0641\u064a \u062d\u0627\u0644 \u0633\u0645\u0627\u0639 \u0623\u064a \u0623\u0635\u0648\u0627\u062a\u060c \u0641\u0625\u0646\u0647\u0627 \u0646\u0627\u062a\u062c\u0629 \u0639\u0646 \u0639\u0645\u0644\u064a\u0627\u062a \u062a\u0635\u062f\u064a \u0648\u0627\u0639\u062a\u0631\u0627\u0636 \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a. \u0648\u062a\u0624\u0643\u062f \u0627\u0644\u0648\u0632\u0627\u0631\u0629 \u0623\u0646\u0647\u0627 \u0639\u0644\u0649 \u0623\u0647\u0628\u0629 \u0627\u0644\u0627\u0633\u062a\u0639\u062f\u0627\u062f \u0648\u0627\u0644\u062c\u0627\u0647\u0632\u064a\u0629 \u0644\u0644\u062a\u0639\u0627\u0645\u0644 \u0645\u0639 \u0623\u064a \u062a\u0647\u062f\u064a\u062f \u0628\u0645\u0627 \u064a\u0636\u0645\u0646 \u062d\u0645\u0627\u064a\u0629 \u0633\u064a\u0627\u062f\u0629 \u0627\u0644\u062f\u0648\u0644\u0629 \u0648\u0623\u0645\u0646\u0647\u0627 \u0648\u0627\u0633\u062a\u0642\u0631\u0627\u0631\u0647\u0627. Air Defence Systems have detected a missile threat targeting the country, kindly be cautious and careful, and adhere to the directives and instructions issued by official authorities, and follow the updates through authorized channels. The Ministry of Defence clarifies that, if any sou",
       "source": "UAE MOD (RSS.app)",
@@ -927,578 +1741,6 @@
       }
     },
     {
-      "id": "654a3440eb1ae6d1bff53f406976d986",
-      "title": "\u0631\u0635\u062f\u062a \u0645\u0646\u0638\u0648\u0645\u0629 \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a \u062a\u0647\u062f\u064a\u062f \u0635\u0627\u0631\u0648\u062e\u064a \u0639\u0644\u0649 \u0627\u0644\u062f\u0648\u0644\u0629\u060c \u064a\u0631\u062c\u0649 \u0627\u0644\u0628\u0642\u0627\u0621 \u0641\u064a \u0645\u0643\u0627\u0646 \u0622\u0645\u0646 \u0648\u0645\u062a\u0627\u0628\u0639\u0629 \u0627\u0644\u062a\u062d\u0630\u064a\u0631\u0627\u062a \u0648\u0627\u0644\u0645\u0633\u062a\u062c\u062f\u0627\u062a \u0645\u0646 \u0627\u0644\u0645\u0635\u0627\u062f\u0631 \u0627\u0644\u0631\u0633\u0645\u064a\u0629. UAE air defence systems detected a missile threat targeting the country. Please remain in a safe location and follow warnings and updates issued through official channels.",
-      "source": "IDF (RSS.app)",
-      "source_url": "https://x.com/moiuae/status/2139228411860320306",
-      "published": "2027-01-02T05:12:00+00:00",
-      "type": "missile",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 23.4241,
-        "lng": 53.8478
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "4722d07d9766bea2242b4f32df6c4b68",
-      "title": "RT by @moiuae: \u0631\u0635\u062f\u062a \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a \u062a\u0647\u062f\u064a\u062f\u0627\u064b \u0635\u0627\u0631\u0648\u062e\u064a\u0627\u064b \u0639\u0644\u0649 \u0627\u0644\u062f\u0648\u0644\u0629\u060c \u0644\u0630\u0627 \u064a\u0631\u062c\u0649 \u0645\u0646 \u0627\u0644\u062c\u0645\u0647\u0648\u0631 \u062a\u0648\u062e\u064a \u0627\u0644\u062d\u064a\u0637\u0629 \u0648\u0627\u0644\u062d\u0630\u0631 \u0648\u0627\u0644\u0627\u0644\u062a\u0632\u0627\u0645 \u0628\u0627\u0644\u062a\u0648\u062c\u064a\u0647\u0627\u062a \u0648\u0627\u0644\u062a\u0639\u0644\u064a\u0645\u0627\u062a \u0627\u0644\u0635\u0627\u062f\u0631\u0629 \u0645\u0646 \u0627\u0644\u062c\u0647\u0627\u062a \u0627\u0644\u0631\u0633\u0645\u064a\u0629\u060c \u0648\u0645\u062a\u0627\u0628\u0639\u0629 \u0622\u062e\u0631 \u0627\u0644\u0645\u0633\u062a\u062c\u062f\u0627\u062a \u0639\u0628\u0631 \u0627\u0644\u0642\u0646\u0648\u0627\u062a \u0627\u0644\u0645\u0639\u062a\u0645\u062f\u0629. \u0648\u062a\u0648\u0636\u062d \u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u062f\u0641\u0627\u0639 \u0623\u0646\u0647 \u0641\u064a \u062d\u0627\u0644 \u0633\u0645\u0627\u0639 \u0623\u064a \u0623\u0635\u0648\u0627\u062a\u060c \u0641\u0625\u0646\u0647\u0627 \u0646\u0627\u062a\u062c\u0629 \u0639\u0646 \u0639\u0645\u0644\u064a\u0627\u062a \u062a\u0635\u062f\u064a \u0648\u0627\u0639\u062a\u0631\u0627\u0636 \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a. \u0648\u062a\u0624\u0643\u062f \u0627\u0644\u0648\u0632\u0627\u0631\u0629 \u0623\u0646\u0647\u0627 \u0639\u0644\u0649 \u0623\u0647\u0628\u0629 \u0627\u0644\u0627\u0633\u062a\u0639\u062f\u0627\u062f \u0648\u0627\u0644\u062c\u0627\u0647\u0632\u064a\u0629 \u0644\u0644\u062a\u0639\u0627\u0645\u0644 \u0645\u0639 \u0623\u064a \u062a\u0647\u062f\u064a\u062f \u0628\u0645\u0627 \u064a\u0636\u0645\u0646 \u062d\u0645\u0627\u064a\u0629 \u0633\u064a\u0627\u062f\u0629 \u0627\u0644\u062f\u0648\u0644\u0629 \u0648\u0623\u0645\u0646\u0647\u0627 \u0648\u0627\u0633\u062a\u0642\u0631\u0627\u0631\u0647\u0627. Air Defence Systems have detected a missile threat targeting the country, kindly be cautious and careful, and adhere to the directives and instructions issued by official authorities, and follow the updates through authorized channels. The Ministry of Defence clarifies t",
-      "source": "IDF (RSS.app)",
-      "source_url": "https://x.com/modgovae/status/2139228197569102283",
-      "published": "2027-01-02T05:12:00+00:00",
-      "type": "missile",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 23.4241,
-        "lng": 53.8478
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "e9d1710ec356e5bbfbba63765476ddae",
-      "title": "Saudi Civil Defense issues emergency alert for Hafar al-Batin.  #KUNA #KUWAIT",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2139225791112110569",
-      "published": "2027-01-02T05:02:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 32.794,
-        "lng": 34.9896
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/",
-      "title": "Oil prices expected to surge further after latest strikes on Iran",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/",
-      "published": "2027-01-02T04:57:29+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "4405f69ca38e3ed75e05b1eae67732df",
-      "title": "Jordanian air defenses destroy seven ballistic missiles fired from Iran.  #KUNA #KUWAIT",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2139223925577961590",
-      "published": "2027-01-02T04:55:00+00:00",
-      "type": "missile",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "f5cac31cac0b44f792b153f420306f01",
-      "title": "Kuwait strongly condemns renewed heinous Iranian attacks.  #KUNA #KUWAIT",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2139223607066693823",
-      "published": "2027-01-02T04:53:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2027/01/02/mojtaba-khamenei-irans-supreme-leader-who-has-ruled-from-the-shadows/",
-      "title": "Mojtaba Khamenei: Iran's supreme leader who has ruled from the shadows",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2027/01/02/mojtaba-khamenei-irans-supreme-leader-who-has-ruled-from-the-shadows/",
-      "published": "2027-01-02T04:50:35+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "16b0bbd53a28be1c27d4b281e0e64580",
-      "title": "RT by @moiuae: Authorities in Dubai responded to an incident caused by debris from an air defence interception, which fell on a building in the Nad Al Sheba area. The incident resulted in the death of an Indian national and injuries to two others. The injured have received the necessary medical care.",
-      "source": "UAE MOI (RSS.app)",
-      "source_url": "https://x.com/DXBMediaOffice/status/2139222872895987880",
-      "published": "2027-01-02T04:50:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 25.2048,
-        "lng": 55.2708
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "16b0bbd53a28be1c27d4b281e0e64580",
-      "title": "Authorities in Dubai responded to an incident caused by debris from an air defence interception, which fell on a building in the Nad Al Sheba area. The incident resulted in the death of an Indian national and injuries to two others. The injured have received the necessary medical care.",
-      "source": "Dubai Media Office (RSS.app)",
-      "source_url": "https://x.com/DXBMediaOffice/status/2139222872895987880",
-      "published": "2027-01-02T04:50:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 25.2048,
-        "lng": 55.2708
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "16b0bbd53a28be1c27d4b281e0e64580",
-      "title": "RT by @moiuae: Authorities in Dubai responded to an incident caused by debris from an air defence interception, which fell on a building in the Nad Al Sheba area. The incident resulted in the death of an Indian national and injuries to two others. The injured have received the necessary medical care.",
-      "source": "IDF (RSS.app)",
-      "source_url": "https://x.com/DXBMediaOffice/status/2139222872895987880",
-      "published": "2027-01-02T04:50:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 25.2048,
-        "lng": 55.2708
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798856619",
-      "title": "US and Israel attack Iran again: What we know so far",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
-      "published": "2027-01-02T04:35:53+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "19a917769be217a214f9ac040c0b5b11",
-      "title": "\u062a\u0646\u0628\u064a\u0647 \u0632\u0627\u0644 \u0627\u0644\u062e\u0637\u0631 \u0639\u0646 \u0645\u062d\u0627\u0641\u0638\u0629 \u062d\u0641\u0631 \u0627\u0644\u0628\u0627\u0637\u0646\u060c \u0644\u0633\u0644\u0627\u0645\u062a\u0643 \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u0641\u064a \u0627\u062a\u0628\u0627\u0639 \u062a\u0639\u0644\u064a\u0645\u0627\u062a #\u0627\u0644\u062f\u0641\u0627\u0639_\u0627\u0644\u0645\u062f\u0646\u064a \u0648\u062a\u062c\u0646\u0628 \u0627\u0644\u062a\u062c\u0645\u0647\u0631 \u0648\u0627\u0644\u062a\u0635\u0648\u064a\u0631 \u0646\u0647\u0627\u0626\u064a\u064b\u0627. \u0641\u064a \u062d\u0627\u0644\u0629 \u0627\u0644\u0637\u0648\u0627\u0631\u0626 \u0627\u062a\u0635\u0644 \u0628\u0627\u0644\u0631\u0642\u0645 (911). Alert: The danger has passed in Hafar Al Batin Governorate. For your safety, continue following #CivilDefense instructions and avoid gathering and filming. In case of emergency, call (911).",
-      "source": "Saudi Civil Defense (RSS.app)",
-      "source_url": "https://x.com/SaudiDCD/status/2139218129976754437",
-      "published": "2027-01-02T04:32:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 32.794,
-        "lng": 34.9896
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2027/01/02/what-we-know-so-far-about-the-renewed-iran-war/",
-      "title": "What we know so far about the renewed Iran war",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2027/01/02/what-we-know-so-far-about-the-renewed-iran-war/",
-      "published": "2027-01-02T04:24:31+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "f3e47c16e84f97418b6dd88c7d03696c",
-      "title": "\u062a\u0645 \u0625\u0637\u0644\u0627\u0642 \u0625\u0646\u0630\u0627\u0631 \u0645\u0646 \u0627\u0644\u0645\u0646\u0635\u0629 \u0627\u0644\u0648\u0637\u0646\u064a\u0629 \u0644\u0644\u0625\u0646\u0630\u0627\u0631 \u0627\u0644\u0645\u0628\u0643\u0631 \u0641\u064a \u062d\u0627\u0644\u0627\u062a \u0627\u0644\u0637\u0648\u0627\u0631\u0626 \u0641\u064a \u0645\u062d\u0627\u0641\u0638\u0629 \u062d\u0641\u0631 \u0627\u0644\u0628\u0627\u0637\u0646 \u0644\u0644\u062a\u062d\u0630\u064a\u0631 \u0645\u0646 \u062e\u0637\u0631\u060c \u0627\u062a\u0628\u0639 \u0627\u0644\u0622\u062a\u064a: A warning has been issued by the National Early Warning Platform in Hafar Al Batin Governorate to alert of a potential danger. Please follow the instructions below:",
-      "source": "Saudi Civil Defense (RSS.app)",
-      "source_url": "https://x.com/SaudiDCD/status/2139216185610875218",
-      "published": "2027-01-02T04:24:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 32.794,
-        "lng": 34.9896
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "75725247bb7b6542c94065feb13a063e",
-      "title": "\u062a\u0646\u0628\u064a\u0647 \u0632\u0627\u0644 \u0627\u0644\u062e\u0637\u0631 \u0639\u0646 \u0645\u062d\u0627\u0641\u0638\u0629 \u0627\u0644\u062e\u0628\u0631\u060c \u0644\u0633\u0644\u0627\u0645\u062a\u0643 \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u0641\u064a \u0627\u062a\u0628\u0627\u0639 \u062a\u0639\u0644\u064a\u0645\u0627\u062a #\u0627\u0644\u062f\u0641\u0627\u0639_\u0627\u0644\u0645\u062f\u0646\u064a \u0648\u062a\u062c\u0646\u0628 \u0627\u0644\u062a\u062c\u0645\u0647\u0631 \u0648\u0627\u0644\u062a\u0635\u0648\u064a\u0631 \u0646\u0647\u0627\u0626\u064a\u064b\u0627. \u0641\u064a \u062d\u0627\u0644\u0629 \u0627\u0644\u0637\u0648\u0627\u0631\u0626 \u0627\u062a\u0635\u0644 \u0628\u0627\u0644\u0631\u0642\u0645 (911). Alert: The danger has passed in Al Khobar Governorate. For your safety, continue following #CivilDefense instructions and avoid gathering and filming. In case of emergency, call (911).",
-      "source": "Saudi Civil Defense (RSS.app)",
-      "source_url": "https://x.com/SaudiDCD/status/2139215987589156893",
-      "published": "2027-01-02T04:23:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Saudi Arabia",
-        "city": null,
-        "lat": 26.2172,
-        "lng": 50.1971
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "b6ca8096c9ca3bc5656ecc2a55ec8e6d",
-      "title": "\u062a\u0646\u0628\u064a\u0647 \u0632\u0627\u0644 \u0627\u0644\u062e\u0637\u0631 \u0639\u0646 \u0645\u062f\u064a\u0646\u0629 \u0627\u0644\u062f\u0645\u0627\u0645\u060c \u0644\u0633\u0644\u0627\u0645\u062a\u0643 \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u0641\u064a \u0627\u062a\u0628\u0627\u0639 \u062a\u0639\u0644\u064a\u0645\u0627\u062a #\u0627\u0644\u062f\u0641\u0627\u0639_\u0627\u0644\u0645\u062f\u0646\u064a \u0648\u062a\u062c\u0646\u0628 \u0627\u0644\u062a\u062c\u0645\u0647\u0631 \u0648\u0627\u0644\u062a\u0635\u0648\u064a\u0631 \u0646\u0647\u0627\u0626\u064a\u064b\u0627. \u0641\u064a \u062d\u0627\u0644\u0629 \u0627\u0644\u0637\u0648\u0627\u0631\u0626 \u0627\u062a\u0635\u0644 \u0628\u0627\u0644\u0631\u0642\u0645 (911). Alert: The danger has passed in Dammam City. For your safety, continue following #CivilDefense instructions and avoid gathering and filming. In case of emergency, call (911).",
-      "source": "Saudi Civil Defense (RSS.app)",
-      "source_url": "https://x.com/SaudiDCD/status/2139215778465419567",
-      "published": "2027-01-02T04:22:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Saudi Arabia",
-        "city": null,
-        "lat": 26.3927,
-        "lng": 50.0916
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "48bebf419488c9baa033f5813bd215c2",
-      "title": "#Bahrain air defenses intercept Iranian aerial attacks.  #KUNA #KUWAIT",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2139215580708094369",
-      "published": "2027-01-02T04:21:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "bc962cbab4c21a2b9d0e5f9607d5c194",
-      "title": "#UAE defense: Air defenses counter new aerial threat.  #KUNA #KUWAIT",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2139213518360522910",
-      "published": "2027-01-02T04:13:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 23.4241,
-        "lng": 53.8478
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "fcd71e516620c9e2e0c48b1cf70a6b18",
-      "title": "#Qatar air defenses engage with hostile aerial threat.  #KUNA #KUWAIT",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2139213153279848812",
-      "published": "2027-01-02T04:12:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Qatar",
-        "city": null,
-        "lat": 25.3548,
-        "lng": 51.1839
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798862461",
-      "title": "Eyewitness captures moment US-Israel strike hits Iran",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
-      "published": "2027-01-02T04:03:12+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/business/energy/2027/01/02/the-gulfs-next-lng-challenge-is-confidence-not-capacity/",
-      "title": "The Gulf's next LNG challenge is confidence, not capacity",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/business/energy/2027/01/02/the-gulfs-next-lng-challenge-is-confidence-not-capacity/",
-      "published": "2027-01-02T04:00:00+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1798858630",
-      "title": "US-Israel strikes target Iran\u2019s supreme leader and other officials",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
-      "published": "2027-01-02T03:52:07+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb",
-      "title": "Albanese says resumption of Middle East conflict \u2018deeply concerning\u2019 while calling on Iran to halt attacks",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb",
-      "published": "2027-01-02T03:52:06+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/uae/2027/01/02/uae-wakes-up-to-further-turmoil-as-strikes-on-iran-resume/",
-      "title": "New year travel disrupted as airspace closures hit Middle East flights",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/uae/2027/01/02/uae-wakes-up-to-further-turmoil-as-strikes-on-iran-resume/",
-      "published": "2027-01-02T03:16:04+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "6f5ba0562eb6b5c4f36a4d87d0799800",
-      "title": "UAE air defence systems detected a missile threat targeting the county. Please remain in a safe location and follow warnings and updates issued through official channels.",
-      "source": "UAE NCEMA (RSS.app)",
-      "source_url": "https://x.com/NCEMAUAE/status/2139196453914591348",
-      "published": "2027-01-02T03:05:00+00:00",
-      "type": "missile",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 23.4241,
-        "lng": 53.8478
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "e45102f1f2b1ad49ea991888ac74c22e",
-      "title": "RT by @moiuae: \u0631\u0635\u062f\u062a \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a \u062a\u0647\u062f\u064a\u062f\u0627\u064b \u062c\u0648\u064a\u0627\u064b \u0639\u0644\u0649 \u0627\u0644\u062f\u0648\u0644\u0629\u060c \u0644\u0630\u0627 \u064a\u0631\u062c\u0649 \u0645\u0646 \u0627\u0644\u062c\u0645\u0647\u0648\u0631 \u062a\u0648\u062e\u064a \u0627\u0644\u062d\u064a\u0637\u0629 \u0648\u0627\u0644\u062d\u0630\u0631 \u0648\u0627\u0644\u0627\u0644\u062a\u0632\u0627\u0645 \u0628\u0627\u0644\u062a\u0648\u062c\u064a\u0647\u0627\u062a \u0648\u0627\u0644\u062a\u0639\u0644\u064a\u0645\u0627\u062a \u0627\u0644\u0635\u0627\u062f\u0631\u0629 \u0645\u0646 \u0627\u0644\u062c\u0647\u0627\u062a \u0627\u0644\u0631\u0633\u0645\u064a\u0629\u060c \u0648\u0645\u062a\u0627\u0628\u0639\u0629 \u0622\u062e\u0631 \u0627\u0644\u0645\u0633\u062a\u062c\u062f\u0627\u062a \u0639\u0628\u0631 \u0627\u0644\u0642\u0646\u0648\u0627\u062a \u0627\u0644\u0645\u0639\u062a\u0645\u062f\u0629. \u0648\u062a\u0648\u0636\u062d \u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u062f\u0641\u0627\u0639 \u0623\u0646\u0647 \u0641\u064a \u062d\u0627\u0644 \u0633\u0645\u0627\u0639 \u0623\u064a \u0623\u0635\u0648\u0627\u062a\u060c \u0641\u0625\u0646\u0647\u0627 \u0646\u0627\u062a\u062c\u0629 \u0639\u0646 \u0639\u0645\u0644\u064a\u0627\u062a \u062a\u0635\u062f\u064a \u0648\u0627\u0639\u062a\u0631\u0627\u0636 \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a. \u0648\u062a\u0624\u0643\u062f \u0627\u0644\u0648\u0632\u0627\u0631\u0629 \u0623\u0646\u0647\u0627 \u0639\u0644\u0649 \u0623\u0647\u0628\u0629 \u0627\u0644\u0627\u0633\u062a\u0639\u062f\u0627\u062f \u0648\u0627\u0644\u062c\u0627\u0647\u0632\u064a\u0629 \u0644\u0644\u062a\u0639\u0627\u0645\u0644 \u0645\u0639 \u0623\u064a \u062a\u0647\u062f\u064a\u062f \u0628\u0645\u0627 \u064a\u0636\u0645\u0646 \u062d\u0645\u0627\u064a\u0629 \u0633\u064a\u0627\u062f\u0629 \u0627\u0644\u062f\u0648\u0644\u0629 \u0648\u0623\u0645\u0646\u0647\u0627 \u0648\u0627\u0633\u062a\u0642\u0631\u0627\u0631\u0647\u0627. Air Defence Systems have detected an aerial threat directed towards the country, kindly be cautious and careful, and adhere to the directives and instructions issued by official authorities, and follow the updates through authorized channels. The Ministry of Defence clarifi",
-      "source": "UAE MOI (RSS.app)",
-      "source_url": "https://x.com/modgovae/status/2139196312465834390",
-      "published": "2027-01-02T03:05:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 23.4241,
-        "lng": 53.8478
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "e45102f1f2b1ad49ea991888ac74c22e",
       "title": "\u0631\u0635\u062f\u062a \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a \u062a\u0647\u062f\u064a\u062f\u0627\u064b \u062c\u0648\u064a\u0627\u064b \u0639\u0644\u0649 \u0627\u0644\u062f\u0648\u0644\u0629\u060c \u0644\u0630\u0627 \u064a\u0631\u062c\u0649 \u0645\u0646 \u0627\u0644\u062c\u0645\u0647\u0648\u0631 \u062a\u0648\u062e\u064a \u0627\u0644\u062d\u064a\u0637\u0629 \u0648\u0627\u0644\u062d\u0630\u0631 \u0648\u0627\u0644\u0627\u0644\u062a\u0632\u0627\u0645 \u0628\u0627\u0644\u062a\u0648\u062c\u064a\u0647\u0627\u062a \u0648\u0627\u0644\u062a\u0639\u0644\u064a\u0645\u0627\u062a \u0627\u0644\u0635\u0627\u062f\u0631\u0629 \u0645\u0646 \u0627\u0644\u062c\u0647\u0627\u062a \u0627\u0644\u0631\u0633\u0645\u064a\u0629\u060c \u0648\u0645\u062a\u0627\u0628\u0639\u0629 \u0622\u062e\u0631 \u0627\u0644\u0645\u0633\u062a\u062c\u062f\u0627\u062a \u0639\u0628\u0631 \u0627\u0644\u0642\u0646\u0648\u0627\u062a \u0627\u0644\u0645\u0639\u062a\u0645\u062f\u0629. \u0648\u062a\u0648\u0636\u062d \u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u062f\u0641\u0627\u0639 \u0623\u0646\u0647 \u0641\u064a \u062d\u0627\u0644 \u0633\u0645\u0627\u0639 \u0623\u064a \u0623\u0635\u0648\u0627\u062a\u060c \u0641\u0625\u0646\u0647\u0627 \u0646\u0627\u062a\u062c\u0629 \u0639\u0646 \u0639\u0645\u0644\u064a\u0627\u062a \u062a\u0635\u062f\u064a \u0648\u0627\u0639\u062a\u0631\u0627\u0636 \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a. \u0648\u062a\u0624\u0643\u062f \u0627\u0644\u0648\u0632\u0627\u0631\u0629 \u0623\u0646\u0647\u0627 \u0639\u0644\u0649 \u0623\u0647\u0628\u0629 \u0627\u0644\u0627\u0633\u062a\u0639\u062f\u0627\u062f \u0648\u0627\u0644\u062c\u0627\u0647\u0632\u064a\u0629 \u0644\u0644\u062a\u0639\u0627\u0645\u0644 \u0645\u0639 \u0623\u064a \u062a\u0647\u062f\u064a\u062f \u0628\u0645\u0627 \u064a\u0636\u0645\u0646 \u062d\u0645\u0627\u064a\u0629 \u0633\u064a\u0627\u062f\u0629 \u0627\u0644\u062f\u0648\u0644\u0629 \u0648\u0623\u0645\u0646\u0647\u0627 \u0648\u0627\u0633\u062a\u0642\u0631\u0627\u0631\u0647\u0627. Air Defence Systems have detected an aerial threat directed towards the country, kindly be cautious and careful, and adhere to the directives and instructions issued by official authorities, and follow the updates through authorized channels. The Ministry of Defence clarifies that, if any",
       "source": "UAE MOD (RSS.app)",
@@ -1511,94 +1753,6 @@
         "city": null,
         "lat": 29.0,
         "lng": 48.0
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "e45102f1f2b1ad49ea991888ac74c22e",
-      "title": "RT by @moiuae: \u0631\u0635\u062f\u062a \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a \u062a\u0647\u062f\u064a\u062f\u0627\u064b \u062c\u0648\u064a\u0627\u064b \u0639\u0644\u0649 \u0627\u0644\u062f\u0648\u0644\u0629\u060c \u0644\u0630\u0627 \u064a\u0631\u062c\u0649 \u0645\u0646 \u0627\u0644\u062c\u0645\u0647\u0648\u0631 \u062a\u0648\u062e\u064a \u0627\u0644\u062d\u064a\u0637\u0629 \u0648\u0627\u0644\u062d\u0630\u0631 \u0648\u0627\u0644\u0627\u0644\u062a\u0632\u0627\u0645 \u0628\u0627\u0644\u062a\u0648\u062c\u064a\u0647\u0627\u062a \u0648\u0627\u0644\u062a\u0639\u0644\u064a\u0645\u0627\u062a \u0627\u0644\u0635\u0627\u062f\u0631\u0629 \u0645\u0646 \u0627\u0644\u062c\u0647\u0627\u062a \u0627\u0644\u0631\u0633\u0645\u064a\u0629\u060c \u0648\u0645\u062a\u0627\u0628\u0639\u0629 \u0622\u062e\u0631 \u0627\u0644\u0645\u0633\u062a\u062c\u062f\u0627\u062a \u0639\u0628\u0631 \u0627\u0644\u0642\u0646\u0648\u0627\u062a \u0627\u0644\u0645\u0639\u062a\u0645\u062f\u0629. \u0648\u062a\u0648\u0636\u062d \u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u062f\u0641\u0627\u0639 \u0623\u0646\u0647 \u0641\u064a \u062d\u0627\u0644 \u0633\u0645\u0627\u0639 \u0623\u064a \u0623\u0635\u0648\u0627\u062a\u060c \u0641\u0625\u0646\u0647\u0627 \u0646\u0627\u062a\u062c\u0629 \u0639\u0646 \u0639\u0645\u0644\u064a\u0627\u062a \u062a\u0635\u062f\u064a \u0648\u0627\u0639\u062a\u0631\u0627\u0636 \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a. \u0648\u062a\u0624\u0643\u062f \u0627\u0644\u0648\u0632\u0627\u0631\u0629 \u0623\u0646\u0647\u0627 \u0639\u0644\u0649 \u0623\u0647\u0628\u0629 \u0627\u0644\u0627\u0633\u062a\u0639\u062f\u0627\u062f \u0648\u0627\u0644\u062c\u0627\u0647\u0632\u064a\u0629 \u0644\u0644\u062a\u0639\u0627\u0645\u0644 \u0645\u0639 \u0623\u064a \u062a\u0647\u062f\u064a\u062f \u0628\u0645\u0627 \u064a\u0636\u0645\u0646 \u062d\u0645\u0627\u064a\u0629 \u0633\u064a\u0627\u062f\u0629 \u0627\u0644\u062f\u0648\u0644\u0629 \u0648\u0623\u0645\u0646\u0647\u0627 \u0648\u0627\u0633\u062a\u0642\u0631\u0627\u0631\u0647\u0627. Air Defence Systems have detected an aerial threat directed towards the country, kindly be cautious and careful, and adhere to the directives and instructions issued by official authorities, and follow the updates through authorized channels. The Ministry of Defence clarifi",
-      "source": "IDF (RSS.app)",
-      "source_url": "https://x.com/modgovae/status/2139196312465834390",
-      "published": "2027-01-02T03:05:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 23.4241,
-        "lng": 53.8478
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
-      "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
-      "published": "2027-01-02T02:24:40+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
-      "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
-      "published": "2027-01-02T02:14:50+00:00",
-      "type": "airstrike",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "3d87e5cb9fd32e370742d837ba58d964",
-      "title": "UAE air defence systems detected a missile threat targeting the county. Please remain in a safe location and follow warnings and updates issued through official channels.",
-      "source": "UAE NCEMA (RSS.app)",
-      "source_url": "https://x.com/NCEMAUAE/status/2139182646563594712",
-      "published": "2027-01-02T02:11:00+00:00",
-      "type": "missile",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 23.4241,
-        "lng": 53.8478
       },
       "credibility": 100,
       "is_government": true,
@@ -1636,72 +1790,6 @@
       "source": "UAE MOD (RSS.app)",
       "source_url": "https://x.com/modgovae/status/2139175593568804896",
       "published": "2027-01-02T01:43:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2027/01/02/live-iran-war-resumes-us-israel-launch-strikes/",
-      "title": "Middle East conflict: Iran war escalates as US and Israel launch new strikes",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2027/01/02/live-iran-war-resumes-us-israel-launch-strikes/",
-      "published": "2027-01-02T01:31:40+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.theguardian.com/world/2027/jan/02/us-and-israel-launch-joint-attack-on-iran-what-we-know-so-far-about-latest-strikes",
-      "title": "US and Israel launch joint attack on Iran: what we know so far about latest strikes",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2027/jan/02/us-and-israel-launch-joint-attack-on-iran-what-we-know-so-far-about-latest-strikes",
-      "published": "2027-01-02T01:26:08+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "ad805abe735d3662e0fa9853deee42cb",
-      "title": "\u0631\u0635\u062f\u062a \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a \u062a\u0647\u062f\u064a\u062f\u0627\u064b \u0639\u0644\u0649 \u0627\u0644\u062f\u0648\u0644\u0629\u060c \u0644\u0630\u0627 \u064a\u0631\u062c\u0649 \u0645\u0646 \u0627\u0644\u062c\u0645\u0647\u0648\u0631 \u062a\u0648\u062e\u064a \u0627\u0644\u062d\u064a\u0637\u0629 \u0648\u0627\u0644\u062d\u0630\u0631 \u0648\u0627\u0644\u0627\u0644\u062a\u0632\u0627\u0645 \u0628\u0627\u0644\u062a\u0648\u062c\u064a\u0647\u0627\u062a \u0648\u0627\u0644\u062a\u0639\u0644\u064a\u0645\u0627\u062a \u0627\u0644\u0635\u0627\u062f\u0631\u0629 \u0645\u0646 \u0627\u0644\u062c\u0647\u0627\u062a \u0627\u0644\u0631\u0633\u0645\u064a\u0629\u060c \u0648\u0645\u062a\u0627\u0628\u0639\u0629 \u0622\u062e\u0631 \u0627\u0644\u0645\u0633\u062a\u062c\u062f\u0627\u062a \u0639\u0628\u0631 \u0627\u0644\u0642\u0646\u0648\u0627\u062a \u0627\u0644\u0645\u0639\u062a\u0645\u062f\u0629. \u0648\u062a\u0648\u0636\u062d \u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u062f\u0641\u0627\u0639 \u0623\u0646\u0647 \u0641\u064a \u062d\u0627\u0644 \u0633\u0645\u0627\u0639 \u0623\u064a \u0623\u0635\u0648\u0627\u062a\u060c \u0641\u0625\u0646\u0647\u0627 \u0646\u0627\u062a\u062c\u0629 \u0639\u0646 \u0639\u0645\u0644\u064a\u0627\u062a \u062a\u0635\u062f\u064a \u0648\u0627\u0639\u062a\u0631\u0627\u0636 \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a. \u0648\u062a\u0624\u0643\u062f \u0627\u0644\u0648\u0632\u0627\u0631\u0629 \u0623\u0646\u0647\u0627 \u0639\u0644\u0649 \u0623\u0647\u0628\u0629 \u0627\u0644\u0627\u0633\u062a\u0639\u062f\u0627\u062f \u0648\u0627\u0644\u062c\u0627\u0647\u0632\u064a\u0629 \u0644\u0644\u062a\u0639\u0627\u0645\u0644 \u0645\u0639 \u0623\u064a \u062a\u0647\u062f\u064a\u062f \u0628\u0645\u0627 \u064a\u0636\u0645\u0646 \u062d\u0645\u0627\u064a\u0629 \u0633\u064a\u0627\u062f\u0629 \u0627\u0644\u062f\u0648\u0644\u0629 \u0648\u0623\u0645\u0646\u0647\u0627 \u0648\u0627\u0633\u062a\u0642\u0631\u0627\u0631\u0647\u0627. Air Defence Systems have detected a threat directed towards the country, kindly be cautious and careful, and adhere to the directives and instructions issued by official authorities, and follow the updates through authorized channels. The Ministry of Defence clarifies that, if any sounds are he",
-      "source": "UAE MOD (RSS.app)",
-      "source_url": "https://x.com/modgovae/status/2139166530990653610",
-      "published": "2027-01-02T01:06:00+00:00",
       "type": "incident",
       "status": "confirmed",
       "location": {
@@ -1763,50 +1851,6 @@
       }
     },
     {
-      "id": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
-      "title": "Democrats denounce latest US attack on Iran: \u2018a pathetic exercise in political distraction\u2019",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
-      "published": "2027-01-02T00:30:16+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "029a3e6f4a78f4c29fea0173de85d372",
-      "title": "\u0631\u0635\u062f\u062a \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a \u062a\u0647\u062f\u064a\u062f\u0627\u064b \u0639\u0644\u0649 \u0627\u0644\u062f\u0648\u0644\u0629\u060c \u0644\u0630\u0627 \u064a\u0631\u062c\u0649 \u0645\u0646 \u0627\u0644\u062c\u0645\u0647\u0648\u0631 \u062a\u0648\u062e\u064a \u0627\u0644\u062d\u064a\u0637\u0629 \u0648\u0627\u0644\u062d\u0630\u0631 \u0648\u0627\u0644\u0627\u0644\u062a\u0632\u0627\u0645 \u0628\u0627\u0644\u062a\u0648\u062c\u064a\u0647\u0627\u062a \u0648\u0627\u0644\u062a\u0639\u0644\u064a\u0645\u0627\u062a \u0627\u0644\u0635\u0627\u062f\u0631\u0629 \u0645\u0646 \u0627\u0644\u062c\u0647\u0627\u062a \u0627\u0644\u0631\u0633\u0645\u064a\u0629\u060c \u0648\u0645\u062a\u0627\u0628\u0639\u0629 \u0622\u062e\u0631 \u0627\u0644\u0645\u0633\u062a\u062c\u062f\u0627\u062a \u0639\u0628\u0631 \u0627\u0644\u0642\u0646\u0648\u0627\u062a \u0627\u0644\u0645\u0639\u062a\u0645\u062f\u0629. \u0648\u062a\u0648\u0636\u062d \u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u062f\u0641\u0627\u0639 \u0623\u0646\u0647 \u0641\u064a \u062d\u0627\u0644 \u0633\u0645\u0627\u0639 \u0623\u064a \u0623\u0635\u0648\u0627\u062a\u060c \u0641\u0625\u0646\u0647\u0627 \u0646\u0627\u062a\u062c\u0629 \u0639\u0646 \u0639\u0645\u0644\u064a\u0627\u062a \u062a\u0635\u062f\u064a \u0648\u0627\u0639\u062a\u0631\u0627\u0636 \u0645\u0646\u0638\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062c\u0648\u064a. \u0648\u062a\u0624\u0643\u062f \u0627\u0644\u0648\u0632\u0627\u0631\u0629 \u0623\u0646\u0647\u0627 \u0639\u0644\u0649 \u0623\u0647\u0628\u0629 \u0627\u0644\u0627\u0633\u062a\u0639\u062f\u0627\u062f \u0648\u0627\u0644\u062c\u0627\u0647\u0632\u064a\u0629 \u0644\u0644\u062a\u0639\u0627\u0645\u0644 \u0645\u0639 \u0623\u064a \u062a\u0647\u062f\u064a\u062f \u0628\u0645\u0627 \u064a\u0636\u0645\u0646 \u062d\u0645\u0627\u064a\u0629 \u0633\u064a\u0627\u062f\u0629 \u0627\u0644\u062f\u0648\u0644\u0629 \u0648\u0623\u0645\u0646\u0647\u0627 \u0648\u0627\u0633\u062a\u0642\u0631\u0627\u0631\u0647\u0627. Air Defence Systems have detected a threat directed towards the country, kindly be cautious and careful, and adhere to the directives and instructions issued by official authorities, and follow the updates through authorized channels. The Ministry of Defence clarifies that, if any sounds are he",
-      "source": "UAE MOD (RSS.app)",
-      "source_url": "https://x.com/modgovae/status/2139156891528020209",
-      "published": "2027-01-02T00:28:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 100,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "e28e29995b238187c216eb38690558dc",
       "title": "#BREAKING Explosions heard in Tehran, Karaj, and Mashhad.",
       "source": "Mehr News (RSS.app)",
@@ -1821,28 +1865,6 @@
         "lng": 51.389
       },
       "credibility": 70,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
-      "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
-      "published": "2027-01-01T22:48:52+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688
-      },
-      "credibility": 90,
       "is_government": false,
       "casualties": {
         "total": 0,
@@ -1866,116 +1888,6 @@
       },
       "credibility": 95,
       "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "6a73563dabb469087f2667eb3a74e3b3",
-      "title": "Dubai\u2019s Roads and Transport Authority (RTA) records 2.75 million riders across public transport, shared mobility and taxis during the 2027 New Year\u2019s Eve celebrations, supported by extensive on-ground efforts by RTA teams to ensure smooth traffic flow and facilitate the movement of revellers to their destinations, on a night that brought the world together in Dubai. #MyDubaiNewYear @rta_dubai",
-      "source": "Dubai Media Office (RSS.app)",
-      "source_url": "https://x.com/DXBMediaOffice/status/2139080560635179157",
-      "published": "2027-01-01T19:25:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 25.2048,
-        "lng": 55.2708
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "e483bae11359596f37f5e03c74b50a81",
-      "title": "Dubai\u2019s Roads and Transport Authority (RTA) records 2.75 million riders across public transport, shared mobility and taxis during the 2027 New Year\u2019s Eve celebrations, supported by extensive on-ground efforts by RTA teams to ensure smooth traffic flow and facilitate the movement of revellers to their destinations, on a night that brought the world together in Dubai. #MyDubaiNewYear @rta_dubai",
-      "source": "Dubai Media Office (RSS.app)",
-      "source_url": "https://x.com/DXBMediaOffice/status/2139070634898711008",
-      "published": "2027-01-01T18:45:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 25.2048,
-        "lng": 55.2708
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
-      "title": "Israeli strikes in Gaza kill at least 20 Palestinians",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
-      "published": "2027-01-01T15:56:35+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Palestine",
-        "city": null,
-        "lat": 31.5017,
-        "lng": 34.4668
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "b6380efade02adad2927bc3ecc526fba",
-      "title": ". The UAE National Guard carried out 584 search and rescue operations by land, sea and air in 2026, both within and outs...",
-      "source": "WAM News (RSS.app)",
-      "source_url": "https://www.instagram.com/p/DhqKL5YtPir",
-      "published": "2027-01-01T15:47:52+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 23.4241,
-        "lng": 53.8478
-      },
-      "credibility": 95,
-      "is_government": true,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "2fdc2e24d4542a093b9869e3edfd2d10",
-      "title": "RTA announces that 2.75 million passengers used public transport, shared mobility services, and taxis during New Year's Eve 2027 celebrations. #MyDubaiNewYear",
-      "source": "Dubai Media Office (RSS.app)",
-      "source_url": "https://x.com/DXBMediaOffice/status/2138948176501674122",
-      "published": "2027-01-01T10:39:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 25.2048,
-        "lng": 55.2708
-      },
-      "credibility": 95,
-      "is_government": true,
       "casualties": {
         "total": 0,
         "military": 0,
@@ -2239,72 +2151,6 @@
         "lng": 48.0
       },
       "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://breakingdefense.com/?p=103466",
-      "title": "A critical year for Air Force pilot training: 2027 preview",
-      "source": "Breaking Defense",
-      "source_url": "https://breakingdefense.com/2026/12/a-critical-year-for-air-force-pilot-training-2027-preview/",
-      "published": "2026-12-30T14:00:00+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 85,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://one.sightlinemg.com/defensenews/?p=89360",
-      "title": "Europe\u2019s 2026 defense winners include BAE, Saab, ICEYE; FCAS collapses",
-      "source": "Defense News",
-      "source_url": "https://www.defensenews.com/global/europe/2026/12/30/europes-2026-defense-winners-include-bae-saab-iceye-fcas-collapses/",
-      "published": "2026-12-30T13:12:17+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
-      "is_government": false,
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://one.sightlinemg.com/defensenews/?p=89352",
-      "title": "Turkey confirms departure of Russian air-defense system at heart of F-35 dispute",
-      "source": "Defense News",
-      "source_url": "https://www.defensenews.com/global/europe/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute/",
-      "published": "2026-12-30T12:01:16+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0
-      },
-      "credibility": 90,
       "is_government": false,
       "casualties": {
         "total": 0,
